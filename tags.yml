@@ -1,0 +1,64 @@
+- id: paid
+  name: "Paid"
+- id: enterprise
+  name: "Enterprise"
+- id: api
+  name: "API"
+- id: ai-governance
+  name: "AI Governance"
+- id: compliance
+  name: "Compliance"
+- id: ai-risk
+  name: "AI Risk"
+- id: bias-detection
+  name: "Bias Detection"
+- id: generative-ai
+  name: "Generative AI"
+- id: eu-ai-act
+  name: "EU AI Act"
+- id: grc
+  name: "GRC"
+- id: model-risk
+  name: "Model Risk"
+- id: financial-services
+  name: "Financial Services"
+- id: insurance
+  name: "Insurance"
+- id: modelops
+  name: "ModelOps"
+- id: ai-inventory
+  name: "AI Inventory"
+- id: fairness
+  name: "Fairness"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: testing
+  name: "Testing"
+- id: model-monitoring
+  name: "Model Monitoring"
+- id: drift-detection
+  name: "Drift Detection"
+- id: observability
+  name: "Observability"
+- id: llm-evaluation
+  name: "LLM Evaluation"
+- id: freemium
+  name: "Freemium"
+- id: data-drift
+  name: "Data Drift"
+- id: free
+  name: "Free"
+- id: framework
+  name: "Framework"
+- id: standards
+  name: "Standards"
+- id: risk-management
+  name: "Risk Management"
+- id: privacy
+  name: "Privacy"
+- id: data-governance
+  name: "Data Governance"
+- id: data-catalog
+  name: "Data Catalog"

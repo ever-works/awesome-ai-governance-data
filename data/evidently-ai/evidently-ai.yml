@@ -1,0 +1,13 @@
+name: "Evidently AI"
+description: "Evidently AI is an open-source framework for evaluating, testing, and monitoring ML models in production. It offers self-hosted dashboards and data drift detection. Pricing is open source."
+source_url: "https://evidentlyai.com/"
+category: "Model Risk & Monitoring"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "model-monitoring"
+  - "drift-detection"
+icon_url: "https://icons.duckduckgo.com/ip3/evidentlyai.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://evidentlyai.com/>\n- Repository: <https://github.com/evidentlyai/evidently>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-11-21 01:17"

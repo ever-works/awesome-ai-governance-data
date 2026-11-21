@@ -1,0 +1,13 @@
+name: "Saidot"
+description: "Saidot offers an AI governance and compliance platform for managing AI risk and meeting EU AI Act obligations. It supports AI inventories, risk assessments, and policy management. Pricing is enterprise paid."
+source_url: "https://saidot.ai/"
+category: "EU AI Act Compliance"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "eu-ai-act"
+  - "ai-inventory"
+icon_url: "https://icons.duckduckgo.com/ip3/saidot.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://saidot.ai/>\n"
+updated_at: "2026-11-21 01:17"

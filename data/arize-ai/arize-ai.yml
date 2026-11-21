@@ -1,0 +1,13 @@
+name: "Arize AI"
+description: "Arize AI is an AI observability and LLM evaluation platform for monitoring models in production. It supports tracing, retrieval evaluation, and performance analytics. Pricing is enterprise paid."
+source_url: "https://arize.com/"
+category: "Model Risk & Monitoring"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "llm-evaluation"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/arize.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://arize.com/>\n"
+updated_at: "2026-11-21 01:17"

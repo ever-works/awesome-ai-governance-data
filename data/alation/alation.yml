@@ -1,0 +1,13 @@
+name: "Alation"
+description: "Alation is a data intelligence platform that includes AI governance, data cataloging, and lineage capabilities. It supports enterprises in managing AI model metadata and compliance. Pricing is enterprise paid."
+source_url: "https://www.alation.com/"
+category: "AI Inventories & Registries"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "ai-inventory"
+  - "data-catalog"
+icon_url: "https://icons.duckduckgo.com/ip3/www.alation.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.alation.com/>\n"
+updated_at: "2026-11-21 01:17"

@@ -1,0 +1,13 @@
+name: "Fiddler AI"
+description: "Fiddler AI provides AI observability and model performance monitoring for production ML systems. It supports drift detection, root cause analysis, and model governance. Pricing is enterprise paid."
+source_url: "https://www.fiddler.ai/"
+category: "Model Risk & Monitoring"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "model-monitoring"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/www.fiddler.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.fiddler.ai/>\n"
+updated_at: "2026-11-21 01:17"

@@ -1,0 +1,12 @@
+name: "NIST AI RMF"
+description: "The NIST AI Risk Management Framework is a voluntary framework for managing AI risks. It provides guidance for governance, mapping, measurement, and management of AI systems. Pricing is free."
+source_url: "https://www.nist.gov/itl/ai-risk-management-framework"
+category: "Frameworks & Standards"
+tags:
+  - "free"
+  - "framework"
+  - "standards"
+  - "risk-management"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nist.gov.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.nist.gov/itl/ai-risk-management-framework>\n"
+updated_at: "2026-11-21 01:17"

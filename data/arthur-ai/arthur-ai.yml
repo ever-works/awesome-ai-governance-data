@@ -1,0 +1,13 @@
+name: "Arthur AI"
+description: "Arthur AI offers model monitoring and observability for ML models in production. It helps teams detect drift, bias, and performance issues. Pricing is enterprise paid."
+source_url: "https://www.arthur.ai/"
+category: "Model Risk & Monitoring"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "model-monitoring"
+  - "observability"
+icon_url: "https://icons.duckduckgo.com/ip3/www.arthur.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.arthur.ai/>\n"
+updated_at: "2026-11-21 01:17"

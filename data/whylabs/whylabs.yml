@@ -1,0 +1,13 @@
+name: "WhyLabs"
+description: "WhyLabs provides observability for AI and data pipelines, including model monitoring and drift detection. It is built around the open-source whylogs library. Pricing is freemium with paid tiers."
+source_url: "https://whylabs.ai/"
+category: "Model Risk & Monitoring"
+tags:
+  - "freemium"
+  - "open-source"
+  - "api"
+  - "observability"
+  - "data-drift"
+icon_url: "https://icons.duckduckgo.com/ip3/whylabs.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://whylabs.ai/>\n"
+updated_at: "2026-11-21 01:17"

@@ -1,0 +1,12 @@
+- id: ai-governance-platforms
+  name: "AI Governance Platforms"
+- id: model-risk-and-monitoring
+  name: "Model Risk & Monitoring"
+- id: eu-ai-act-compliance
+  name: "EU AI Act Compliance"
+- id: ai-inventories-and-registries
+  name: "AI Inventories & Registries"
+- id: bias-and-fairness-testing
+  name: "Bias & Fairness Testing"
+- id: frameworks-and-standards
+  name: "Frameworks & Standards"
