@@ -1,0 +1,29 @@
+name: BELLS (Benchmark for the Evaluation of LLM Safeguards)
+description: A Python benchmark for evaluating LLM safeguards, providing
+  standardized tests for AI safety and security measures.
+source_url: https://github.com/CentreSecuriteIA/BELLS
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - LLM Safeguards
+  - Benchmark
+  - CeSIA
+featured: false
+markdown: |-
+  ## Overview
+
+  BELLS is a Python benchmark for evaluating LLM safeguards.
+
+  ## Features
+
+  - LLM safeguard evaluation
+  - Standardized safety tests
+  - AI security assessment
+  - Benchmarking framework
+
+  ## Pricing
+
+  Free and open-source.
+brand: CeSIA - Centre pour la Sécurité de l'IA
+updated_at: 2026-11-28 02:44

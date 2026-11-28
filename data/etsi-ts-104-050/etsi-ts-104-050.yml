@@ -1,0 +1,38 @@
+name: ETSI TS 104 050
+description: ETSI Technical Specification on Securing Artificial Intelligence -
+  AI Threat Ontology and definitions, published by the European
+  Telecommunications Standards Institute.
+source_url: https://www.etsi.org/deliver/etsi_ts/104000_104099/104050/01.01.01_60/ts_104050v010101p.pdf
+category: Frameworks & Standards
+tags:
+  - etsi-standard
+  - ai-threat-ontology
+  - definitions
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ETSI TS 104 050 V1.1.1 (2025-03) is a Technical Specification on Securing
+  Artificial Intelligence - AI Threat Ontology and definitions, published by
+  ETSI.
+
+
+  ## Status
+
+
+  Published
+
+
+  ## Scope
+
+
+  Securing Artificial Intelligence (SAI); AI Threat Ontology and definitions.
+
+
+  ## Availability
+
+
+  Available as PDF from the ETSI deliverables portal.
+brand: ETSI
+updated_at: 2026-11-28 02:44

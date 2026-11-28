@@ -1,0 +1,37 @@
+name: Fairsight Toolkit
+description: A Python toolkit for fairness in AI systems, part of the Fairness
+  subsection in the Responsible AI tools directory.
+source_url: https://github.com/KS-Vijay/fairsight
+category: Bias & Fairness Testing
+tags:
+  - python
+  - fairness
+  - toolkit
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fairsight Toolkit is a Python toolkit for fairness in AI systems. Part of the
+  Fairness subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/KS-Vijay/fairsight
+brand: KS-Vijay
+updated_at: 2026-11-28 02:44

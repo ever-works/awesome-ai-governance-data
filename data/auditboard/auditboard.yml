@@ -1,0 +1,52 @@
+name: AuditBoard
+description: AuditBoard is a compliance and audit management platform that
+  allows auditors to analyze, manage, and report on business operations. It
+  provides a comprehensive platform with a user-friendly interface,
+  collaborative features, and scalability. The product is commercial (paid),
+  cloud-deployed, and designed for enterprise customers.
+source_url: https://www.auditboard.com/
+category: AI Governance Platforms
+tags:
+  - Enterprise
+  - Cloud
+  - API
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AuditBoard is a cloud-based platform for audit, risk, and compliance
+  management that enables audit teams to analyze, manage, and report on business
+  operations.
+
+
+  ## Features
+
+
+  - Comprehensive Platform
+
+  - User-Friendly Interface
+
+  - Collaborative Features
+
+  - Scalability
+
+
+  ## Pricing
+
+
+  Paid (enterprise pricing, contact vendor for details)
+
+
+  ## Deployment
+
+
+  Cloud-based
+
+
+  ## Integrations
+
+
+  Third-party integrations available
+brand: AuditBoard
+updated_at: 2026-11-28 02:44

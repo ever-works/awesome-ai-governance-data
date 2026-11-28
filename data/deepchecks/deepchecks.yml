@@ -1,0 +1,47 @@
+name: Deepchecks
+description: A Python library for continuous validation and monitoring of
+  machine learning models and data, including drift detection.
+source_url: https://github.com/deepchecks/deepchecks
+category: Model Risk & Monitoring
+tags:
+  - open-source
+  - python
+  - ml-testing
+  - drift-detection
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Deepchecks is a Python library for continuous validation and monitoring of
+  machine learning models and data.
+
+
+  ## Features
+
+
+  - Continuous model validation
+
+  - Data and model drift detection
+
+  - ML testing and monitoring
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/deepchecks/deepchecks
+brand: Deepchecks
+updated_at: 2026-11-28 02:44

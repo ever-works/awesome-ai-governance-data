@@ -1,0 +1,37 @@
+name: Inseq
+description: A Python library for interpretability of sequence models, part of
+  the Interpretability/Explicability subsection.
+source_url: https://github.com/inseq-team/inseq
+category: Interpretability/Explicability
+tags:
+  - python
+  - sequence-models
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Inseq is a Python library for interpretability of sequence models. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/inseq-team/inseq
+brand: inseq-team
+updated_at: 2026-11-28 02:44

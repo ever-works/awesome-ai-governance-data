@@ -1,0 +1,48 @@
+name: AAES Govern
+description: Self-hosted governance platform for supported agent actions routed
+  through controlled credential paths, with permissions, human approvals,
+  spending commitments, and offline integrity checks of exported records.
+  Pre-launch with a separate Apache-2.0 verifier and documented coverage limits.
+source_url: https://aaes.ai/products/govern.html
+category: AI Governance Platforms
+tags:
+  - self-hosted
+  - open-source
+  - apache-2.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AAES Govern is a self-hosted governance platform for agent actions routed
+  through controlled credential paths.
+
+
+  ## Features
+
+
+  - Permissions management
+
+  - Human approvals
+
+  - Spending commitments
+
+  - Offline integrity checks of exported records
+
+  - Apache-2.0 verifier
+
+  - Documented coverage limits
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  Apache-2.0 (verifier component)
+brand: AAES
+updated_at: 2026-11-28 02:44

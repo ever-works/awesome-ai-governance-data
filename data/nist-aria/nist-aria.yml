@@ -1,0 +1,24 @@
+name: NIST ARIA (Assessing Risks and Impacts of AI)
+description: A NIST program for assessing risks and impacts of AI systems, part
+  of the NIST AI Risk Management Framework ecosystem.
+source_url: https://ai-challenges.nist.gov/aria
+category: Frameworks & Standards
+tags:
+  - nist
+  - ai-risk-assessment
+  - ai-impacts
+  - ai-challenges
+featured: false
+markdown: >-
+  ## Overview
+
+
+  NIST ARIA (Assessing Risks and Impacts of AI) is a NIST program for assessing
+  risks and impacts of AI systems.
+
+
+  ## Availability
+
+
+  Available at ai-challenges.nist.gov/aria.
+updated_at: 2026-11-28 02:44

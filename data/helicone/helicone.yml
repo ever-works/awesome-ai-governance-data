@@ -1,0 +1,40 @@
+name: Helicone
+description: Open-source LLM observability with request logging, cost tracking,
+  caching, and rate limiting.
+source_url: https://github.com/Helicone/helicone
+category: Model Risk & Monitoring
+tags:
+  - open-source
+  - llm-observability
+  - request-logging
+  - cost-tracking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Helicone is an open-source LLM observability platform that provides request
+  logging, cost tracking, caching, and rate limiting.
+
+
+  ## Features
+
+
+  - Open-source LLM observability
+
+  - Request logging
+
+  - Cost tracking
+
+  - Caching
+
+  - Rate limiting
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/Helicone/helicone
+brand: Helicone
+images: []
+updated_at: 2026-11-28 02:44

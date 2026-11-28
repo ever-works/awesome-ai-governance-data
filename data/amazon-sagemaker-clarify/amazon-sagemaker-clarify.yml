@@ -1,0 +1,44 @@
+name: Amazon SageMaker Clarify
+description: Bias detection and mitigation tool for datasets and models,
+  provided by Amazon Web Services. Currently marked as inactive.
+source_url: https://github.com/aws/amazon-sagemaker-clarify
+category: Bias & Fairness Testing
+tags:
+  - python
+  - bias-detection
+  - aws
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Amazon SageMaker Clarify is a Python package for bias detection and mitigation
+  for datasets and models.
+
+
+  ## Features
+
+
+  - Bias detection for datasets and models
+
+  - Bias mitigation capabilities
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Status
+
+
+  Inactive
+
+
+  ## Repository
+
+
+  https://github.com/aws/amazon-sagemaker-clarify
+brand: Amazon
+updated_at: 2026-11-28 02:44

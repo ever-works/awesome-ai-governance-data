@@ -1,0 +1,37 @@
+name: Human Learn
+description: A Python library for human-in-the-loop machine learning, part of
+  the Interpretability/Explicability subsection.
+source_url: https://github.com/koaning/human-learn
+category: Interpretability/Explicability
+tags:
+  - python
+  - human-in-the-loop
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Human Learn is a Python library for human-in-the-loop machine learning. Part
+  of the Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/koaning/human-learn
+brand: koaning
+updated_at: 2026-11-28 02:44

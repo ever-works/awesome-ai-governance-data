@@ -1,0 +1,27 @@
+name: SDV
+description: A Python library for synthetic data generation, providing tools for
+  creating synthetic datasets that match the statistical properties of real
+  data.
+source_url: https://github.com/sdv-dev/SDV
+category: AI Inventories & Registries
+tags:
+  - Python
+  - Open Source
+  - Synthetic Data
+featured: false
+markdown: |-
+  ## Overview
+
+  SDV is a Python library for synthetic data generation.
+
+  ## Features
+
+  - Synthetic data generation
+  - Statistical property matching
+  - Synthetic dataset creation
+
+  ## Pricing
+
+  Free and open-source.
+brand: sdv-dev
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,28 @@
+name: PKBooks
+description: A Rust-based tool, part of the Drift subsection in the Responsible
+  AI tools directory.
+source_url: https://github.com/Pushp-Kharat1/pkboost
+category: Model Risk & Monitoring
+tags:
+  - rust
+  - drift
+  - open-source
+featured: false
+markdown: |-
+  ## Overview
+
+  PKBooks is a Rust-based tool included in the Drift subsection.
+
+  ## Language
+
+  Rust
+
+  ## Category
+
+  Drift
+
+  ## Repository
+
+  https://github.com/Pushp-Kharat1/pkboost
+brand: Pushp-Kharat1
+updated_at: 2026-11-28 02:44

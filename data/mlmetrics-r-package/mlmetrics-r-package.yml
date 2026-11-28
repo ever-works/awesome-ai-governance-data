@@ -1,0 +1,31 @@
+name: MLmetrics
+description: An R package providing machine learning evaluation metrics and
+  tools for assessing model performance.
+source_url: https://github.com/yanyachen/MLmetrics
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - Evaluation Metrics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MLmetrics is an R package for machine learning evaluation metrics and model
+  performance assessment.
+
+
+  ## Features
+
+
+  - Evaluation metrics
+
+  - Model performance assessment
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

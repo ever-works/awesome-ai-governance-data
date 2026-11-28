@@ -1,0 +1,36 @@
+name: faircause
+description: An R package for causal fairness analysis (CFA), part of the
+  Fairness subsection in the Responsible AI tools directory.
+source_url: https://github.com/dplecko/CFA
+category: Bias & Fairness Testing
+tags:
+  - r
+  - causal-fairness
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  faircause is an R package for causal fairness analysis (CFA). Part of the
+  Fairness subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/dplecko/CFA
+brand: dplecko
+updated_at: 2026-11-28 02:44

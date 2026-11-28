@@ -1,0 +1,28 @@
+name: Resk-LLM
+description: A Python tool for LLM security, providing capabilities for
+  protecting large language models against attacks and vulnerabilities.
+source_url: https://github.com/Resk-Security/Resk-LLM
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - LLM Security
+  - AI Security
+featured: false
+markdown: |-
+  ## Overview
+
+  Resk-LLM is a Python tool for LLM security.
+
+  ## Features
+
+  - LLM security
+  - Attack protection
+  - Vulnerability detection
+  - Large language model protection
+
+  ## Pricing
+
+  Free and open-source.
+brand: Resk-Security
+updated_at: 2026-11-28 02:44

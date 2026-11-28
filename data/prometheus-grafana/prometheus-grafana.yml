@@ -1,0 +1,37 @@
+name: Prometheus + Grafana
+description: Industry-standard metrics and visualization. Foundation for custom
+  agent SLO dashboards.
+source_url: https://prometheus.io/
+category: Model Risk & Monitoring
+tags:
+  - open-source
+  - metrics
+  - visualization
+  - slo-dashboards
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Prometheus + Grafana is an industry-standard metrics and visualization stack
+  that serves as a foundation for custom agent SLO dashboards.
+
+
+  ## Features
+
+
+  - Industry-standard metrics collection (Prometheus)
+
+  - Visualization dashboards (Grafana)
+
+  - Foundation for custom agent SLO dashboards
+
+
+  ## Pricing
+
+
+  Open source. Website: https://prometheus.io/
+brand: CNCF
+brand_logo_url: https://www.cncf.io/wp-content/uploads/2022/07/cncf-color-bg.svg
+images: []
+updated_at: 2026-11-28 02:44

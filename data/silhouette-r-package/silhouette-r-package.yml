@@ -1,0 +1,33 @@
+name: Silhouette
+description: An R package for computing silhouette width and silhouette plots
+  for cluster validation and evaluation.
+source_url: https://cran.r-project.org/web/packages/Silhouette/index.html
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - Cluster Validation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Silhouette is an R package for computing silhouette width and silhouette plots
+  for cluster validation.
+
+
+  ## Features
+
+
+  - Silhouette width computation
+
+  - Cluster validation
+
+  - Silhouette plots
+
+
+  ## Pricing
+
+
+  Free and open-source via CRAN.
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,43 @@
+name: Invariant Guardrails
+description: Rule-based guardrails engine with policy-as-code, trace analysis,
+  and real-time intervention for agentic applications.
+source_url: https://github.com/invariantlabs-ai/invariant
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - guardrails
+  - policy-as-code
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Invariant Guardrails is a rule-based guardrails engine for agentic
+  applications.
+
+
+  ## Features
+
+
+  - Policy-as-code
+
+  - Trace analysis
+
+  - Real-time intervention
+
+  - Rule-based guardrails
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  Not specified
+brand: Invariant Labs
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,40 @@
+name: Guardrails
+description: A Python framework for adding validation, correction, and
+  governance to LLM applications, providing input/output guardrails for AI
+  safety.
+source_url: https://github.com/guardrails-ai/guardrails
+category: AI Governance Platforms
+tags:
+  - Python
+  - Open Source
+  - LLM Guardrails
+  - AI Governance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Guardrails is a Python framework for adding validation, correction, and
+  governance to LLM applications.
+
+
+  ## Features
+
+
+  - Input/output validation
+
+  - Correction mechanisms
+
+  - AI governance
+
+  - LLM safety
+
+  - Guardrails Hub integration
+
+
+  ## Pricing
+
+
+  Free and open-source with commercial options available.
+brand: Guardrails AI
+updated_at: 2026-11-28 02:44

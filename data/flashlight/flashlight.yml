@@ -1,0 +1,37 @@
+name: flashlight
+description: An R package for model interpretation, part of the
+  Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://github.com/mayer79/flashlight
+category: Interpretability/Explicability
+tags:
+  - r
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  flashlight is an R package for model interpretation. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/mayer79/flashlight
+brand: mayer79
+updated_at: 2026-11-28 02:44

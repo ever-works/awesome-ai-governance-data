@@ -1,0 +1,35 @@
+name: ML CO2 IMPACT
+description: A web platform for measuring the carbon impact of machine learning
+  models, providing tools for tracking and reducing ML carbon emissions.
+source_url: https://mlco2.github.io/impact/
+category: Model Risk & Monitoring
+tags:
+  - Carbon Impact
+  - Machine Learning
+  - Sustainability
+  - ML CO2
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ML CO2 IMPACT is a web platform for measuring the carbon impact of machine
+  learning models.
+
+
+  ## Features
+
+
+  - Carbon impact measurement
+
+  - ML carbon tracking
+
+  - Emission reduction tools
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: ML CO2
+updated_at: 2026-11-28 02:44

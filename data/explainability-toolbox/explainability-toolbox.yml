@@ -1,0 +1,38 @@
+name: eXplainability Toolbox
+description: A Python explainability toolbox, part of the
+  Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://ethical.institute/xai.html
+category: Interpretability/Explicability
+tags:
+  - python
+  - explainability
+  - xai
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  eXplainability Toolbox is a Python explainability toolbox. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+
+
+  ## Website
+
+
+  https://ethical.institute/xai.html
+brand: ethical.institute
+updated_at: 2026-11-28 02:44

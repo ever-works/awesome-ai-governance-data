@@ -1,0 +1,43 @@
+name: A-FORGE
+description: AGPL-3.0 executor for agent file, service, and git changes, limited
+  by per-action-class budgets, accepting only HMAC-signed requests, and writing
+  a receipt per run.
+source_url: https://github.com/ariffazil/A-FORGE
+category: AI Governance Platforms
+tags:
+  - open-source
+  - agpl-3.0
+  - self-hosted
+featured: false
+markdown: >-
+  ## Overview
+
+
+  A-FORGE is an AGPL-3.0 licensed executor for agent file, service, and git
+  changes.
+
+
+  ## Features
+
+
+  - Per-action-class budgets
+
+  - HMAC-signed request acceptance
+
+  - Receipt per run
+
+  - AGPL-3.0 licensed
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  AGPL-3.0
+brand: A-FORGE
+updated_at: 2026-11-28 02:44

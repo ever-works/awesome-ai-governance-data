@@ -1,0 +1,26 @@
+name: Rival AI
+description: A Python tool for adversarial AI red teaming, used to test and
+  improve the robustness of machine learning models against attacks.
+source_url: https://github.com/sarthakrastogi/rival
+category: Red Teaming
+tags:
+  - Python
+  - Open Source
+  - Adversarial AI
+featured: false
+markdown: |-
+  ## Overview
+
+  Rival AI is a Python tool for adversarial AI red teaming.
+
+  ## Features
+
+  - Adversarial AI
+  - Model robustness testing
+  - Red teaming
+  - Attack simulation
+
+  ## Pricing
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

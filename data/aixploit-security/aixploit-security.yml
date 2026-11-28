@@ -1,0 +1,28 @@
+name: AIxploit
+description: A Python tool for AI security testing and exploitation, used for
+  identifying vulnerabilities in machine learning models.
+source_url: https://github.com/AINTRUST-AI/aixploit
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - AI Security
+  - Vulnerability Testing
+featured: false
+markdown: |-
+  ## Overview
+
+  AIxploit is a Python tool for AI security testing and exploitation.
+
+  ## Features
+
+  - AI security testing
+  - Vulnerability identification
+  - Exploitation testing
+  - Model security assessment
+
+  ## Pricing
+
+  Free and open-source.
+brand: AINTRUST-AI
+updated_at: 2026-11-28 02:44

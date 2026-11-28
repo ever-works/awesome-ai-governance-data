@@ -1,0 +1,35 @@
+name: Copyright Traps for Large Language Models
+description: A Python tool for embedding copyright traps in text to detect
+  unauthorized use by large language models, helping protect intellectual
+  property in AI training data.
+source_url: https://github.com/computationalprivacy/copyright-traps
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - Copyright Protection
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Copyright Traps for Large Language Models is a Python tool for embedding
+  copyright traps in text to detect unauthorized LLM use.
+
+
+  ## Features
+
+
+  - Copyright trap embedding
+
+  - Unauthorized use detection
+
+  - Intellectual property protection
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: computationalprivacy
+updated_at: 2026-11-28 02:44

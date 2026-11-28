@@ -1,0 +1,44 @@
+name: Catastrophic Cyber Capabilities Benchmark (3CB)
+description: A Python benchmark for catastrophic cyber capabilities, part of the
+  LLM Evaluations and Benchmarks section.
+source_url: https://github.com/3cb
+category: Model Risk & Monitoring
+tags:
+  - python
+  - cyber-capabilities
+  - benchmark
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Catastrophic Cyber Capabilities Benchmark (3CB) is a Python benchmark for
+  catastrophic cyber capabilities. Part of the LLM Evaluations and Benchmarks
+  section.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Category
+
+
+  LLM Evaluations and Benchmarks
+
+
+  ## Repository
+
+
+  https://github.com/3cb
+brand: 3CB
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,35 @@
+name: Fawkes
+description: A tool from the University of Chicago Sand Lab that cloaks images
+  to protect them from unauthorized facial recognition and AI model training.
+source_url: http://sandlab.cs.uchicago.edu/fawkes/
+category: Security Testing
+tags:
+  - University of Chicago
+  - Open Source
+  - Image Protection
+  - Facial Recognition
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fawkes is a tool from the University of Chicago Sand Lab that cloaks images to
+  protect them from unauthorized facial recognition and AI training.
+
+
+  ## Features
+
+
+  - Image cloaking
+
+  - Facial recognition protection
+
+  - AI training data protection
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: University of Chicago
+updated_at: 2026-11-28 02:44

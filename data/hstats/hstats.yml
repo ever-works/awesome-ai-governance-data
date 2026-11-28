@@ -1,0 +1,31 @@
+name: hstats
+description: An R package for statistical analysis in model interpretation, part
+  of the Interpretability/Explicability subsection.
+source_url: https://cran.r-project.org/web/packages/hstats/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - statistics
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  hstats is an R package for statistical analysis. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: hstats
+updated_at: 2026-11-28 02:44

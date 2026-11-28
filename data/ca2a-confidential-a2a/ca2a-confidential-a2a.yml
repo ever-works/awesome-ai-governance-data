@@ -1,0 +1,47 @@
+name: cA2A (Confidential A2A)
+description: A profile for the Agent2Agent (A2A) protocol, which agents use to
+  hand work to each other. A2A's Signed Agent Card proves only who owns a
+  domain. cA2A adds delegation where each agent can pass on the same or less
+  authority than it received, provably; a hardware check of the other agent's
+  runtime; a sealed channel between the two; and a record of each handoff that
+  can be checked offline. Reuses the delegation rules from Agent Manifest and
+  the TEE and policy building blocks from cMCP. Python, developer preview;
+  installable with pip install ca2a-runtime.
+source_url: https://github.com/agentrust-io/ca2a
+category: Frameworks & Standards
+tags:
+  - open-source
+  - self-hosted
+  - python
+  - a2a
+  - delegation
+  - tee
+  - developer-preview
+featured: false
+markdown: |-
+  ## Overview
+
+  cA2A is a Confidential A2A protocol profile for agent-to-agent work handoffs.
+
+  ## Features
+
+  - Profile for Agent2Agent (A2A) protocol
+  - Delegation: same or less authority than received
+  - Hardware check of other agent's runtime
+  - Sealed channel between agents
+  - Offline-checkable handoff records
+  - Reuses delegation rules from Agent Manifest
+  - TEE and policy building blocks from cMCP
+  - Python
+  - Developer preview
+  - pip install ca2a-runtime
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Not specified
+brand: AgenTrust
+updated_at: 2026-11-28 02:44

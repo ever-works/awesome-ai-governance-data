@@ -1,0 +1,37 @@
+name: TensorFlow Model Analysis
+description: A Python library for evaluating TensorFlow models, providing
+  metrics and visualizations for model performance across different data slices.
+source_url: https://github.com/tensorflow/model-analysis
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - TensorFlow
+  - Google
+featured: false
+markdown: >-
+  ## Overview
+
+
+  TensorFlow Model Analysis is a Python library for evaluating TensorFlow
+  models.
+
+
+  ## Features
+
+
+  - Model evaluation
+
+  - Performance metrics
+
+  - Data slice analysis
+
+  - Visualizations
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: Google
+updated_at: 2026-11-28 02:44

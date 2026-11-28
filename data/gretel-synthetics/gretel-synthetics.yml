@@ -1,0 +1,35 @@
+name: Gretel Synthetics
+description: A Python library from Gretel AI for generating synthetic data,
+  providing tools for creating privacy-preserving synthetic datasets.
+source_url: https://github.com/gretelai/gretel-synthetics
+category: AI Inventories & Registries
+tags:
+  - Python
+  - Open Source
+  - Synthetic Data
+  - Gretel AI
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Gretel Synthetics is a Python library from Gretel AI for generating synthetic
+  data.
+
+
+  ## Features
+
+
+  - Synthetic data generation
+
+  - Privacy-preserving datasets
+
+  - Synthetic dataset creation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: Gretel AI
+updated_at: 2026-11-28 02:44

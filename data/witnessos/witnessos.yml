@@ -1,0 +1,32 @@
+name: WitnessOS
+description: Runtime governance layer producing evidence-grade receipts for
+  every agent action, with policy evaluation before execution and a
+  tamper-evident audit chain.
+source_url: https://github.com/narko4u/witnessos
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - audit-chain
+  - evidence-receipts
+featured: false
+markdown: |-
+  ## Overview
+
+  WitnessOS is a runtime governance layer for agent actions.
+
+  ## Features
+
+  - Evidence-grade receipts for every agent action
+  - Policy evaluation before execution
+  - Tamper-evident audit chain
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Not specified
+brand: WitnessOS
+updated_at: 2026-11-28 02:44

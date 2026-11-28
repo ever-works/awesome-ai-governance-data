@@ -1,0 +1,46 @@
+name: "BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs"
+description: A Python benchmark for sycophancy in theorem proving with LLMs,
+  created by INSAIT, SRILAB, and ETH Zürich.
+source_url: https://www.sycophanticmath.ai
+category: Model Risk & Monitoring
+tags:
+  - python
+  - sycophancy
+  - theorem-proving
+  - llm-benchmark
+  - insait
+  - srilab
+  - eth-zurich
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BrokenMath is a Python benchmark for sycophancy in theorem proving with LLMs.
+  Part of the LLM Evaluations and Benchmarks section.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Creators
+
+
+  INSAIT, SRILAB, ETH Zürich
+
+
+  ## Category
+
+
+  LLM Evaluations and Benchmarks
+
+
+  ## Website
+
+
+  https://www.sycophanticmath.ai
+brand: INSAIT
+updated_at: 2026-11-28 02:44

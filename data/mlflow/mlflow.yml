@@ -1,0 +1,38 @@
+name: MLflow
+description: Open-source ML lifecycle platform with experiment tracking, model
+  registry, and LLM evaluation tools.
+source_url: https://github.com/mlflow/mlflow
+category: Model Risk & Monitoring
+tags:
+  - open-source
+  - ml-lifecycle
+  - experiment-tracking
+  - model-registry
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MLflow is an open-source ML lifecycle platform that provides experiment
+  tracking, model registry, and LLM evaluation tools.
+
+
+  ## Features
+
+
+  - Open-source ML lifecycle platform
+
+  - Experiment tracking
+
+  - Model registry
+
+  - LLM evaluation tools
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/mlflow/mlflow
+brand: Databricks
+images: []
+updated_at: 2026-11-28 02:44

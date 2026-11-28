@@ -1,0 +1,46 @@
+name: Google Sovereign Agent Mesh (SAM)
+description: Apache-2.0 agent-mesh project with cryptographic node identities,
+  authenticated peer connections and packets, discovery, authorization policies,
+  and MCP sidecar routing. The repository states that it is not an officially
+  supported Google product.
+source_url: https://github.com/google/sam
+category: AI Governance Platforms
+tags:
+  - open-source
+  - agent-mesh
+  - Apache-2.0
+  - cryptographic-identity
+  - MCP
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Google Sovereign Agent Mesh (SAM) is an agent-mesh project that provides
+  cryptographic node identities, authenticated peer connections, discovery,
+  authorization policies, and MCP sidecar routing. Note: The repository states
+  that it is not an officially supported Google product.
+
+
+  ## Features
+
+
+  - Cryptographic node identities
+
+  - Authenticated peer connections and packets
+
+  - Discovery and authorization policies
+
+  - MCP sidecar routing
+
+  - Apache-2.0 licensed
+
+
+  ## Pricing
+
+
+  Open source under the Apache-2.0 license. Repository:
+  https://github.com/google/sam
+brand: Google
+images: []
+updated_at: 2026-11-28 02:44

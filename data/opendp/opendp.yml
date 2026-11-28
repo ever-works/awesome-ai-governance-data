@@ -1,0 +1,52 @@
+name: OpenDP
+description: Open-source library for privacy-aware computations with
+  differential privacy. Provides a framework for constructing and executing
+  differentially private data analyses and measurements.
+source_url: https://github.com/opendp/opendp
+category: Security Testing
+tags:
+  - open-source
+  - differential-privacy
+  - privacy-aware-computation
+  - rust
+  - python
+featured: false
+markdown: >-
+  ## Overview
+
+
+  OpenDP is an open-source library for privacy-aware computations with
+  differential privacy. It provides a framework for constructing, transforming,
+  and executing differentially private data analyses with formal privacy
+  guarantees.
+
+
+  ## Features
+
+
+  - Differential privacy transformations and measurements
+
+  - Privacy budget tracking and composition
+
+  - Support for multiple programming languages (Rust, Python, etc.)
+
+  - Formal privacy guarantees with mathematical verification
+
+  - Modular architecture for extensible privacy computations
+
+
+  ## License
+
+
+  Apache 2.0
+
+
+  ## Repository
+
+
+  https://github.com/opendp/opendp
+brand: OpenDP
+brand_logo_url: https://github.com/opendp/opendp/raw/main/docs/logo.svg
+images:
+  - https://github.com/opendp/opendp/raw/main/docs/logo.svg
+updated_at: 2026-11-28 02:44

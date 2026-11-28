@@ -1,0 +1,61 @@
+name: TRAK (Tracing with the Randomly-Projected After Kernel)
+description: A data attribution method that makes accurate counterfactual
+  predictions by attributing model behavior at scale. Created by MIT and
+  currently marked as inactive.
+source_url: https://github.com/MadryLab/trak
+category: Bias & Fairness Testing
+tags:
+  - python
+  - data-attribution
+  - causal-inference
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  TRAK (Tracing with the Randomly-Projected After Kernel) is a data attribution
+  method for making accurate counterfactual predictions by attributing model
+  behavior at scale.
+
+
+  ## Features
+
+
+  - Data attribution at scale
+
+  - Counterfactual prediction
+
+  - Model behavior attribution
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Status
+
+
+  Inactive
+
+
+  ## Repository
+
+
+  https://github.com/MadryLab/trak
+
+
+  ## Reference
+
+
+  Article: https://arxiv.org/pdf/2303.14186
+brand: MIT
+updated_at: 2026-11-28 02:44

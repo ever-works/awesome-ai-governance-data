@@ -1,0 +1,43 @@
+name: survex
+description: An R library for model exploration, created by ModelOriented, part
+  of the Interpretability/Explicability subsection.
+source_url: https://github.com/ModelOriented/survex
+category: Interpretability/Explicability
+tags:
+  - r
+  - model-exploration
+  - modeloriented
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  survex is an R library for model exploration. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  ModelOriented
+
+
+  ## Repository
+
+
+  https://github.com/ModelOriented/survex
+brand: ModelOriented
+updated_at: 2026-11-28 02:44

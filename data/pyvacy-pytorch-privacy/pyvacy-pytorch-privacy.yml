@@ -1,0 +1,26 @@
+name: "PyVacy: Privacy Algorithms for PyTorch"
+description: A Python library providing privacy algorithms for PyTorch, enabling
+  differentially private deep learning model training.
+source_url: https://github.com/ChrisWaites/pyvacy
+category: Privacy
+tags:
+  - Python
+  - Open Source
+  - Differential Privacy
+  - PyTorch
+featured: false
+markdown: |-
+  ## Overview
+
+  PyVacy is a Python library providing privacy algorithms for PyTorch.
+
+  ## Features
+
+  - Privacy algorithms
+  - PyTorch integration
+  - Differentially private deep learning
+
+  ## Pricing
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

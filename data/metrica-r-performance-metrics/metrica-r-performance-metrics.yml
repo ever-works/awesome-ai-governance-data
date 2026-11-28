@@ -1,0 +1,33 @@
+name: "metrica: Prediction performance metrics"
+description: An R package providing prediction performance metrics for
+  evaluating machine learning models across classification and regression tasks.
+source_url: https://adriancorrendo.github.io/metrica/
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - Performance Metrics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  metrica is an R package providing prediction performance metrics for machine
+  learning model evaluation.
+
+
+  ## Features
+
+
+  - Prediction performance metrics
+
+  - Classification evaluation
+
+  - Regression evaluation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

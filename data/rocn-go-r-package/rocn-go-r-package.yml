@@ -1,0 +1,30 @@
+name: ROCnGO
+description: An R package for ROC curve analysis and optimization of binary classifiers.
+source_url: https://cran.r-project.org/web/packages/ROCnGO/index.html
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - ROC Curve
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ROCnGO is an R package for ROC curve analysis and binary classifier
+  optimization.
+
+
+  ## Features
+
+
+  - ROC curve analysis
+
+  - Binary classifier optimization
+
+
+  ## Pricing
+
+
+  Free and open-source via CRAN.
+updated_at: 2026-11-28 02:44

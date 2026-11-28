@@ -1,0 +1,38 @@
+name: Azure Sustainability Calculator
+description: A Microsoft Power BI tool for measuring carbon emissions from Azure
+  cloud usage, helping organizations track and reduce their cloud carbon
+  footprint.
+source_url: https://appsource.microsoft.com/en-us/product/power-bi/coi-sustainability.sustainability_dashboard
+category: Model Risk & Monitoring
+tags:
+  - Microsoft
+  - Power BI
+  - Carbon Emissions
+  - Cloud Sustainability
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Azure Sustainability Calculator is a Microsoft Power BI tool for measuring
+  carbon emissions from Azure cloud usage.
+
+
+  ## Features
+
+
+  - Carbon emission measurement
+
+  - Azure cloud usage tracking
+
+  - Carbon footprint analysis
+
+  - Power BI integration
+
+
+  ## Pricing
+
+
+  Commercial product from Microsoft.
+brand: Microsoft
+updated_at: 2026-11-28 02:44

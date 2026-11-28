@@ -1,0 +1,51 @@
+name: interpretML
+description: A Python tool for machine learning interpretability, created by
+  Microsoft, with R package available on CRAN.
+source_url: https://github.com/interpretml/interpret
+category: Interpretable Models
+tags:
+  - python
+  - r
+  - microsoft
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  interpretML is a Python tool for machine learning interpretability, created by
+  Microsoft, with an R package available on CRAN. Part of the Interpretable
+  Models subsection.
+
+
+  ## Languages
+
+
+  Python, R
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  Microsoft
+
+
+  ## Repository
+
+
+  https://github.com/interpretml/interpret
+
+
+  ## R Package
+
+
+  https://cran.r-project.org/web/packages/interpret/index.html
+brand: Microsoft
+updated_at: 2026-11-28 02:44

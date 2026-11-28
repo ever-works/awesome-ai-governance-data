@@ -1,0 +1,36 @@
+name: Praesidia
+description: Governance control plane for supported agent and MCP actions routed
+  through Praesidia, with tool permissions, human approvals and signed decision
+  records; proprietary platform with a free Developer plan and open-source SDKs
+  and audit verifier.
+source_url: https://praesidia.ai/
+category: AI Governance Platforms
+tags:
+  - commercial
+  - hosted
+  - api
+  - free-plan
+featured: false
+markdown: |-
+  ## Overview
+
+  Praesidia is a governance control plane for agent and MCP actions.
+
+  ## Features
+
+  - Tool permissions
+  - Human approvals
+  - Signed decision records
+  - Open-source SDKs
+  - Open-source audit verifier
+  - Free Developer plan
+
+  ## Deployment
+
+  Hosted (cloud)
+
+  ## Pricing
+
+  Proprietary platform; free Developer plan; paid plans not specified
+brand: Praesidia
+updated_at: 2026-11-28 02:44

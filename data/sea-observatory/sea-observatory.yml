@@ -1,0 +1,38 @@
+name: SEA Observatory
+description: SEA Observatory is an AI safety resource focused on monitoring and
+  reporting on AI safety developments in Asia. It tracks AI safety initiatives
+  and research in the region.
+source_url: https://seaobservatory.com
+category: Model Risk & Monitoring
+tags:
+  - Free Plan
+  - AI Safety
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SEA Observatory is listed under the Regulations section of the Awesome
+  Responsible AI directory. It focuses on AI safety in Asia.
+
+
+  ## Features
+
+
+  - AI safety monitoring in Asia
+
+  - Tracking AI safety initiatives and research
+
+
+  ## Pricing
+
+
+  Free access as a public resource.
+
+
+  ## Deployment
+
+
+  Web-based resource, accessed via browser.
+brand: SEA Observatory
+updated_at: 2026-11-28 02:44

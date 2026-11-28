@@ -1,0 +1,36 @@
+name: Model Inversion Attack ToolBox
+description: A Python tool for performing model inversion attacks on machine
+  learning models, used for testing privacy vulnerabilities and data leakage.
+source_url: https://github.com/ffhibnese/Model-Inversion-Attack-ToolBox
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - Model Inversion
+  - Privacy Testing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Model Inversion Attack ToolBox is a Python tool for performing model inversion
+  attacks.
+
+
+  ## Features
+
+
+  - Model inversion attacks
+
+  - Privacy vulnerability testing
+
+  - Data leakage assessment
+
+  - ML model security testing
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

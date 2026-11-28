@@ -1,0 +1,47 @@
+name: Agent Evidence Vocabulary
+description: Versioned CC0 vocabulary for adversarial-execution evidence claims,
+  with crosswalk templates, governance rules, and validation tooling. Repository
+  code and documentation are Apache-2.0.
+source_url: https://github.com/probityai/agent-evidence-vocabulary
+category: Frameworks & Standards
+tags:
+  - Open Source
+  - Apache 2.0
+  - CC0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  The Agent Evidence Vocabulary is a versioned CC0 vocabulary for
+  adversarial-execution evidence claims. It provides crosswalk templates,
+  governance rules, and validation tooling. The repository code and
+  documentation are licensed under Apache-2.0.
+
+
+  ## Category
+
+
+  Frameworks & Standards
+
+
+  ## Pricing
+
+
+  Open source, free to use.
+
+
+  ## License
+
+
+  Apache-2.0 (code and documentation); CC0 (vocabulary).
+
+
+  ## Source
+
+
+  Repository: https://github.com/probityai/agent-evidence-vocabulary
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

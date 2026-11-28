@@ -1,0 +1,37 @@
+name: ETSI TR 104 225
+description: ETSI Technical Report on Securing Artificial Intelligence - Privacy
+  aspects of AI/ML systems, published by the European Telecommunications
+  Standards Institute.
+source_url: https://www.etsi.org/deliver/etsi_tr/104200_104299/104225/01.01.01_60/tr_104225v010101p.pdf
+category: Frameworks & Standards
+tags:
+  - etsi-standard
+  - ai-privacy
+  - privacy-aspects
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ETSI TR 104 225 V1.1.1 (2024-04) is a Technical Report on Securing Artificial
+  Intelligence - Privacy aspects of AI/ML systems, published by ETSI.
+
+
+  ## Status
+
+
+  Published
+
+
+  ## Scope
+
+
+  Securing Artificial Intelligence TC (SAI); Privacy aspects of AI/ML systems.
+
+
+  ## Availability
+
+
+  Available as PDF from the ETSI deliverables portal.
+brand: ETSI
+updated_at: 2026-11-28 02:44

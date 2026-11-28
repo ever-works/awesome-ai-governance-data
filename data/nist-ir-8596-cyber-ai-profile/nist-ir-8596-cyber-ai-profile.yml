@@ -1,0 +1,43 @@
+name: NIST IR 8596 (Cyber AI Profile)
+description: NIST profile crossing the Cybersecurity Framework 2.0 against AI in
+  three focus areas (Secure AI System Components, Defend with AI, Thwart
+  AI-Enabled Threats) across six CSF functions (Govern, Identify, Protect,
+  Detect, Respond, Recover). Preliminary Draft (December 2025).
+source_url: https://csrc.nist.gov/pubs/ir/8596/iprd
+category: Frameworks & Standards
+tags:
+  - NIST
+  - Cybersecurity Framework
+  - AI Risk
+featured: false
+markdown: >-
+  ## Overview
+
+
+  NIST IR 8596 (Cyber AI Profile) is a NIST profile crossing the Cybersecurity
+  Framework 2.0 against AI in three focus areas: Secure AI System Components,
+  Defend with AI, and Thwart AI-Enabled Threats. It operates across six CSF
+  functions: Govern, Identify, Protect, Detect, Respond, and Recover.
+  Preliminary Draft, December 2025.
+
+
+  ## Category
+
+
+  Frameworks & Standards
+
+
+  ## Pricing
+
+
+  Free government publication.
+
+
+  ## Source
+
+
+  Website: https://csrc.nist.gov/pubs/ir/8596/iprd
+brand: NIST
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

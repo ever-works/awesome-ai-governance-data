@@ -1,0 +1,30 @@
+name: vivid
+description: An R package for variable importance, part of the
+  Interpretability/Explicability subsection.
+source_url: https://cloud.r-project.org/web/packages/vivid/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - variable-importance
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  vivid is an R package for variable importance. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: vivid
+updated_at: 2026-11-28 02:44

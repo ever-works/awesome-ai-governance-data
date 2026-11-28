@@ -1,0 +1,41 @@
+name: AIREP (AI Runtime Evidence Protocol)
+description: An experimental, vendor-neutral runtime-evidence format for AI
+  decisions, control delivery, execution, and observed effects, with
+  signed/hash-linked artifacts and explicit missing or unevaluated states. It is
+  an open specification but not a ratified standard.
+source_url: https://github.com/halvrenofviryel/ai-runtime-evidence-protocol
+category: Frameworks & Standards
+tags:
+  - Open Source
+  - Specification
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AIREP (AI Runtime Evidence Protocol) is an experimental, vendor-neutral
+  runtime-evidence format for AI decisions, control delivery, execution, and
+  observed effects. It uses signed/hash-linked artifacts and supports explicit
+  missing or unevaluated states.
+
+
+  ## Category
+
+
+  Frameworks & Standards
+
+
+  ## Pricing
+
+
+  Open specification, free to use. Not a ratified standard.
+
+
+  ## Source
+
+
+  Repository: https://github.com/halvrenofviryel/ai-runtime-evidence-protocol
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

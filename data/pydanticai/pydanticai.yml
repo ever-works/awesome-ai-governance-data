@@ -1,0 +1,36 @@
+name: PydanticAI
+description: Agent framework with type-safe tool definitions, structured
+  outputs, and dependency injection.
+source_url: https://github.com/pydantic/pydantic-ai
+category: AI Governance Platforms
+tags:
+  - open-source
+  - agent-framework
+  - type-safe
+  - structured-outputs
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PydanticAI is an agent framework that provides type-safe tool definitions,
+  structured outputs, and dependency injection for building LLM applications.
+
+
+  ## Features
+
+
+  - Type-safe tool definitions
+
+  - Structured outputs
+
+  - Dependency injection
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/pydantic/pydantic-ai
+brand: Pydantic
+images: []
+updated_at: 2026-11-28 02:44

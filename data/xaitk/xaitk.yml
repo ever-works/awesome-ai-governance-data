@@ -1,0 +1,42 @@
+name: XAITK
+description: A Python toolkit for explainable AI, created by DARPA.
+source_url: https://xaitk.org/
+category: Interpretability/Explicability
+tags:
+  - python
+  - xai
+  - darpa
+  - toolkit
+featured: false
+markdown: >-
+  ## Overview
+
+
+  XAITK is a Python toolkit for explainable AI. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Creator
+
+
+  DARPA
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+
+
+  ## Website
+
+
+  https://xaitk.org/
+brand: DARPA
+updated_at: 2026-11-28 02:44

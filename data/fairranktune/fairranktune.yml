@@ -1,0 +1,37 @@
+name: FairRankTune
+description: A Python tool for fairness-aware ranking tuning, part of the
+  Fairness subsection in the Responsible AI tools directory.
+source_url: https://kcachel.github.io/fairranktune/
+category: Bias & Fairness Testing
+tags:
+  - python
+  - fairness
+  - ranking
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  FairRankTune is a Python tool for fairness-aware ranking tuning. Part of the
+  Fairness subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Category
+
+
+  Fairness
+
+
+  ## Website
+
+
+  https://kcachel.github.io/fairranktune/
+brand: kcachel
+updated_at: 2026-11-28 02:44

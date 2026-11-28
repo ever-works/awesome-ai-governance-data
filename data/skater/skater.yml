@@ -1,0 +1,50 @@
+name: Skater
+description: A Python library for model interpretability, created by Oracle.
+source_url: https://github.com/oracle/Skater
+category: Interpretability/Explicability
+tags:
+  - open-source
+  - python
+  - oracle
+  - interpretability
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Skater is a Python library for model interpretability. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Features
+
+
+  - Model interpretability
+
+  - Oracle integration
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  Oracle
+
+
+  ## Repository
+
+
+  https://github.com/oracle/Skater
+brand: Oracle
+updated_at: 2026-11-28 02:44

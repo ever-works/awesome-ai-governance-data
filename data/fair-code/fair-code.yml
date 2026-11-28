@@ -1,0 +1,41 @@
+name: Fair Code
+description: Audits real-world-style AI decision systems (criminal justice,
+  hiring, lending, insurance, welfare, hospital readmission, tenant screening)
+  for algorithmic bias, pairing a biased baseline with a mitigated version and
+  measured before/after fairness metrics.
+source_url: https://github.com/yakew7/Fair-Code
+category: Bias & Fairness Testing
+tags:
+  - open-source
+  - bias-auditing
+  - algorithmic-fairness
+  - fairness-metrics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fair Code is a toolkit for auditing real-world-style AI decision systems for
+  algorithmic bias.
+
+
+  ## Features
+
+
+  - Audits AI decision systems across criminal justice, hiring, lending,
+  insurance, welfare, hospital readmission, and tenant screening
+
+  - Algorithmic bias detection
+
+  - Pairs biased baseline with mitigated version
+
+  - Measured before/after fairness metrics
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/yakew7/Fair-Code
+brand: yakew7
+images: []
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,36 @@
+name: RSL (Rights Sharing License)
+description: An open standard focused on content licensing, published at
+  rslstandard.org. It is an emerging standard that still needs to gain traction
+  in the market.
+source_url: https://rslstandard.org
+category: Frameworks & Standards
+tags:
+  - open-standard
+  - content-licensing
+  - ai-licensing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  RSL is an open standard focused on content licensing, mentioned in the
+  Standards Database section. It still needs to gain traction in the market.
+
+
+  ## Status
+
+
+  Emerging
+
+
+  ## Scope
+
+
+  Content licensing standard.
+
+
+  ## Availability
+
+
+  Available at rslstandard.org.
+updated_at: 2026-11-28 02:44

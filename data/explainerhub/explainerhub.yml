@@ -1,0 +1,43 @@
+name: ExplainerHub
+description: A Python explainer dashboard tool, part of the
+  Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://explainerdashboard.readthedocs.io/en/latest/index.html
+category: Interpretability/Explicability
+tags:
+  - python
+  - explainer-dashboard
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ExplainerHub is a Python explainer dashboard tool. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/oegedijk/explainerdashboard
+
+
+  ## Website
+
+
+  https://explainerdashboard.readthedocs.io/en/latest/index.html
+brand: oegedijk
+updated_at: 2026-11-28 02:44

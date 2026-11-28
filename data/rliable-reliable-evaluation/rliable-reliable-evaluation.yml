@@ -1,0 +1,35 @@
+name: rliable
+description: A Python library for reliable evaluation of reinforcement learning
+  and machine learning algorithms, providing statistically sound performance
+  comparison tools.
+source_url: https://github.com/google-research/rliable
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Reliability Evaluation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  rliable is a Python library for reliable evaluation of machine learning and
+  reinforcement learning algorithms.
+
+
+  ## Features
+
+
+  - Reliable evaluation
+
+  - Statistical performance comparison
+
+  - Reinforcement learning assessment
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: Google
+updated_at: 2026-11-28 02:44

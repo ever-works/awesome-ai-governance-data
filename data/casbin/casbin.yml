@@ -1,0 +1,33 @@
+name: Casbin
+description: Cross-language authorization library supporting ACL, RBAC, and ABAC
+  models. Available in Go, Python, Java, and more.
+source_url: https://github.com/casbin/casbin
+category: Frameworks & Standards
+tags:
+  - open-source
+  - self-hosted
+  - authorization
+  - rbac
+  - abac
+  - acl
+featured: false
+markdown: |-
+  ## Overview
+
+  Casbin is a cross-language authorization library.
+
+  ## Features
+
+  - ACL, RBAC, and ABAC models
+  - Available in Go, Python, Java, and more
+  - Cross-language
+
+  ## Deployment
+
+  Self-hosted (library)
+
+  ## License
+
+  Not specified
+brand: Casbin
+updated_at: 2026-11-28 02:44

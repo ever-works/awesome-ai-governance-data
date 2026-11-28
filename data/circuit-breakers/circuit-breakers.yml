@@ -1,0 +1,31 @@
+name: Circuit Breakers
+description: An AI alignment tool developed by GraySwanAI, implemented in Python.
+source_url: https://github.com/GraySwanAI/circuit-breakers
+category: Frameworks & Standards
+tags:
+  - python
+  - ai-alignment
+  - open-source
+featured: false
+markdown: |-
+  ## Overview
+
+  Circuit Breakers is a Python tool for AI alignment, created by GraySwanAI.
+
+  ## Features
+
+  - AI alignment capabilities
+
+  ## Language
+
+  Python
+
+  ## License
+
+  Open source
+
+  ## Repository
+
+  https://github.com/GraySwanAI/circuit-breakers
+brand: GraySwanAI
+updated_at: 2026-11-28 02:44

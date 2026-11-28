@@ -1,0 +1,35 @@
+name: LiteLLM
+description: Unified LLM gateway with spend tracking, rate limiting, guardrails,
+  and access controls across 100+ LLM providers.
+source_url: https://github.com/BerriAI/litellm
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - gateway
+  - llm
+  - api
+featured: false
+markdown: |-
+  ## Overview
+
+  LiteLLM is a unified LLM gateway with governance features.
+
+  ## Features
+
+  - Unified LLM gateway
+  - Spend tracking
+  - Rate limiting
+  - Guardrails
+  - Access controls
+  - 100+ LLM providers
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Not specified
+brand: LiteLLM
+updated_at: 2026-11-28 02:44

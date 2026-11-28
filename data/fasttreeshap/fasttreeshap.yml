@@ -1,0 +1,44 @@
+name: fasttreeshap
+description: A Python library for fast TreeSHAP computation, created by
+  LinkedIn, part of the Interpretability/Explicability subsection.
+source_url: https://github.com/linkedin/fasttreeshap
+category: Interpretability/Explicability
+tags:
+  - open-source
+  - python
+  - linkedin
+  - shap
+  - treeshap
+featured: false
+markdown: >-
+  ## Overview
+
+
+  fasttreeshap is a Python library for fast TreeSHAP computation. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  LinkedIn
+
+
+  ## Repository
+
+
+  https://github.com/linkedin/fasttreeshap
+brand: LinkedIn
+updated_at: 2026-11-28 02:44

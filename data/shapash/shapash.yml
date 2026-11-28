@@ -1,0 +1,36 @@
+name: Shapash
+description: A Python library for model interpretability, part of the
+  Interpretability/Explicability subsection.
+source_url: https://github.com/maif/shapash
+category: Interpretability/Explicability
+tags:
+  - python
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Shapash is a Python library for model interpretability. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/maif/shapash
+brand: maif
+updated_at: 2026-11-28 02:44

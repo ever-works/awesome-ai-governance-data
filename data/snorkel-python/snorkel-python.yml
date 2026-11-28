@@ -1,0 +1,37 @@
+name: Snorkel
+description: A Python framework for programmatically building, managing, and
+  training machine learning models using weak supervision and synthetic data.
+source_url: https://github.com/snorkel-team/snorkel
+category: AI Inventories & Registries
+tags:
+  - Python
+  - Open Source
+  - Weak Supervision
+  - Synthetic Data
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Snorkel is a Python framework for programmatically building ML models using
+  weak supervision and synthetic data.
+
+
+  ## Features
+
+
+  - Weak supervision
+
+  - Programmatic labeling
+
+  - Synthetic data
+
+  - Model training
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: snorkel-team
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,44 @@
+name: ExplainaBoard
+description: A Python tool for NLP model explainability, created by Carnegie
+  Mellon University, part of the Interpretability/Explicability subsection.
+source_url: https://github.com/neulab/ExplainaBoard
+category: Interpretability/Explicability
+tags:
+  - python
+  - nlp
+  - explainability
+  - carnegie-mellon
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ExplainaBoard is a Python tool for NLP model explainability. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  Carnegie Mellon University
+
+
+  ## Repository
+
+
+  https://github.com/neulab/ExplainaBoard
+brand: Carnegie Mellon University
+updated_at: 2026-11-28 02:44

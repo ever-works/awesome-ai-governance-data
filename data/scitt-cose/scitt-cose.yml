@@ -1,0 +1,49 @@
+name: scitt-cose
+description: "Payload-agnostic IETF SCITT + COSE verification substrate
+  (Python): verifies Signed Statements and RFC 9162 SHA-256 Receipts with
+  inclusion/consistency proofs, offline. Open source to run yourself, or hit the
+  free community verify service at verify.agentactioncapsule.org to check a
+  receipt without trusting the issuer. Apache-2.0."
+source_url: https://github.com/action-state-group/scitt-cose
+category: Frameworks & Standards
+tags:
+  - open-source
+  - SCITT
+  - COSE
+  - Apache-2.0
+  - verification
+  - receipts
+featured: false
+markdown: >-
+  ## Overview
+
+
+  scitt-cose is a payload-agnostic IETF SCITT + COSE verification substrate
+  implemented in Python. It verifies Signed Statements and RFC 9162 SHA-256
+  Receipts with inclusion/consistency proofs, offline.
+
+
+  ## Features
+
+
+  - Payload-agnostic IETF SCITT + COSE verification
+
+  - Verifies Signed Statements
+
+  - Verifies RFC 9162 SHA-256 Receipts
+
+  - Inclusion/consistency proofs
+
+  - Offline verification
+
+  - Free community verify service
+
+
+  ## Pricing
+
+
+  Open source under the Apache-2.0 license. Repository:
+  https://github.com/action-state-group/scitt-cose
+brand: action-state-group
+images: []
+updated_at: 2026-11-28 02:44

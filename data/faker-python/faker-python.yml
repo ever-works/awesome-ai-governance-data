@@ -1,0 +1,27 @@
+name: Faker
+description: A Python library for generating fake data, useful for testing,
+  privacy preservation, and synthetic dataset creation.
+source_url: https://pypi.org/project/Faker/
+category: Privacy
+tags:
+  - Python
+  - Open Source
+  - Synthetic Data
+  - Data Generation
+featured: false
+markdown: |-
+  ## Overview
+
+  Faker is a Python library for generating fake data.
+
+  ## Features
+
+  - Fake data generation
+  - Testing data creation
+  - Privacy preservation
+  - Synthetic datasets
+
+  ## Pricing
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,36 @@
+name: Feathr
+description: A Python feature store for machine learning, part of the Feature
+  Stores subsection in the Responsible AI tools directory.
+source_url: https://github.com/feathr-ai/feathr
+category: AI Inventories & Registries
+tags:
+  - python
+  - feature-store
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Feathr is a Python feature store for machine learning. Part of the Feature
+  Stores subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/feathr-ai/feathr
+brand: feathr-ai
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,27 @@
+name: NB Defense
+description: A Python tool for Jupyter notebook security, providing security
+  scanning and vulnerability detection for notebook-based AI and ML workflows.
+source_url: https://nbdefense.ai
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - Notebook Security
+  - Jupyter
+featured: false
+markdown: |-
+  ## Overview
+
+  NB Defense is a Python tool for Jupyter notebook security.
+
+  ## Features
+
+  - Notebook security scanning
+  - Vulnerability detection
+  - Jupyter notebook protection
+  - ML workflow security
+
+  ## Pricing
+
+  Pricing information not available.
+updated_at: 2026-11-28 02:44

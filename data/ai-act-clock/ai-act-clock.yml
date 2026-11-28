@@ -1,0 +1,37 @@
+name: The AI Act Clock
+description: The AI Act Clock is an AI Act obligation and deadline questionnaire
+  with an open JSON ruleset, helping organizations track EU AI Act compliance
+  deadlines.
+source_url: https://ascentis-ai.com/ai-act-clock/
+category: EU AI Act Compliance
+tags:
+  - Free Plan
+  - Open Source
+  - Self-Hosted
+featured: false
+markdown: >-
+  ## Overview
+
+
+  The AI Act Clock is an AI Act obligation and deadline questionnaire with an
+  open JSON ruleset, supporting EU AI Act compliance deadline tracking.
+
+
+  ## Features
+
+
+  - AI Act obligation questionnaire
+
+  - Deadline tracking
+
+  - Open JSON ruleset
+
+  - Compliance timeline management
+
+
+  ## Pricing
+
+
+  Free.
+brand: Ascentis AI
+updated_at: 2026-11-28 02:44

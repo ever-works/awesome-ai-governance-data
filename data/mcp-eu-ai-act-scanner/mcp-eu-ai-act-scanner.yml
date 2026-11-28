@@ -1,0 +1,45 @@
+name: MCP EU AI Act Scanner
+description: MCP EU AI Act Scanner is an open-source tool that scans codebases
+  for EU AI Act and GDPR compliance gaps and generates auditor-ready Annex IV
+  evidence packages.
+source_url: https://github.com/ark-forge/mcp-eu-ai-act
+category: EU AI Act Compliance
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+markdown: >-
+  ## Overview
+
+
+  MCP EU AI Act Scanner is an open-source scanner that analyzes codebases for EU
+  AI Act and GDPR compliance gaps, generating auditor-ready Annex IV evidence
+  packages.
+
+
+  ## Features
+
+
+  - Codebase scanning for compliance gaps
+
+  - EU AI Act compliance checking
+
+  - GDPR compliance checking
+
+  - Annex IV evidence package generation
+
+  - Auditor-ready documentation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+
+
+  ## Repository
+
+
+  https://github.com/ark-forge/mcp-eu-ai-act
+brand: ark-forge
+updated_at: 2026-11-28 02:44

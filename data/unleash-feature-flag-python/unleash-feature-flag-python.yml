@@ -1,0 +1,25 @@
+name: Unleash
+description: An open-source feature flag management system for controlling
+  feature rollouts and targeting in applications.
+source_url: https://www.getunleash.io
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Feature Flags
+featured: false
+markdown: |-
+  ## Overview
+
+  Unleash is an open-source feature flag management system.
+
+  ## Features
+
+  - Feature flag management
+  - Feature rollouts
+  - Targeting controls
+
+  ## Pricing
+
+  Open-source with commercial options available.
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,35 @@
+name: Open Policy Agent (OPA)
+description: CNCF general-purpose policy engine. Decouples policy decisions from
+  application logic using the Rego language. Widely deployed for Kubernetes and
+  API authorization.
+source_url: https://github.com/open-policy-agent/opa
+category: Frameworks & Standards
+tags:
+  - open-source
+  - self-hosted
+  - cncf
+  - rego
+  - policy-engine
+  - kubernetes
+featured: false
+markdown: |-
+  ## Overview
+
+  Open Policy Agent (OPA) is a CNCF general-purpose policy engine.
+
+  ## Features
+
+  - Decouples policy decisions from application logic
+  - Rego language
+  - Widely deployed for Kubernetes and API authorization
+  - CNCF project
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Apache-2.0
+brand: CNCF
+updated_at: 2026-11-28 02:44

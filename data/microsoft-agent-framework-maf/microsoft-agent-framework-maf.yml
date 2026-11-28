@@ -1,0 +1,44 @@
+name: Microsoft Agent Framework (MAF)
+description: Microsoft's multi-agent orchestration framework for Python and
+  .NET, with migration paths from Semantic Kernel and AutoGen.
+  Governance-relevant pieces are human-in-the-loop workflow steps,
+  checkpointing, and built-in OpenTelemetry tracing.
+source_url: https://github.com/microsoft/agent-framework
+category: AI Governance Platforms
+tags:
+  - open-source
+  - multi-agent-orchestration
+  - opentelemetry
+  - human-in-the-loop
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Microsoft Agent Framework (MAF) is a multi-agent orchestration framework for
+  Python and .NET with migration paths from Semantic Kernel and AutoGen.
+
+
+  ## Features
+
+
+  - Multi-agent orchestration framework
+
+  - Python and .NET support
+
+  - Migration paths from Semantic Kernel and AutoGen
+
+  - Human-in-the-loop workflow steps
+
+  - Checkpointing
+
+  - Built-in OpenTelemetry tracing
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/microsoft/agent-framework
+brand: Microsoft
+images: []
+updated_at: 2026-11-28 02:44

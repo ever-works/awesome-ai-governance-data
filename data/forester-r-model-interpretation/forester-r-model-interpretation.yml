@@ -1,0 +1,34 @@
+name: forester
+description: An R package for extracting and visualizing decision rules from
+  tree-based models, enabling model interpretation and rule extraction.
+source_url: https://modeloriented.github.io/forester/
+category: Interpretability/Explicability
+tags:
+  - R
+  - Open Source
+  - Model Interpretation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  forester is an R package for extracting and visualizing decision rules from
+  tree-based models.
+
+
+  ## Features
+
+
+  - Decision rule extraction
+
+  - Model visualization
+
+  - Tree-based model interpretation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: ModelOriented
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,29 @@
+name: RAXE
+description: A Python tool for AI security and red teaming, providing
+  capabilities for testing and improving model robustness against adversarial
+  attacks.
+source_url: https://github.com/raxe-ai/raxe-ce
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - AI Security
+  - Red Teaming
+featured: false
+markdown: |-
+  ## Overview
+
+  RAXE is a Python tool for AI security and red teaming.
+
+  ## Features
+
+  - AI security testing
+  - Red teaming
+  - Model robustness testing
+  - Adversarial attack testing
+
+  ## Pricing
+
+  Free and open-source.
+brand: raxe-ai
+updated_at: 2026-11-28 02:44

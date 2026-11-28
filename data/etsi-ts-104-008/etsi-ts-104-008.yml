@@ -1,0 +1,40 @@
+name: ETSI TS 104 008
+description: ETSI Technical Specification on Methods for Testing & Specification
+  - Continuous Auditing Based Conformity Assessment for AI-enabled systems,
+  published by the European Telecommunications Standards Institute.
+source_url: https://www.etsi.org/deliver/etsi_ts/104000_104099/104008/01.01.01_60/ts_104008v010101p.pdf
+category: Frameworks & Standards
+tags:
+  - etsi-standard
+  - continuous-auditing
+  - conformity-assessment
+  - ai-enabled-systems
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ETSI TS 104 008 V1.1.1 (2026-01) is a Technical Specification on Methods for
+  Testing & Specification - Continuous Auditing Based Conformity Assessment for
+  AI-enabled systems, published by ETSI.
+
+
+  ## Status
+
+
+  Published
+
+
+  ## Scope
+
+
+  Methods for Testing & Specification (MTS); Continuous Auditing Based
+  Conformity Assessment for AI-enabled systems.
+
+
+  ## Availability
+
+
+  Available as PDF from the ETSI deliverables portal.
+brand: ETSI
+updated_at: 2026-11-28 02:44

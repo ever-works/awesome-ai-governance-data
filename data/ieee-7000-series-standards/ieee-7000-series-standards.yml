@@ -1,0 +1,55 @@
+name: IEEE 7000 Series Standards
+description: IEEE standards series covering ethical considerations in AI
+  including Transparency (P7001), Data Privacy (P7002), Algorithmic Bias
+  (P7003), and Wellbeing Metrics (P7010), providing a framework for ethically
+  aligned AI design.
+source_url: https://ethicsinaction.ieee.org/p7000/
+category: Frameworks & Standards
+tags:
+  - standards
+  - ethics
+  - ieee
+  - ai-ethics
+  - framework
+featured: false
+markdown: >-
+  ## Overview
+
+
+  The IEEE 7000 Series Standards are a collection of IEEE standards addressing
+  ethical considerations in AI system design and deployment. The series includes
+  standards for transparency, data privacy, algorithmic bias, and wellbeing
+  metrics, providing a framework for ethically aligned AI development.
+
+
+  ## Features
+
+
+  - P7001: Transparency of Autonomous Systems
+
+  - P7002: Data Privacy Process
+
+  - P7003: Algorithmic Bias Considerations
+
+  - P7010: Wellbeing Metrics
+
+  - Ethically aligned design framework
+
+  - IEEE standards development process
+
+
+  ## Pricing
+
+
+  Standards documents may require purchase from IEEE.
+
+
+  ## Deployment
+
+
+  Standards series / framework documentation.
+brand: IEEE
+brand_logo_url: https://ethicsinaction.ieee.org/wp-content/uploads/2019/04/IEEE_EA_logo.png
+images:
+  - https://ethicsinaction.ieee.org/wp-content/uploads/2019/04/IEEE_EA_logo.png
+updated_at: 2026-11-28 02:44

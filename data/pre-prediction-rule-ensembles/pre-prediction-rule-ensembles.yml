@@ -1,0 +1,30 @@
+name: "pre: Prediction Rule Ensembles"
+description: An R package for Prediction Rule Ensembles, part of the
+  Interpretability/Explicability subsection.
+source_url: https://cran.r-project.org/web/packages/pre/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - prediction-rules
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  pre: Prediction Rule Ensembles is an R package. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: pre
+updated_at: 2026-11-28 02:44

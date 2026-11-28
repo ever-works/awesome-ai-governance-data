@@ -1,0 +1,24 @@
+name: drifter
+description: An R package for drift detection, part of the Drift subsection in
+  the Responsible AI tools directory.
+source_url: https://cran.r-project.org/web/packages/drifter/
+category: Model Risk & Monitoring
+tags:
+  - r
+  - drift-detection
+  - open-source
+featured: false
+markdown: |-
+  ## Overview
+
+  drifter is an R package for drift detection included in the Drift subsection.
+
+  ## Language
+
+  R
+
+  ## Category
+
+  Drift
+brand: drifter
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,54 @@
+name: PySyft
+description: Open-source library from OpenMined for secure and private deep
+  learning. Supports federated learning, secure computation, and differential
+  privacy for privacy-preserving machine learning.
+source_url: https://github.com/OpenMined/PySyft
+category: Security Testing
+tags:
+  - open-source
+  - federated-learning
+  - secure-computation
+  - privacy-preserving-ml
+  - python
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PySyft is an open-source library from OpenMined for secure and private deep
+  learning. It enables federated learning, secure multi-party computation, and
+  differential privacy for training machine learning models on distributed data
+  without sharing raw data.
+
+
+  ## Features
+
+
+  - Federated learning for distributed model training
+
+  - Secure multi-party computation (SMPC)
+
+  - Differential privacy integration
+
+  - Encrypted computation and remote execution
+
+  - Support for PyTorch, TensorFlow, and other frameworks
+
+  - Python library with PyGrid and PyNode infrastructure
+
+
+  ## License
+
+
+  BSD 3-Clause
+
+
+  ## Repository
+
+
+  https://github.com/OpenMined/PySyft
+brand: OpenMined
+brand_logo_url: https://github.com/OpenMined/PySyft/raw/master/docs/_static/logo.png
+images:
+  - https://github.com/OpenMined/PySyft/raw/master/docs/_static/logo.png
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,37 @@
+name: explabox
+description: A Python explainability tool created by National Police Lab AI,
+  part of the Interpretability/Explicability subsection.
+source_url: https://explabox.readthedocs.io/en/latest/index.html
+category: Interpretability/Explicability
+tags:
+  - python
+  - explainability
+  - national-police-lab-ai
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  explabox is a Python explainability tool created by National Police Lab AI.
+  Part of the Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Creator
+
+
+  National Police Lab AI
+
+
+  ## Website
+
+
+  https://explabox.readthedocs.io/en/latest/index.html
+brand: National Police Lab AI
+updated_at: 2026-11-28 02:44

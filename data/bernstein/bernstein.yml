@@ -1,0 +1,39 @@
+name: Bernstein
+description: Open-source AI agent governance engine that lets teams write
+  governance rules declaratively; Bernstein enforces them at runtime and
+  produces verifiable, replayable records of agent behavior. It is free to use
+  and released under the Apache-2.0 license.
+source_url: https://bernstein.run
+category: AI Governance Platforms
+tags:
+  - open-source
+  - apache-2.0
+  - agent-governance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Bernstein is an open-source AI agent governance tool. Governance rules are
+  written declaratively, and Bernstein enforces them while producing verifiable,
+  replayable evidence records of what agents did.
+
+
+  ## Features
+
+
+  - Declarative governance rule definition for AI agents
+
+  - Runtime enforcement of governance rules
+
+  - Verifiable, replayable execution records
+
+  - CLI, MCP, hooks, and supported proxy paths
+
+
+  ## Pricing
+
+
+  Free and open-source under the Apache-2.0 license.
+brand: Bernstein
+updated_at: 2026-11-28 02:44

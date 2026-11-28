@@ -1,0 +1,24 @@
+name: Data Breach
+description: A consumer-facing service for checking data breach exposure and
+  personal information security.
+source_url: https://databreach.com
+category: Security Testing
+tags:
+  - Consumer
+  - Data Breach
+  - Security
+featured: false
+markdown: |-
+  ## Overview
+
+  Data Breach is a consumer-facing service for checking data breach exposure.
+
+  ## Features
+
+  - Data breach checking
+  - Personal information security
+
+  ## Pricing
+
+  Pricing information not available.
+updated_at: 2026-11-28 02:44

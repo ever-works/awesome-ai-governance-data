@@ -1,0 +1,40 @@
+name: Garak
+description: LLM vulnerability scanner from NVIDIA. Probes for hallucination,
+  data leakage, prompt injection, toxicity, and more.
+source_url: https://github.com/NVIDIA/garak
+category: Security Testing
+tags:
+  - open-source
+  - llm-vulnerability-scanner
+  - nvidia
+  - prompt-injection
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Garak is an LLM vulnerability scanner from NVIDIA that probes for
+  hallucination, data leakage, prompt injection, toxicity, and more.
+
+
+  ## Features
+
+
+  - LLM vulnerability scanner
+
+  - Hallucination detection
+
+  - Data leakage detection
+
+  - Prompt injection testing
+
+  - Toxicity detection
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/NVIDIA/garak
+brand: NVIDIA
+images: []
+updated_at: 2026-11-28 02:44

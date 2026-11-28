@@ -1,0 +1,37 @@
+name: TextAttack
+description: A Python framework for adversarial attacks, data augmentation, and
+  adversarial training in NLP, used for testing model robustness.
+source_url: https://github.com/QData/TextAttack
+category: Red Teaming
+tags:
+  - Python
+  - Open Source
+  - NLP
+  - Adversarial Attacks
+featured: false
+markdown: >-
+  ## Overview
+
+
+  TextAttack is a Python framework for adversarial attacks, data augmentation,
+  and adversarial training in NLP.
+
+
+  ## Features
+
+
+  - Adversarial attacks
+
+  - Data augmentation
+
+  - Adversarial training
+
+  - NLP model robustness
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: QData
+updated_at: 2026-11-28 02:44

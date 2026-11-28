@@ -1,0 +1,39 @@
+name: Tensorflow Privacy
+description: A Google Python library for training machine learning models with
+  differential privacy using TensorFlow, providing privacy guarantees for ML
+  applications.
+source_url: https://github.com/tensorflow/privacy
+category: Privacy
+tags:
+  - Python
+  - Open Source
+  - Differential Privacy
+  - TensorFlow
+  - Google
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Tensorflow Privacy is a Google Python library for training machine learning
+  models with differential privacy.
+
+
+  ## Features
+
+
+  - Differentially private training
+
+  - TensorFlow integration
+
+  - Privacy guarantees
+
+  - Machine learning
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: Google
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,37 @@
+name: Safety CLI
+description: A Python tool from PyUp for scanning Python dependencies for known
+  security vulnerabilities, used for securing AI and ML codebases.
+source_url: https://github.com/pyupio/safety
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - Dependency Scanning
+  - Vulnerability Detection
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Safety CLI is a Python tool from PyUp for scanning Python dependencies for
+  known security vulnerabilities.
+
+
+  ## Features
+
+
+  - Dependency scanning
+
+  - Vulnerability detection
+
+  - Security scanning
+
+  - Python codebase security
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: PyUp
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,53 @@
+name: Asqav
+description: Python and TypeScript SDK that writes hash-chained receipts for
+  agent decisions. A receipt records a decision and the bytes that passed
+  through; it does not prove the action ran, or ran once. Cloud-issued receipts
+  are signed server-side with ML-DSA-65, so the agent never holds that key;
+  locally signed receipts use Ed25519 or ES256. Receipts verify offline, and
+  cloud receipts also through a public endpoint without an account. Adapters for
+  LangChain, CrewAI, LlamaIndex, Haystack, Strands, smolagents and the OpenAI
+  Agents SDK. Elastic License 2.0.
+source_url: https://github.com/jagmarques/asqav-sdk
+category: Frameworks & Standards
+tags:
+  - open-source
+  - hash-chained-receipts
+  - elastic-license-2.0
+  - ml-dsa-65
+  - adapters
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Asqav is a Python and TypeScript SDK that writes hash-chained receipts for
+  agent decisions.
+
+
+  ## Features
+
+
+  - Hash-chained receipts for agent decisions
+
+  - Python and TypeScript SDKs
+
+  - Cloud-issued receipts signed server-side with ML-DSA-65
+
+  - Locally signed receipts use Ed25519 or ES256
+
+  - Offline receipt verification
+
+  - Cloud receipts verifiable through public endpoint without account
+
+  - Adapters for LangChain, CrewAI, LlamaIndex, Haystack, Strands, smolagents
+  and OpenAI Agents SDK
+
+
+  ## Pricing
+
+
+  Open source under the Elastic License 2.0. Repository:
+  https://github.com/jagmarques/asqav-sdk
+brand: jagmarques
+images: []
+updated_at: 2026-11-28 02:44

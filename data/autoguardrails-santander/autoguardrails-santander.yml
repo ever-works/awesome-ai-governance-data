@@ -1,0 +1,38 @@
+name: Autoguardrails
+description: A Python tool from Santander for automated guardrails in AI
+  systems, providing safety and constraint enforcement for machine learning
+  models.
+source_url: https://github.com/SantanderAI/autoguardrails
+category: AI Governance Platforms
+tags:
+  - Python
+  - Open Source
+  - Guardrails
+  - Santander
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Autoguardrails is a Python tool from Santander for automated guardrails in AI
+  systems.
+
+
+  ## Features
+
+
+  - Automated guardrails
+
+  - Safety enforcement
+
+  - Constraint enforcement
+
+  - AI safety
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: Santander
+updated_at: 2026-11-28 02:44

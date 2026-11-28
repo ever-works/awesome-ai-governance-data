@@ -1,0 +1,37 @@
+name: "EDFfair: Explicitly Deweighted Features"
+description: An R package for explicitly deweighted features in fairness-aware
+  machine learning, part of the Fairness subsection.
+source_url: https://github.com/matloff/EDFfair
+category: Bias & Fairness Testing
+tags:
+  - r
+  - fairness
+  - feature-deweighting
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  EDFfair: Explicitly Deweighted Features is an R package for fairness-aware
+  machine learning. Part of the Fairness subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/matloff/EDFfair
+brand: matloff
+updated_at: 2026-11-28 02:44

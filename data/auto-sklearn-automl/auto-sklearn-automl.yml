@@ -1,0 +1,39 @@
+name: Auto-Sklearn
+description: An automated machine learning toolkit that automates the selection
+  and hyperparameter tuning of scikit-learn models using Bayesian optimization
+  and meta-learning.
+source_url: https://github.com/automl/auto-sklearn
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - AutoML
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Auto-Sklearn is an automated machine learning toolkit that automates model
+  selection and hyperparameter tuning for scikit-learn models.
+
+
+  ## Features
+
+
+  - Automated model selection
+
+  - Hyperparameter tuning
+
+  - Bayesian optimization
+
+  - Meta-learning
+
+  - scikit-learn integration
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: AutoML
+updated_at: 2026-11-28 02:44

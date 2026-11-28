@@ -1,0 +1,58 @@
+name: YYLO
+description: "Command-line orchestrator that governs coding-agent repository
+  changes: each task freezes the protected target SHA and runs in a dedicated
+  branch/worktree behind typed task, validation, merge, and release-readiness
+  boundaries; the merge queue owns risk-based review and stops as
+  REVIEW_FINDINGS_EXHAUSTED instead of starting an unbounded review loop; runs
+  retain declared receipt hashes and terminal manifests as receipt-backed
+  repository changes. MIT, on npm as @yylo/cli; orchestrates Pi and Codex
+  subagents."
+source_url: https://github.com/yylo-dev/yylo
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - mit
+  - cli
+  - coding-agents
+featured: false
+markdown: >-
+  ## Overview
+
+
+  YYLO is a command-line orchestrator for governing coding-agent repository
+  changes.
+
+
+  ## Features
+
+
+  - Freezes protected target SHA per task
+
+  - Dedicated branch/worktree
+
+  - Typed task, validation, merge, and release-readiness boundaries
+
+  - Risk-based review merge queue
+
+  - Stops as REVIEW_FINDINGS_EXHAUSTED
+
+  - Declared receipt hashes and terminal manifests
+
+  - Orchestrates Pi and Codex subagents
+
+  - npm package: @yylo/cli
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  MIT
+brand: YYLO
+updated_at: 2026-11-28 02:44

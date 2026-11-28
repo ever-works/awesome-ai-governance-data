@@ -1,0 +1,29 @@
+name: AIluminate
+description: A benchmark for AI safety by MLCommons.
+source_url: https://mlcommons.org/ailuminate/
+category: Model Risk & Monitoring
+tags:
+  - mlcommons
+  - ai-safety
+  - benchmark
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AIluminate is a benchmark for AI safety by MLCommons. Part of the LLM
+  Evaluations and Benchmarks section.
+
+
+  ## Category
+
+
+  LLM Evaluations and Benchmarks
+
+
+  ## Website
+
+
+  https://mlcommons.org/ailuminate/
+brand: MLCommons
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,45 @@
+name: Commit
+description: Supply chain trust scoring for npm, PyPI, Cargo, and Go packages.
+  Scores maintainer concentration, OIDC publisher gaps, and release consistency
+  to surface high-risk dependency patterns that vulnerability databases miss.
+  CLI, GitHub Action, IDE hooks, REST API, and MCP server.
+source_url: https://getcommit.dev
+category: Security Testing
+tags:
+  - commercial
+  - supply-chain-scoring
+  - npm
+  - pypi
+  - cargo
+  - go
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Commit is a supply chain trust scoring tool for npm, PyPI, Cargo, and Go
+  packages.
+
+
+  ## Features
+
+
+  - Supply chain trust scoring
+
+  - Scores maintainer concentration
+
+  - OIDC publisher gap detection
+
+  - Release consistency checking
+
+  - CLI, GitHub Action, IDE hooks, REST API, and MCP server
+
+
+  ## Pricing
+
+
+  Commercial. Website: https://getcommit.dev
+brand: Commit
+brand_logo_url: https://getcommit.dev/favicon.svg
+images: []
+updated_at: 2026-11-28 02:44

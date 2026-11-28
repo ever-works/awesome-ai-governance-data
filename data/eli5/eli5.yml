@@ -1,0 +1,37 @@
+name: eli5
+description: A Python library for machine learning model interpretability, part
+  of the Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://github.com/TeamHG-Memex/eli5
+category: Interpretability/Explicability
+tags:
+  - python
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  eli5 is a Python library for machine learning model interpretability. Part of
+  the Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/TeamHG-Memex/eli5
+brand: TeamHG-Memex
+updated_at: 2026-11-28 02:44

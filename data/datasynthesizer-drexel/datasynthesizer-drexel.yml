@@ -1,0 +1,37 @@
+name: "DataSynthesizer: Privacy-Preserving Synthetic Datasets"
+description: A Python library from Drexel University and University of
+  Washington for generating privacy-preserving synthetic datasets.
+source_url: https://github.com/DataResponsibly/DataSynthesizer
+category: AI Inventories & Registries
+tags:
+  - Python
+  - Open Source
+  - Synthetic Data
+  - Privacy-Preserving
+  - Drexel University
+  - University of Washington
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DataSynthesizer is a Python library from Drexel University and University of
+  Washington for generating privacy-preserving synthetic datasets.
+
+
+  ## Features
+
+
+  - Privacy-preserving synthetic data
+
+  - Dataset generation
+
+  - Privacy protection
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: DataResponsibly
+updated_at: 2026-11-28 02:44

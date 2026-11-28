@@ -1,0 +1,39 @@
+name: AutoGen
+description: Multi-agent conversation framework with human oversight, code
+  execution sandboxing, and conversation policies.
+source_url: https://github.com/microsoft/autogen
+category: AI Governance Platforms
+tags:
+  - open-source
+  - multi-agent
+  - sandboxing
+  - human-in-the-loop
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AutoGen is a multi-agent conversation framework from Microsoft that supports
+  human oversight, code execution sandboxing, and conversation policies for
+  building agent-based applications.
+
+
+  ## Features
+
+
+  - Multi-agent conversation framework
+
+  - Human oversight capabilities
+
+  - Code execution sandboxing
+
+  - Conversation policies
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/microsoft/autogen
+brand: Microsoft
+images: []
+updated_at: 2026-11-28 02:44

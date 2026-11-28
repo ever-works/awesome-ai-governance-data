@@ -1,0 +1,46 @@
+name: CorvinOS
+description: Self-hosted agentic OS connecting local and cloud models to
+  Discord, Telegram, WhatsApp, Slack, and Email, with a fail-closed GDPR consent
+  gate, hash-chained audit log, and bot-disclosure controls. Python, Apache-2.0.
+source_url: https://github.com/CorvinLabs/CorvinOS
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - agentic-os
+  - Apache-2.0
+  - GDPR
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CorvinOS is a self-hosted agentic operating system that connects local and
+  cloud models to multiple messaging platforms including Discord, Telegram,
+  WhatsApp, Slack, and Email.
+
+
+  ## Features
+
+
+  - Self-hosted agentic OS
+
+  - Integration with Discord, Telegram, WhatsApp, Slack, and Email
+
+  - Fail-closed GDPR consent gate
+
+  - Hash-chained audit log
+
+  - Bot-disclosure controls
+
+  - Python implementation
+
+
+  ## Pricing
+
+
+  Open source under the Apache-2.0 license. Repository:
+  https://github.com/CorvinLabs/CorvinOS
+brand: CorvinLabs
+images: []
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,44 @@
+name: OxonFair
+description: A Python library for fairness analysis, created by Oxford Internet
+  Institute, part of the Fairness subsection in the Responsible AI tools
+  directory.
+source_url: https://github.com/oxfordinternetinstitute/oxonfair
+category: Bias & Fairness Testing
+tags:
+  - python
+  - fairness
+  - oxford-internet-institute
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  OxonFair is a Python library for fairness analysis, created by Oxford Internet
+  Institute. Part of the Fairness subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  Oxford Internet Institute
+
+
+  ## Repository
+
+
+  https://github.com/oxfordinternetinstitute/oxonfair
+brand: Oxford Internet Institute
+updated_at: 2026-11-28 02:44

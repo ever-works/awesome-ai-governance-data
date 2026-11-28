@@ -1,0 +1,48 @@
+name: ACI/AIP/AJSON (Agent Interoperability Specifications)
+description: "Open standards for agent interoperability and governance: Agent
+  Communication Interface (ACI), Agent Interaction Protocol (AIP), and Agent
+  JSON (AJSON) machine-readable agent manifests for discovery, delegation, and
+  governance."
+source_url: https://github.com/narko4u/aci-spec
+category: Frameworks & Standards
+tags:
+  - Open Source
+  - Apache 2.0
+  - IETF Draft
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ACI/AIP/AJSON are open standards for agent interoperability and governance.
+  They comprise the Agent Communication Interface (ACI), Agent Interaction
+  Protocol (AIP), and Agent JSON (AJSON) — machine-readable agent manifests for
+  discovery, delegation, and governance.
+
+
+  ## Category
+
+
+  Frameworks & Standards
+
+
+  ## Pricing
+
+
+  Open source, free to use.
+
+
+  ## License
+
+
+  Apache-2.0.
+
+
+  ## Source
+
+
+  Repository: https://github.com/narko4u/aci-spec
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

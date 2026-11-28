@@ -1,0 +1,36 @@
+name: Zennit
+description: A Python library for interpretability, part of the
+  Interpretability/Explicability subsection.
+source_url: https://github.com/chr5tphr/zennit
+category: Interpretability/Explicability
+tags:
+  - python
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Zennit is a Python library for interpretability. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/chr5tphr/zennit
+brand: chr5tphr
+updated_at: 2026-11-28 02:44

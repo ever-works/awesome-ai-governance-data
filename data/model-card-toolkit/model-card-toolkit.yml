@@ -1,0 +1,51 @@
+name: Model Card Toolkit
+description: Open-source library from Google/TensorFlow that automates the
+  generation of Model Cards for transparency reporting of machine learning
+  models.
+source_url: https://github.com/tensorflow/model-card-toolkit
+category: Frameworks & Standards
+tags:
+  - open-source
+  - model-documentation
+  - tensorflow
+  - transparency
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Model Card Toolkit is an open-source library from Google and TensorFlow that
+  automates the generation of Model Cards. Model Cards are standardized
+  documents that provide transparency about machine learning models, including
+  their purpose, performance, and ethical considerations.
+
+
+  ## Features
+
+
+  - Automated Model Card generation
+
+  - Integration with TensorFlow ML Metadata (MLMD)
+
+  - Schema-based Model Card structure
+
+  - Support for multiple model types
+
+  - Python library for programmatic use
+
+
+  ## License
+
+
+  Apache 2.0
+
+
+  ## Repository
+
+
+  https://github.com/tensorflow/model-card-toolkit
+brand: Google
+brand_logo_url: https://github.com/tensorflow/model-card-toolkit/raw/main/docs/images/mct_logo.png
+images:
+  - https://github.com/tensorflow/model-card-toolkit/raw/main/docs/images/mct_logo.png
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,42 @@
+name: Network Dissection
+description: A Python tool for neural network interpretation, created by MIT.
+source_url: http://netdissect.csail.mit.edu
+category: Interpretability/Explicability
+tags:
+  - python
+  - neural-networks
+  - interpretability
+  - mit
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Network Dissection is a Python tool for neural network interpretation. Part of
+  the Interpretability/Explicability subsection.
+
+
+  ## Features
+
+
+  - Neural network interpretation
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Creator
+
+
+  MIT
+
+
+  ## Website
+
+
+  http://netdissect.csail.mit.edu
+brand: MIT
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,38 @@
+name: LlamaIndex
+description: Data framework with observability callbacks, evaluation modules,
+  and structured output guarantees.
+source_url: https://github.com/run-llama/llama_index
+category: AI Governance Platforms
+tags:
+  - open-source
+  - data-framework
+  - observability
+  - evaluation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LlamaIndex is a data framework for LLM applications that provides
+  observability callbacks, evaluation modules, and structured output guarantees.
+
+
+  ## Features
+
+
+  - Data framework
+
+  - Observability callbacks
+
+  - Evaluation modules
+
+  - Structured output guarantees
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/run-llama/llama_index
+brand: LlamaIndex
+images: []
+updated_at: 2026-11-28 02:44

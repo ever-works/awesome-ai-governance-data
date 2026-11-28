@@ -1,0 +1,32 @@
+name: Gate22
+description: MCP gateway with role-based access control, audit logging, and
+  fine-grained permission management for tool access.
+source_url: https://github.com/aipotheosis-labs/gate22
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - mcp
+  - rbac
+featured: false
+markdown: |-
+  ## Overview
+
+  Gate22 is an MCP gateway for tool access control.
+
+  ## Features
+
+  - Role-based access control
+  - Audit logging
+  - Fine-grained permission management
+  - MCP gateway
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Not specified
+brand: Gate22
+updated_at: 2026-11-28 02:44

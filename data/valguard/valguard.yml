@@ -1,0 +1,50 @@
+name: ValGuard
+description: Hosted runtime validation and policy enforcement for LLM calls and
+  agent steps, with deterministic rules and shadow mode; free tier available.
+  Growth+ plans provide downloadable HMAC-signed evidence for individual
+  requests.
+source_url: https://valguard.ai
+category: AI Governance Platforms
+tags:
+  - hosted
+  - api
+  - free-tier
+  - llm-validation
+  - policy-enforcement
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ValGuard is a hosted runtime validation and policy enforcement platform for
+  LLM calls and agent steps.
+
+
+  ## Features
+
+
+  - Runtime validation
+
+  - Policy enforcement
+
+  - Deterministic rules
+
+  - Shadow mode
+
+  - Free tier
+
+  - HMAC-signed evidence for individual requests (Growth+ plans)
+
+
+  ## Deployment
+
+
+  Hosted (cloud)
+
+
+  ## Pricing
+
+
+  Free tier available; Growth+ plans (paid)
+brand: ValGuard
+updated_at: 2026-11-28 02:44

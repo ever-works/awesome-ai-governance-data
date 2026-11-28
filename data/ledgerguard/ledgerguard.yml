@@ -1,0 +1,54 @@
+name: LedgerGuard
+description: "Apache-2.0 TypeScript runtime that sits between an AI agent and a
+  PostgreSQL system of record: deterministic allow/deny/require-approval policy,
+  approvals bound to a plan id and version that agents cannot grant themselves,
+  typed allowlisted corrections instead of free SQL, and execute, verify and
+  commit in one transaction with a persisted idempotency key. Pre-1.0, Postgres
+  only, synthetic demo scenarios."
+source_url: https://github.com/Val1-IT/Arvanta-Ledgerguard
+category: AI Governance Platforms
+tags:
+  - open-source
+  - apache-2.0
+  - self-hosted
+  - typescript
+  - postgresql
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LedgerGuard is an Apache-2.0 TypeScript runtime between an AI agent and a
+  PostgreSQL system of record.
+
+
+  ## Features
+
+
+  - Deterministic allow/deny/require-approval policy
+
+  - Approvals bound to plan id and version
+
+  - Typed allowlisted corrections instead of free SQL
+
+  - Execute, verify and commit in one transaction
+
+  - Persisted idempotency key
+
+  - Pre-1.0
+
+  - Postgres only
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  Apache-2.0
+brand: LedgerGuard
+updated_at: 2026-11-28 02:44

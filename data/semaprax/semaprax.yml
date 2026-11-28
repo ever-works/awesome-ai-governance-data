@@ -1,0 +1,46 @@
+name: SEMAPRAX
+description: Apache-2.0 experimental systems programming language whose compiler
+  gives declarations stable semantic identities, independently replays patch
+  evidence before supported mutations, and models explicit capability and
+  authority boundaries for agent-driven code changes. v0.2 pre-alpha; no
+  built-in model, autonomous agent, transport, keys, or production authority.
+source_url: https://wavect.io/semaprax/
+category: Frameworks & Standards
+tags:
+  - open-source
+  - apache-2.0
+  - programming-language
+  - experimental
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SEMAPRAX is an Apache-2.0 experimental systems programming language for
+  agent-driven code changes.
+
+
+  ## Features
+
+
+  - Stable semantic identities for declarations
+
+  - Independent replay of patch evidence
+
+  - Explicit capability and authority boundaries
+
+  - v0.2 pre-alpha
+
+
+  ## Deployment
+
+
+  Not applicable (programming language)
+
+
+  ## License
+
+
+  Apache-2.0
+brand: SEMAPRAX
+updated_at: 2026-11-28 02:44

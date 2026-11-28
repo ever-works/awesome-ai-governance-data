@@ -1,0 +1,36 @@
+name: fairmetrics
+description: An R package for fairness metrics, part of the Fairness subsection
+  in the Responsible AI tools directory.
+source_url: https://jianhuig.github.io/fairmetrics/
+category: Bias & Fairness Testing
+tags:
+  - r
+  - fairness-metrics
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  fairmetrics is an R package for fairness metrics. Part of the Fairness
+  subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Fairness
+
+
+  ## Website
+
+
+  https://jianhuig.github.io/fairmetrics/
+brand: jianhuig
+updated_at: 2026-11-28 02:44

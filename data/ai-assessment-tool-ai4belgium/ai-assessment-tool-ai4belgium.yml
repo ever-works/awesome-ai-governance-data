@@ -1,0 +1,43 @@
+name: AI Assessment Tool (AI4Belgium)
+description: AI Assessment Tool is an open-source interactive tool based on
+  ALTAI recommendations for assessing AI trustworthiness, supporting EU AI Act
+  compliance preparation.
+source_url: https://github.com/AI4Belgium/ai-assessment-tool
+category: EU AI Act Compliance
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AI Assessment Tool (AI4Belgium) is an open-source interactive tool based on
+  ALTAI (Assessment List for Trustworthy AI) recommendations for assessing AI
+  trustworthiness.
+
+
+  ## Features
+
+
+  - AI trustworthiness assessment
+
+  - ALTAI-based recommendations
+
+  - Interactive questionnaire
+
+  - EU AI Act compliance preparation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+
+
+  ## Repository
+
+
+  https://github.com/AI4Belgium/ai-assessment-tool
+brand: AI4Belgium
+updated_at: 2026-11-28 02:44

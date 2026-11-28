@@ -1,0 +1,44 @@
+name: AGT EU AI Act Compliance Checklist
+description: AGT EU AI Act Compliance Checklist maps Agent Governance Toolkit
+  controls to EU AI Act requirements, supporting compliance mapping and
+  validation.
+source_url: https://github.com/microsoft/agent-governance-toolkit/blob/main/docs/compliance/eu-ai-act-checklist.md
+category: Frameworks & Standards
+tags:
+  - Open Source
+  - Self-Hosted
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AGT EU AI Act Compliance Checklist maps Agent Governance Toolkit controls to
+  EU AI Act requirements, supporting compliance mapping and validation for AI
+  agent governance.
+
+
+  ## Features
+
+
+  - Control-to-requirement mapping
+
+  - EU AI Act compliance checklist
+
+  - Agent Governance Toolkit integration
+
+  - Compliance validation
+
+
+  ## Pricing
+
+
+  Free and open-source under MIT license.
+
+
+  ## Repository
+
+
+  https://github.com/microsoft/agent-governance-toolkit
+brand: Microsoft
+updated_at: 2026-11-28 02:44

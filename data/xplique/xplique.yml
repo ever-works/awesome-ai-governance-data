@@ -1,0 +1,37 @@
+name: xplique
+description: A Python library for explainable AI, part of the
+  Interpretability/Explicability subsection.
+source_url: https://github.com/deel-ai/xplique
+category: Interpretability/Explicability
+tags:
+  - python
+  - xai
+  - explainability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  xplique is a Python library for explainable AI. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/deel-ai/xplique
+brand: deel-ai
+updated_at: 2026-11-28 02:44

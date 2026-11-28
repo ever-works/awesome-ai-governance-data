@@ -1,0 +1,37 @@
+name: AI Act Companion
+description: A Python tool for EU AI Act compliance, part of the EU AI Act
+  Compliance subsection in the Responsible AI tools directory.
+source_url: https://github.com/JKasteele/ai-act-companion
+category: EU AI Act Compliance
+tags:
+  - open-source
+  - python
+  - eu-ai-act
+  - compliance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AI Act Companion is a Python tool for EU AI Act compliance, included in the EU
+  AI Act Compliance subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/JKasteele/ai-act-companion
+brand: JKasteele
+updated_at: 2026-11-28 02:44

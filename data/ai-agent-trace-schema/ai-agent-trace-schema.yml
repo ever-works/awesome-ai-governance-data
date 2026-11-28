@@ -1,0 +1,40 @@
+name: AI Agent Trace Schema
+description: Open JSON Schema normalizing AI-agent runtime events (tool calls,
+  human interventions, errors, deployment changes) into a common format for
+  compliance evidence, with converters for OpenTelemetry and LangSmith exports.
+source_url: https://github.com/Isaacruwa/ai-agent-trace-schema
+category: Frameworks & Standards
+tags:
+  - Open Source
+  - Specification
+featured: false
+markdown: >-
+  ## Overview
+
+
+  The AI Agent Trace Schema is an open JSON Schema that normalizes AI-agent
+  runtime events — including tool calls, human interventions, errors, and
+  deployment changes — into a common format suitable for compliance evidence. It
+  includes converters for OpenTelemetry and LangSmith exports.
+
+
+  ## Category
+
+
+  Frameworks & Standards
+
+
+  ## Pricing
+
+
+  Open source, free to use.
+
+
+  ## Source
+
+
+  Repository: https://github.com/Isaacruwa/ai-agent-trace-schema
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

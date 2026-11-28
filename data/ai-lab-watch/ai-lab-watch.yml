@@ -1,0 +1,40 @@
+name: AI Lab Watch
+description: AI Lab Watch is a monitoring resource that tracks AI laboratories
+  and frontier AI developers. It provides oversight and analysis of AI lab
+  activities and safety practices.
+source_url: https://ailabwatch.org
+category: Model Risk & Monitoring
+tags:
+  - Free Plan
+  - Monitoring
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AI Lab Watch is listed under the Reports section of the Awesome Responsible AI
+  directory. It monitors AI laboratories and frontier AI developers.
+
+
+  ## Features
+
+
+  - Tracking AI laboratory activities
+
+  - Oversight of frontier AI developers
+
+  - Monitoring AI safety practices
+
+
+  ## Pricing
+
+
+  Free access as a public monitoring resource.
+
+
+  ## Deployment
+
+
+  Web-based resource, accessed via browser.
+brand: AI Lab Watch
+updated_at: 2026-11-28 02:44

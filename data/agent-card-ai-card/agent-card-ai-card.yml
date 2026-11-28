@@ -1,0 +1,38 @@
+name: Agent Card / AI Card
+description: Specification for machine-readable agent capability and policy
+  metadata, enabling discovery and trust decisions.
+source_url: https://a2a-protocol.org/latest/specification/#8-agent-discovery-the-agent-card
+category: Frameworks & Standards
+tags:
+  - specification
+  - agent-identity
+  - machine-readable
+  - a2a-protocol
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Agent Card / AI Card is a specification for machine-readable agent capability
+  and policy metadata, enabling discovery and trust decisions between agents.
+
+
+  ## Features
+
+
+  - Machine-readable agent capability metadata
+
+  - Policy metadata for agents
+
+  - Discovery and trust decisions
+
+  - Part of the A2A protocol specification
+
+
+  ## Pricing
+
+
+  Open specification. Part of the A2A Protocol.
+brand: A2A Protocol
+images: []
+updated_at: 2026-11-28 02:44

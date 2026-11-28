@@ -1,0 +1,36 @@
+name: Discrete Gaussian for Differential Privacy
+description: An IBM Python library implementing discrete Gaussian mechanisms for
+  differential privacy, providing privacy guarantees for machine learning
+  applications.
+source_url: https://github.com/IBM/discrete-gaussian-differential-privacy
+category: Privacy
+tags:
+  - Python
+  - Open Source
+  - Differential Privacy
+  - IBM
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Discrete Gaussian for Differential Privacy is an IBM Python library for
+  differential privacy mechanisms.
+
+
+  ## Features
+
+
+  - Discrete Gaussian mechanisms
+
+  - Differential privacy guarantees
+
+  - Machine learning privacy
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: IBM
+updated_at: 2026-11-28 02:44

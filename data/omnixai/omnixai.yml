@@ -1,0 +1,51 @@
+name: OmniXAI
+description: A Python library for explainable AI, created by Salesforce.
+source_url: https://github.com/salesforce/OmniXAI
+category: Interpretability/Explicability
+tags:
+  - open-source
+  - python
+  - salesforce
+  - xai
+  - explainability
+featured: false
+markdown: >-
+  ## Overview
+
+
+  OmniXAI is a Python library for explainable AI. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Features
+
+
+  - Explainable AI
+
+  - Model interpretability
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  Salesforce
+
+
+  ## Repository
+
+
+  https://github.com/salesforce/OmniXAI
+brand: Salesforce
+updated_at: 2026-11-28 02:44

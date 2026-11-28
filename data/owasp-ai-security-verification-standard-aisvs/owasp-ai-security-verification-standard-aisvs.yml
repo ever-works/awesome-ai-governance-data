@@ -1,0 +1,52 @@
+name: OWASP AI Security Verification Standard (AISVS)
+description: OWASP verification-controls standard with 14 chapters covering
+  training data, input validation, model lifecycle, infrastructure, access
+  control, supply chain, model behavior, memory/embeddings, autonomous
+  orchestration (C9), MCP security (C10), adversarial robustness, privacy,
+  monitoring, and human oversight. Releases v1.0 at OWASP Global AppSec EU
+  Vienna on 24 June 2026.
+source_url: https://github.com/OWASP/AISVS
+category: Frameworks & Standards
+tags:
+  - Open Source
+  - Apache 2.0
+  - Verification Standard
+featured: false
+markdown: >-
+  ## Overview
+
+
+  The OWASP AI Security Verification Standard (AISVS) is a verification-controls
+  standard with 14 chapters covering training data, input validation, model
+  lifecycle, infrastructure, access control, supply chain, model behavior,
+  memory/embeddings, autonomous orchestration (C9), MCP security (C10),
+  adversarial robustness, privacy, monitoring, and human oversight. v1.0
+  released at OWASP Global AppSec EU Vienna on 24 June 2026.
+
+
+  ## Category
+
+
+  Frameworks & Standards
+
+
+  ## Pricing
+
+
+  Open source, free to use.
+
+
+  ## License
+
+
+  Apache-2.0.
+
+
+  ## Source
+
+
+  Repository: https://github.com/OWASP/AISVS
+brand: OWASP
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

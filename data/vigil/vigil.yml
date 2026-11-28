@@ -1,0 +1,33 @@
+name: Vigil
+description: LLM security scanner for detecting prompt injections using
+  embedding similarity, heuristics, and canary tokens.
+source_url: https://github.com/deadbits/vigil-llm
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - prompt-injection
+  - scanner
+featured: false
+markdown: |-
+  ## Overview
+
+  Vigil is an LLM security scanner for detecting prompt injections.
+
+  ## Features
+
+  - Prompt injection detection
+  - Embedding similarity
+  - Heuristics
+  - Canary tokens
+  - LLM security scanner
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Not specified
+brand: Vigil
+updated_at: 2026-11-28 02:44

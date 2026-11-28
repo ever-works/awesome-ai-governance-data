@@ -1,0 +1,36 @@
+name: truelens-eval
+description: A Python library for model evaluation, created by Truera.
+source_url: https://pypi.org/project/trulens-eval/
+category: Interpretability/Explicability
+tags:
+  - python
+  - evaluation
+  - truera
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  truelens-eval is a Python library for model evaluation. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Package
+
+
+  PyPI: https://pypi.org/project/trulens-eval/
+
+
+  ## Creator
+
+
+  Truera
+brand: Truera
+updated_at: 2026-11-28 02:44

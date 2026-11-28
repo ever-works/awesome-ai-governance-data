@@ -1,0 +1,39 @@
+name: Turing Data Safe Haven
+description: A Python tool from The Alan Turing Institute for secure data
+  storage and analysis, providing a safe environment for sensitive data
+  processing in AI research.
+source_url: https://github.com/alan-turing-institute/data-safe-haven
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - Data Security
+  - Alan Turing Institute
+  - Secure Computing
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Turing Data Safe Haven is a Python tool from The Alan Turing Institute for
+  secure data storage and analysis.
+
+
+  ## Features
+
+
+  - Secure data storage
+
+  - Safe data processing
+
+  - Sensitive data analysis
+
+  - AI research security
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: The Alan Turing Institute
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,30 @@
+name: Trust-free
+description: A Python tool for interpretable models, part of the Interpretable
+  Models subsection in the Responsible AI tools directory.
+source_url: https://pypi.org/project/trust-free/
+category: Interpretable Models
+tags:
+  - python
+  - interpretable-models
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Trust-free is a Python tool for interpretable models. Part of the
+  Interpretable Models subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Package
+
+
+  PyPI: https://pypi.org/project/trust-free/
+brand: trust-free
+updated_at: 2026-11-28 02:44

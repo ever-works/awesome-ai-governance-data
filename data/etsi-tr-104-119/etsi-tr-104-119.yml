@@ -1,0 +1,40 @@
+name: ETSI TR 104 119
+description: ETSI Technical Report on Methods for Testing & Specification - AI
+  Testing; Guidelines for Documentation of AI-enabled Systems, published by the
+  European Telecommunications Standards Institute.
+source_url: https://www.etsi.org/deliver/etsi_tr/104100_104199/104119/01.01.01_60/tr_104119v010101p.pdf
+category: Frameworks & Standards
+tags:
+  - etsi-standard
+  - ai-testing
+  - documentation
+  - ai-enabled-systems
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ETSI TR 104 119 V1.1.1 (2025-09) is a Technical Report on Methods for Testing
+  & Specification - AI Testing; Guidelines for Documentation of AI-enabled
+  Systems, published by ETSI.
+
+
+  ## Status
+
+
+  Published
+
+
+  ## Scope
+
+
+  Methods for Testing & Specification (MTS); AI Testing; Guidelines for
+  Documentation of AI-enabled Systems.
+
+
+  ## Availability
+
+
+  Available as PDF from the ETSI deliverables portal.
+brand: ETSI
+updated_at: 2026-11-28 02:44

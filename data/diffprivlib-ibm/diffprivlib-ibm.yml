@@ -1,0 +1,27 @@
+name: Diffprivlib
+description: An IBM Python library for differential privacy, providing tools and
+  algorithms for building privacy-preserving machine learning models.
+source_url: https://github.com/IBM/differential-privacy-library
+category: Privacy
+tags:
+  - Python
+  - Open Source
+  - Differential Privacy
+  - IBM
+featured: false
+markdown: |-
+  ## Overview
+
+  Diffprivlib is an IBM Python library for differential privacy.
+
+  ## Features
+
+  - Differential privacy algorithms
+  - Privacy-preserving machine learning
+  - Privacy tools
+
+  ## Pricing
+
+  Free and open-source.
+brand: IBM
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,37 @@
+name: ferret
+description: A Python tool for interpretability, part of the
+  Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://github.com/g8a9/ferret
+category: Interpretability/Explicability
+tags:
+  - python
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ferret is a Python tool for interpretability. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/g8a9/ferret
+brand: g8a9
+updated_at: 2026-11-28 02:44

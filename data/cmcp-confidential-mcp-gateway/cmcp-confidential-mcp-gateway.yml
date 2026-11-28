@@ -1,0 +1,59 @@
+name: cMCP (Confidential MCP Gateway)
+description: A gateway that sits between an agent and its MCP tools and checks
+  each tool call against Cedar policy inside a TEE. On real hardware, the policy
+  bundle is recorded in the chip's signed report before any code runs, and the
+  signing key never leaves the protected area; software mode gives no hardware
+  protection. Every tool call produces a signed receipt (a GatewayClaim) tied to
+  that hardware record. Supports TPM, AMD SEV-SNP, and Intel TDX attestation.
+  Developer preview.
+source_url: https://github.com/agentrust-io/cmcp
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - mcp
+  - tee
+  - cedar
+  - attestation
+  - developer-preview
+featured: false
+markdown: >-
+  ## Overview
+
+
+  cMCP is a Confidential MCP Gateway that checks tool calls against Cedar policy
+  inside a TEE.
+
+
+  ## Features
+
+
+  - Gateway between agent and MCP tools
+
+  - Cedar policy checks inside TEE
+
+  - Policy bundle recorded in chip's signed report before code runs
+
+  - Signing key never leaves protected area
+
+  - Software mode available (no hardware protection)
+
+  - Signed receipt (GatewayClaim) per tool call
+
+  - Supports TPM, AMD SEV-SNP, Intel TDX attestation
+
+  - Developer preview
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  Not specified
+brand: AgenTrust
+updated_at: 2026-11-28 02:44

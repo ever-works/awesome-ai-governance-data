@@ -1,0 +1,38 @@
+name: dtreeviz
+description: A Python library for decision tree visualization, part of the
+  Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://github.com/parrt/dtreeviz
+category: Interpretability/Explicability
+tags:
+  - python
+  - decision-tree
+  - visualization
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  dtreeviz is a Python library for decision tree visualization. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/parrt/dtreeviz
+brand: parrt
+updated_at: 2026-11-28 02:44

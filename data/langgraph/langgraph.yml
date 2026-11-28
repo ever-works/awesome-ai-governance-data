@@ -1,0 +1,36 @@
+name: LangGraph
+description: Stateful, multi-actor agent framework with human-in-the-loop and
+  persistence built in.
+source_url: https://github.com/langchain-ai/langgraph
+category: AI Governance Platforms
+tags:
+  - open-source
+  - stateful-framework
+  - human-in-the-loop
+  - persistence
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LangGraph is a stateful, multi-actor agent framework from LangChain with
+  human-in-the-loop capabilities and built-in persistence.
+
+
+  ## Features
+
+
+  - Stateful multi-actor agent framework
+
+  - Human-in-the-loop capabilities
+
+  - Built-in persistence
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/langchain-ai/langgraph
+brand: LangChain
+images: []
+updated_at: 2026-11-28 02:44

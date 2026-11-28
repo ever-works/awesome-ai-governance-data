@@ -1,0 +1,28 @@
+name: AutoKeras
+description: An AutoML library for deep learning built on Keras, providing
+  automated neural architecture search and hyperparameter tuning for deep
+  learning models.
+source_url: https://github.com/keras-team/autokeras
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - AutoML
+featured: false
+markdown: |-
+  ## Overview
+
+  AutoKeras is an AutoML library for deep learning built on Keras.
+
+  ## Features
+
+  - Automated neural architecture search
+  - Hyperparameter tuning
+  - Built on Keras
+  - Deep learning automation
+
+  ## Pricing
+
+  Free and open-source.
+brand: Keras Team
+updated_at: 2026-11-28 02:44

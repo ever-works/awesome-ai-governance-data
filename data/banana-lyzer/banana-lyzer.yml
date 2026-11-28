@@ -1,0 +1,35 @@
+name: Banana-lyzer
+description: A Python benchmark tool, part of the LLM Evaluations and Benchmarks section.
+source_url: https://github.com/reworkd/bananalyzer
+category: Model Risk & Monitoring
+tags:
+  - python
+  - benchmark
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Banana-lyzer is a Python benchmark tool. Part of the LLM Evaluations and
+  Benchmarks section.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/reworkd/bananalyzer
+brand: reworkd
+updated_at: 2026-11-28 02:44

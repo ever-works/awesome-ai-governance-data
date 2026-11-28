@@ -1,0 +1,33 @@
+name: Have I been pwned?
+description: A consumer service for checking if email addresses and passwords
+  have been involved in data breaches.
+source_url: https://haveibeenpwned.com
+category: Security Testing
+tags:
+  - Consumer
+  - Data Breach
+  - Password Security
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Have I been pwned? is a consumer service for checking if email addresses and
+  passwords have been involved in data breaches.
+
+
+  ## Features
+
+
+  - Email breach checking
+
+  - Password exposure checking
+
+  - Data breach notifications
+
+
+  ## Pricing
+
+
+  Free.
+updated_at: 2026-11-28 02:44

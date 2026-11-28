@@ -1,0 +1,37 @@
+name: Hopsworks
+description: A Python feature store and AI platform for machine learning, part
+  of the Feature Stores subsection in the Responsible AI tools directory.
+source_url: https://github.com/logicalclocks/hopsworks
+category: AI Inventories & Registries
+tags:
+  - python
+  - feature-store
+  - ai-platform
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hopsworks is a Python feature store and AI platform for machine learning. Part
+  of the Feature Stores subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/logicalclocks/hopsworks
+brand: logicalclocks
+updated_at: 2026-11-28 02:44

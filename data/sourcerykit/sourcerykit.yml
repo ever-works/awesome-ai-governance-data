@@ -1,0 +1,56 @@
+name: SourceryKit
+description: Verifies an agent's outbound requests and MCP handoffs against a
+  source of truth using zero-knowledge proofs, so a call only goes out if the
+  agent's claims check out. Hooks into the HTTP libraries, logs every outbound
+  call, and blocks endpoints not on the trusted allow-list. Python, BSL 1.1
+  (source-available), with a hosted backend that runs the proof and
+  source-of-truth check.
+source_url: https://github.com/ProvablyAI/sourcerykit
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - python
+  - zero-knowledge-proofs
+  - bsl-1.1
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SourceryKit verifies agent outbound requests and MCP handoffs using
+  zero-knowledge proofs.
+
+
+  ## Features
+
+
+  - Zero-knowledge proof verification
+
+  - Hooks into HTTP libraries
+
+  - Logs every outbound call
+
+  - Blocks endpoints not on trusted allow-list
+
+  - Verifies against source of truth
+
+  - Python
+
+  - BSL 1.1 (source-available)
+
+  - Hosted backend for proof and source-of-truth check
+
+
+  ## Deployment
+
+
+  Self-hosted / hosted backend
+
+
+  ## License
+
+
+  BSL 1.1 (source-available)
+brand: ProvablyAI
+updated_at: 2026-11-28 02:44

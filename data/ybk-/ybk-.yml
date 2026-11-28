@@ -1,0 +1,55 @@
+name: YBK (元冰可)
+description: "MIT-licensed self-hosted control plane for MCP servers, skills,
+  agents and AI apps: per-tool permission points rather than token-wide scope, a
+  lifecycle state machine with gray deploys and dependency-aware impact preview,
+  usage attributed per department × agent × skill, and an append-only audit log.
+  Single process by default; multi-node HA is designed but not shipped."
+source_url: https://github.com/01men/ybkkasi
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - mit
+  - control-plane
+  - mcp
+featured: false
+markdown: >-
+  ## Overview
+
+
+  YBK is a self-hosted control plane for MCP servers, skills, agents and AI
+  apps.
+
+
+  ## Features
+
+
+  - Per-tool permission points
+
+  - Lifecycle state machine
+
+  - Gray deploys
+
+  - Dependency-aware impact preview
+
+  - Usage attributed per department × agent × skill
+
+  - Append-only audit log
+
+  - Single process by default
+
+  - Multi-node HA designed but not shipped
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  MIT
+brand: YBK
+updated_at: 2026-11-28 02:44

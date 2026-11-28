@@ -1,0 +1,30 @@
+name: fairness (R package)
+description: An R package for fairness in machine learning, part of the Fairness
+  subsection in the Responsible AI tools directory.
+source_url: https://cran.r-project.org/web/packages/fairness/
+category: Bias & Fairness Testing
+tags:
+  - r
+  - fairness
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  fairness is an R package for fairness in machine learning. Part of the
+  Fairness subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Fairness
+brand: fairness
+updated_at: 2026-11-28 02:44

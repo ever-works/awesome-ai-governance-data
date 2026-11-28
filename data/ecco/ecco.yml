@@ -1,0 +1,38 @@
+name: ecco
+description: A Python tool for explaining transformers, part of the
+  Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://pypi.org/project/ecco/
+category: Interpretability/Explicability
+tags:
+  - python
+  - transformers
+  - explainability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ecco is a Python tool for explaining transformers. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Article
+
+
+  https://jalammar.github.io/explaining-transformers/
+
+
+  ## Package
+
+
+  PyPI: https://pypi.org/project/ecco/
+brand: ecco
+updated_at: 2026-11-28 02:44

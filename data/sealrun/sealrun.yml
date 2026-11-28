@@ -1,0 +1,36 @@
+name: SealRun
+description: Verifies an AI run's exact bytes against a signed manifest before
+  launch and refuses to start if tampered; records a hash-chained audit journal
+  with optional BSV anchoring. Stdlib-only Python, zero dependencies; research
+  preview.
+source_url: https://github.com/RobGanon/bsv-ai-security
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - python
+  - research-preview
+featured: false
+markdown: |-
+  ## Overview
+
+  SealRun verifies AI run integrity against signed manifests before launch.
+
+  ## Features
+
+  - Verifies exact bytes against signed manifest
+  - Refuses to start if tampered
+  - Hash-chained audit journal
+  - Optional BSV anchoring
+  - Stdlib-only Python, zero dependencies
+  - Research preview
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Not specified
+brand: SealRun
+updated_at: 2026-11-28 02:44

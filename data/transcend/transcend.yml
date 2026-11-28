@@ -1,0 +1,58 @@
+name: Transcend
+description: Transcend is a data privacy infrastructure platform that makes it
+  simple for companies to give users control over their personal data. It offers
+  data privacy automation, a user-friendly platform, customizable workflows, and
+  streamlined compliance. Transcend is open source, commercial (paid),
+  cloud-deployed, and targets enterprise customers.
+source_url: https://transcend.io/
+category: AI Governance Platforms
+tags:
+  - Open Source
+  - Enterprise
+  - Cloud
+  - API
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Transcend is a data privacy infrastructure platform that enables companies to
+  manage user data rights and privacy compliance through automation.
+
+
+  ## Features
+
+
+  - Data Privacy Automation
+
+  - User-Friendly Platform
+
+  - Customizable Workflows
+
+  - Streamlined Compliance
+
+
+  ## Pricing
+
+
+  Open source with paid enterprise options (contact vendor for details)
+
+
+  ## Deployment
+
+
+  Cloud-based
+
+
+  ## License
+
+
+  Open source (see repository for license details)
+
+
+  ## Repository
+
+
+  https://github.com/transcend-io/transcend
+brand: Transcend
+updated_at: 2026-11-28 02:44

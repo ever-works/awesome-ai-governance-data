@@ -1,0 +1,41 @@
+name: Future AGI
+description: Open-source self-hostable end-to-end agent engineering platform
+  with tracing, evals, guardrails, and gateway.
+source_url: https://github.com/future-agi/future-agi
+category: Model Risk & Monitoring
+tags:
+  - open-source
+  - self-hostable
+  - agent-engineering
+  - tracing
+  - guardrails
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Future AGI is an open-source self-hostable end-to-end agent engineering
+  platform with tracing, evals, guardrails, and gateway capabilities.
+
+
+  ## Features
+
+
+  - Open-source self-hostable agent engineering platform
+
+  - Tracing
+
+  - Evals
+
+  - Guardrails
+
+  - Gateway
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/future-agi/future-agi
+brand: Future AGI
+images: []
+updated_at: 2026-11-28 02:44

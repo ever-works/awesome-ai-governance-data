@@ -1,0 +1,31 @@
+name: "dsld: Data Science Looks at Discrimination"
+description: An R package for data science analysis of discrimination, part of
+  the Fairness subsection in the Responsible AI tools directory.
+source_url: https://cran.r-project.org/web/packages/dsld/index.html
+category: Bias & Fairness Testing
+tags:
+  - r
+  - fairness
+  - discrimination-analysis
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  dsld: Data Science Looks at Discrimination is an R package for analyzing
+  discrimination in data science contexts. Part of the Fairness subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Fairness
+brand: dsld
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,36 @@
+name: SmartNoise
+description: A Python library from OpenDP for differential privacy and synthetic
+  data generation, providing tools for privacy-preserving data analysis.
+source_url: https://github.com/opendp/smartnoise-core
+category: Privacy
+tags:
+  - Python
+  - Open Source
+  - Differential Privacy
+  - OpenDP
+  - Synthetic Data
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SmartNoise is a Python library from OpenDP for differential privacy and
+  synthetic data generation.
+
+
+  ## Features
+
+
+  - Differential privacy
+
+  - Synthetic data generation
+
+  - Privacy-preserving data analysis
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: OpenDP
+updated_at: 2026-11-28 02:44

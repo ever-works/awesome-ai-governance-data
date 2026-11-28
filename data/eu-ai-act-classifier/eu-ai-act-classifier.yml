@@ -1,0 +1,45 @@
+name: EU AI Act Classifier
+description: EU AI Act Classifier is an open-source deterministic risk-tier
+  classifier with pinpoint citations, obligation tracking, and review gates for
+  EU AI Act compliance.
+source_url: https://github.com/sebastianfoerste/eu-ai-act-classifier
+category: EU AI Act Compliance
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+markdown: >-
+  ## Overview
+
+
+  EU AI Act Classifier is an open-source deterministic risk-tier classifier that
+  provides pinpoint citations, obligation tracking, and review gates for EU AI
+  Act compliance.
+
+
+  ## Features
+
+
+  - Deterministic risk-tier classification
+
+  - Pinpoint article citations
+
+  - Obligation tracking
+
+  - Review gates
+
+  - EU AI Act compliance support
+
+
+  ## Pricing
+
+
+  Free and open-source.
+
+
+  ## Repository
+
+
+  https://github.com/sebastianfoerste/eu-ai-act-classifier
+brand: sebastianfoerste
+updated_at: 2026-11-28 02:44

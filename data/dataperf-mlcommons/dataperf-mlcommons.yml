@@ -1,0 +1,37 @@
+name: DataPerf
+description: A benchmarking suite for data-centric AI, providing standardized
+  datasets and tasks to evaluate data preparation, data selection, and
+  data-centric machine learning approaches.
+source_url: https://sites.google.com/mlcommons.org/dataperf/
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Benchmarking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DataPerf is a benchmarking suite for data-centric AI developed under
+  MLCommons.
+
+
+  ## Features
+
+
+  - Standardized datasets for data-centric AI
+
+  - Tasks for data preparation and selection
+
+  - Benchmarking framework
+
+  - MLCommons initiative
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: Google
+updated_at: 2026-11-28 02:44

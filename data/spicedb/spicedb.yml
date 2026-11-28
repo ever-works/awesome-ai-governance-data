@@ -1,0 +1,45 @@
+name: SpiceDB
+description: Google Zanzibar-inspired database for fine-grained,
+  relationship-based authorization. Useful for cross-agent and multi-tenant
+  permission modeling.
+source_url: https://github.com/authzed/spicedb
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - authorization
+  - relationship-based
+  - multi-tenant
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SpiceDB is a Google Zanzibar-inspired database for fine-grained,
+  relationship-based authorization.
+
+
+  ## Features
+
+
+  - Fine-grained, relationship-based authorization
+
+  - Cross-agent permission modeling
+
+  - Multi-tenant permission modeling
+
+  - Google Zanzibar-inspired
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  Not specified
+brand: Authzed
+updated_at: 2026-11-28 02:44

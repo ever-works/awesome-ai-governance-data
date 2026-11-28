@@ -1,0 +1,29 @@
+name: balance
+description: A Python package for balancing biased data samples, helping to
+  address dataset bias in AI/ML workflows. Created by META and currently active.
+source_url: https://import-balance.org
+category: Bias & Fairness Testing
+tags:
+  - open-source
+  - python
+  - bias-mitigation
+featured: false
+markdown: |-
+  ## Overview
+
+  balance is a Python package for balancing biased data samples.
+
+  ## Features
+
+  - Bias balancing for data samples
+  - Python implementation
+
+  ## Deployment
+
+  Python package installable via standard package managers.
+
+  ## Status
+
+  Active
+brand: META
+updated_at: 2026-11-28 02:44

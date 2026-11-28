@@ -1,0 +1,47 @@
+name: Operational Memory Gates
+description: MIT specification and reference implementation of 21 mechanical
+  pre-code gates for AI-assisted development, each documented as either a
+  production incident made mechanical or a discipline made mechanical. Twenty
+  refuse with a non-zero exit; one advises. The reference script is deliberately
+  hardcoded to the author's stack, so the artifact is a checkable specification
+  rather than a turnkey tool.
+source_url: https://github.com/NiraNexus-Ltd/operational-memory-gates
+category: Frameworks & Standards
+tags:
+  - open-source
+  - mit
+  - specification
+  - ai-assisted-development
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Operational Memory Gates is a specification and reference implementation of
+  pre-code gates for AI-assisted development.
+
+
+  ## Features
+
+
+  - 21 mechanical pre-code gates
+
+  - Each documented as production incident or discipline made mechanical
+
+  - Twenty refuse with non-zero exit; one advises
+
+  - MIT specification
+
+
+  ## Deployment
+
+
+  Specification/reference implementation
+
+
+  ## License
+
+
+  MIT
+brand: NiraNexus Ltd
+updated_at: 2026-11-28 02:44

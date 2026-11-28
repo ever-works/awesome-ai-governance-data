@@ -1,0 +1,30 @@
+name: wildguard
+description: A Python tool from AllenAI for AI safety and content moderation,
+  providing capabilities for detecting and filtering harmful content in AI
+  systems.
+source_url: https://github.com/allenai/wildguard
+category: AI Governance Platforms
+tags:
+  - Python
+  - Open Source
+  - AI Safety
+  - Content Moderation
+  - AllenAI
+featured: false
+markdown: |-
+  ## Overview
+
+  wildguard is a Python tool from AllenAI for AI safety and content moderation.
+
+  ## Features
+
+  - AI safety
+  - Content moderation
+  - Harmful content detection
+  - Content filtering
+
+  ## Pricing
+
+  Free and open-source.
+brand: AllenAI
+updated_at: 2026-11-28 02:44

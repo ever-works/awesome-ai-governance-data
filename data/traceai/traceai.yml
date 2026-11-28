@@ -1,0 +1,36 @@
+name: traceAI
+description: Open-source OpenTelemetry-native tracing for LLM and agent apps
+  with 50+ framework integrations.
+source_url: https://github.com/future-agi/traceAI
+category: Model Risk & Monitoring
+tags:
+  - open-source
+  - opentelemetry
+  - tracing
+  - llm-apps
+featured: false
+markdown: >-
+  ## Overview
+
+
+  traceAI is an open-source OpenTelemetry-native tracing solution for LLM and
+  agent applications with 50+ framework integrations.
+
+
+  ## Features
+
+
+  - Open-source OpenTelemetry-native tracing
+
+  - For LLM and agent applications
+
+  - 50+ framework integrations
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/future-agi/traceAI
+brand: Future AGI
+images: []
+updated_at: 2026-11-28 02:44

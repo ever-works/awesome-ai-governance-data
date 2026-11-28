@@ -1,0 +1,38 @@
+name: Vetiver
+description: An R and Python tool for model deployment and monitoring, created
+  by Posit, part of the Interpretability/Explicability subsection.
+source_url: https://rstudio.github.io/vetiver-r/
+category: Interpretability/Explicability
+tags:
+  - r
+  - python
+  - posit
+  - model-deployment
+  - monitoring
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Vetiver is an R and Python tool for model deployment and monitoring. Part of
+  the Interpretability/Explicability subsection.
+
+
+  ## Languages
+
+
+  R, Python
+
+
+  ## Creator
+
+
+  Posit
+
+
+  ## Website
+
+
+  https://rstudio.github.io/vetiver-r/
+brand: Posit
+updated_at: 2026-11-28 02:44

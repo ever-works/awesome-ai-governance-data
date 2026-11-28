@@ -1,0 +1,36 @@
+name: Haystack
+description: End-to-end NLP framework with pipeline-based architecture
+  supporting content filtering and validation.
+source_url: https://github.com/deepset-ai/haystack
+category: AI Governance Platforms
+tags:
+  - open-source
+  - nlp-framework
+  - content-filtering
+  - pipeline
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Haystack is an end-to-end NLP framework with a pipeline-based architecture
+  that supports content filtering and validation for LLM applications.
+
+
+  ## Features
+
+
+  - End-to-end NLP framework
+
+  - Pipeline-based architecture
+
+  - Content filtering and validation
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/deepset-ai/haystack
+brand: deepset
+images: []
+updated_at: 2026-11-28 02:44

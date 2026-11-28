@@ -1,0 +1,36 @@
+name: Dome Systems
+description: "Hosted control plane for AI agents: per-agent identity and
+  revocable credentials, Cedar authorization rules evaluated on every tool and
+  model call (including rules on tool arguments), and an exportable audit trail
+  of each decision. Free tier."
+source_url: https://www.domesystems.ai
+category: AI Governance Platforms
+tags:
+  - hosted
+  - api
+  - cedar
+  - free-tier
+featured: false
+markdown: |-
+  ## Overview
+
+  Dome Systems provides a hosted control plane for AI agents.
+
+  ## Features
+
+  - Per-agent identity
+  - Revocable credentials
+  - Cedar authorization rules on every tool and model call
+  - Rules on tool arguments
+  - Exportable audit trail
+  - Free tier
+
+  ## Deployment
+
+  Hosted (cloud)
+
+  ## Pricing
+
+  Free tier available; paid plans not specified
+brand: Dome Systems
+updated_at: 2026-11-28 02:44

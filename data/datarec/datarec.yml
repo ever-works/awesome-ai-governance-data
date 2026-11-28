@@ -1,0 +1,36 @@
+name: DataRec
+description: A Python data management tool, part of the Data Management
+  subsection in the Responsible AI tools directory.
+source_url: https://github.com/sisinflab/DataRec
+category: AI Inventories & Registries
+tags:
+  - python
+  - data-management
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DataRec is a Python data management tool included in the Data Management
+  subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/sisinflab/DataRec
+brand: sisinflab
+updated_at: 2026-11-28 02:44

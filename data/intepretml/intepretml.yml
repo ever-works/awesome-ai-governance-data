@@ -1,0 +1,36 @@
+name: intepretML
+description: A Python tool for machine learning interpretability, part of the
+  Interpretability/Explicability subsection.
+source_url: https://interpret.ml
+category: Interpretability/Explicability
+tags:
+  - python
+  - interpretability
+  - machine-learning
+featured: false
+markdown: >-
+  ## Overview
+
+
+  intepretML is a Python tool for machine learning interpretability. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+
+
+  ## Website
+
+
+  https://interpret.ml
+brand: intepretML
+updated_at: 2026-11-28 02:44

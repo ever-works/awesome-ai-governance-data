@@ -1,0 +1,36 @@
+name: teller
+description: A Python tool for model interpretability, part of the
+  Interpretability/Explicability subsection.
+source_url: https://github.com/Techtonique/teller
+category: Interpretability/Explicability
+tags:
+  - python
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  teller is a Python tool for model interpretability. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/Techtonique/teller
+brand: Techtonique
+updated_at: 2026-11-28 02:44

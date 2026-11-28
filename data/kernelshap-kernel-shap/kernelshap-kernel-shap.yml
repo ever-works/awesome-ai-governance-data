@@ -1,0 +1,31 @@
+name: "kernelshap: Kernel SHAP"
+description: An R package for Kernel SHAP values, part of the
+  Interpretability/Explicability subsection.
+source_url: https://cran.r-project.org/web/packages/kernelshap/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - shap
+  - kernel-shap
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  kernelshap: Kernel SHAP is an R package for Kernel SHAP values. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: kernelshap
+updated_at: 2026-11-28 02:44

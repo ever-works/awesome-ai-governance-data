@@ -1,0 +1,33 @@
+name: "automl: Deep Learning with Metaheuristic"
+description: An R package for deep learning using metaheuristic optimization
+  algorithms for automated machine learning tasks.
+source_url: https://cran.r-project.org/web/packages/automl/index.html
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - AutoML
+featured: false
+markdown: >-
+  ## Overview
+
+
+  automl is an R package for deep learning with metaheuristic optimization
+  algorithms for automated machine learning.
+
+
+  ## Features
+
+
+  - Deep learning
+
+  - Metaheuristic optimization
+
+  - Automated machine learning
+
+
+  ## Pricing
+
+
+  Free and open-source via CRAN.
+updated_at: 2026-11-28 02:44

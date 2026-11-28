@@ -1,0 +1,29 @@
+name: Shieldfont
+description: A font-based tool for protecting text from unauthorized AI extraction and use.
+source_url: https://shieldfont.org
+category: Security Testing
+tags:
+  - Font
+  - Copyright Protection
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Shieldfont is a font-based tool for protecting text from unauthorized AI
+  extraction.
+
+
+  ## Features
+
+
+  - Font-based protection
+
+  - Text extraction prevention
+
+
+  ## Pricing
+
+
+  Pricing information not available.
+updated_at: 2026-11-28 02:44

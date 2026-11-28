@@ -1,0 +1,44 @@
+name: sentinel-scan-cli
+description: Free, open-source CLI (and MCP server) that scans MCP manifests and
+  LLM apps for tool poisoning, prompt injection, and rug-pulls, with OWASP LLM
+  Top 10-mapped findings.
+source_url: https://github.com/Ventrova/sentinel-scan-cli
+category: Security Testing
+tags:
+  - open-source
+  - cli
+  - mcp-server
+  - tool-poisoning
+  - owasp-llm-top-10
+featured: false
+markdown: >-
+  ## Overview
+
+
+  sentinel-scan-cli is a free, open-source CLI and MCP server that scans MCP
+  manifests and LLM apps for security issues.
+
+
+  ## Features
+
+
+  - Free, open-source CLI and MCP server
+
+  - Scans MCP manifests and LLM apps
+
+  - Detects tool poisoning
+
+  - Detects prompt injection
+
+  - Detects rug-pulls
+
+  - OWASP LLM Top 10-mapped findings
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/Ventrova/sentinel-scan-cli
+brand: Ventrova
+images: []
+updated_at: 2026-11-28 02:44

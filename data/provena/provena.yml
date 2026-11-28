@@ -1,0 +1,44 @@
+name: Provena
+description: "Open-source Python library for tamper-evident audit trails of AI
+  agent context inputs: hash-chained logging, provenance validation, and
+  freshness checking, with EU AI Act and OWASP ASI06 compliance reporting."
+source_url: https://github.com/rajfirke/provena
+category: Frameworks & Standards
+tags:
+  - open-source
+  - audit-trails
+  - eu-ai-act
+  - owasp-asi06
+  - python
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Provena is an open-source Python library for tamper-evident audit trails of AI
+  agent context inputs.
+
+
+  ## Features
+
+
+  - Tamper-evident audit trails of AI agent context inputs
+
+  - Hash-chained logging
+
+  - Provenance validation
+
+  - Freshness checking
+
+  - EU AI Act compliance reporting
+
+  - OWASP ASI06 compliance reporting
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/rajfirke/provena
+brand: rajfirke
+images: []
+updated_at: 2026-11-28 02:44

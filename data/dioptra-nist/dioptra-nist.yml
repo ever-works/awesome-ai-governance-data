@@ -1,0 +1,38 @@
+name: Diotra
+description: A Python tool from NIST for AI model security testing and
+  evaluation, providing platforms for assessing adversarial robustness and model
+  security.
+source_url: https://github.com/usnistgov/dioptra
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - NIST
+  - Model Security
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Diotra is a Python tool from NIST for AI model security testing and
+  evaluation.
+
+
+  ## Features
+
+
+  - AI model security testing
+
+  - Adversarial robustness assessment
+
+  - Model security evaluation
+
+  - NIST platform
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: NIST
+updated_at: 2026-11-28 02:44

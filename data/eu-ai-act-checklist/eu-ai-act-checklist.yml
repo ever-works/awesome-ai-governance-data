@@ -1,0 +1,40 @@
+name: eu-ai-act-checklist
+description: A Markdown/Python/JSON checklist for EU AI Act compliance, part of
+  the EU AI Act Compliance subsection in the Responsible AI tools directory.
+source_url: https://github.com/GatisOzols/eu-ai-act-checklist
+category: EU AI Act Compliance
+tags:
+  - open-source
+  - markdown
+  - python
+  - json
+  - eu-ai-act
+  - checklist
+featured: false
+markdown: >-
+  ## Overview
+
+
+  eu-ai-act-checklist is a checklist for EU AI Act compliance available in
+  Markdown, Python, and JSON formats. Part of the EU AI Act Compliance
+  subsection.
+
+
+  ## Languages
+
+
+  Markdown, Python, JSON
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/GatisOzols/eu-ai-act-checklist
+brand: GatisOzols
+updated_at: 2026-11-28 02:44

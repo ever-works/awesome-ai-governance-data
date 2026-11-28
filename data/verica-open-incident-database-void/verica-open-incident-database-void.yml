@@ -1,0 +1,35 @@
+name: Verica Open Incident Database (VOID)
+description: VOID is an open incident database that tracks software and AI
+  incidents, providing data for resilience engineering and incident analysis
+  research.
+source_url: https://www.thevoid.community/
+category: Model Risk & Monitoring
+tags:
+  - Open Source
+  - Database
+  - Incident Tracking
+markdown: >-
+  ## Overview
+
+
+  VOID (Verica Open Incident Database) is an open incident database that tracks
+  software and AI incidents, providing data for resilience engineering and
+  incident analysis research.
+
+
+  ## Features
+
+
+  - Open incident database
+
+  - Software and AI incident tracking
+
+  - Resilience engineering data
+
+
+  ## Pricing
+
+
+  Open source.
+brand: Verica
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,39 @@
+name: EU AI Act Obligation-to-Evidence Dataset
+description: A dataset mapping EU AI Act obligations to evidence requirements,
+  supporting compliance efforts for organizations subject to the EU AI Act.
+source_url: https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset
+category: EU AI Act Compliance
+tags:
+  - Open Source
+  - EU AI Act
+  - Compliance
+  - Dataset
+markdown: >-
+  ## Overview
+
+
+  A dataset mapping EU AI Act obligations to evidence requirements, supporting
+  compliance efforts for organizations subject to the EU AI Act.
+
+
+  ## Features
+
+
+  - EU AI Act obligation mapping
+
+  - Evidence requirement documentation
+
+  - Compliance support dataset
+
+
+  ## License
+
+
+  CC BY 4.0
+
+
+  ## Repository
+
+
+  https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset
+updated_at: 2026-11-28 02:44

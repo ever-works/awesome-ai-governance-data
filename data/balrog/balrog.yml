@@ -1,0 +1,36 @@
+name: BALROG
+description: A Python benchmark for AI evaluation, part of the LLM Evaluations
+  and Benchmarks section.
+source_url: https://github.com/balrog-ai/BALROG
+category: Model Risk & Monitoring
+tags:
+  - python
+  - ai-benchmark
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BALROG is a Python benchmark for AI evaluation. Part of the LLM Evaluations
+  and Benchmarks section.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/balrog-ai/BALROG
+brand: balrog-ai
+updated_at: 2026-11-28 02:44

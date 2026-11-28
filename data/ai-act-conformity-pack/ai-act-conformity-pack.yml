@@ -1,0 +1,46 @@
+name: ai-act-conformity-pack
+description: ai-act-conformity-pack is an open-source Python CLI that generates
+  an Annex IV technical-documentation skeleton (Articles 11-15) from a YAML
+  model card for EU AI Act compliance. Licensed under MIT.
+source_url: https://github.com/plusultra-tools/ai-act-conformity-pack
+category: EU AI Act Compliance
+tags:
+  - Open Source
+  - Self-Hosted
+  - MIT
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ai-act-conformity-pack is an open-source Python CLI tool that generates an
+  Annex IV technical-documentation skeleton (covering Articles 11-15) from a
+  YAML model card for EU AI Act compliance.
+
+
+  ## Features
+
+
+  - Annex IV technical documentation skeleton generation
+
+  - Articles 11-15 coverage
+
+  - YAML model card input
+
+  - Python CLI
+
+  - MIT licensed
+
+
+  ## Pricing
+
+
+  Free and open-source under the MIT license.
+
+
+  ## Repository
+
+
+  https://github.com/plusultra-tools/ai-act-conformity-pack
+brand: plusultra-tools
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,39 @@
+name: "DALEXtra: extension for DALEX"
+description: A Python and R extension for DALEX, part of the
+  Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://modeloriented.github.io/DALEXtra
+category: Interpretability/Explicability
+tags:
+  - python
+  - r
+  - dalex
+  - extension
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DALEXtra: extension for DALEX is a Python and R package. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Languages
+
+
+  Python, R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+
+
+  ## Website
+
+
+  https://modeloriented.github.io/DALEXtra
+brand: modeloriented
+updated_at: 2026-11-28 02:44

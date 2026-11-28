@@ -1,0 +1,33 @@
+name: ISO 42001 Visual Library
+description: A visual learning library for ISO/IEC 42001:2023 covering all
+  clauses, Annex A controls and the PDCA cycle through reference cards, memory
+  cards and deep dives. Open source under CC BY 4.0 license.
+source_url: https://github.com/nelsambrose/ISO-42001-Visual-Library
+category: Frameworks & Standards
+tags:
+  - open-source
+  - cc-by-4.0
+  - iso-42001
+  - learning-resource
+  - ai-management-system
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ISO 42001 Visual Library is an open-source visual learning library for ISO/IEC
+  42001:2023 covering all clauses, Annex A controls and the PDCA cycle through
+  reference cards, memory cards and deep dives.
+
+
+  ## License
+
+
+  CC BY 4.0
+
+
+  ## Repository
+
+
+  Available on GitHub at github.com/nelsambrose/ISO-42001-Visual-Library.
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,36 @@
+name: PyRIT
+description: Microsoft's Python Risk Identification Toolkit for red-teaming
+  generative AI systems with automated attack strategies.
+source_url: https://github.com/Azure/PyRIT
+category: Security Testing
+tags:
+  - open-source
+  - red-teaming
+  - generative-ai
+  - microsoft
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PyRIT is Microsoft's Python Risk Identification Toolkit for red-teaming
+  generative AI systems with automated attack strategies.
+
+
+  ## Features
+
+
+  - Python Risk Identification Toolkit
+
+  - Red-teaming generative AI systems
+
+  - Automated attack strategies
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/Azure/PyRIT
+brand: Microsoft
+images: []
+updated_at: 2026-11-28 02:44

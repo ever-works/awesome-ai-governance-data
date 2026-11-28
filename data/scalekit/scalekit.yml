@@ -1,0 +1,47 @@
+name: Scalekit
+description: Agent integration platform that brokers per-user OAuth access to
+  600+ apps with scoped permissions, serves selected tools to each agent through
+  virtual MCP servers, and records every agent tool call in an audit log (SIEM
+  streaming on Enterprise). Commercial with a free tier.
+source_url: https://www.scalekit.com/
+category: AI Governance Platforms
+tags:
+  - commercial
+  - agent-integration
+  - oauth-broker
+  - mcp-servers
+  - audit-log
+  - free-tier
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Scalekit is an agent integration platform that brokers per-user OAuth access
+  to 600+ apps with scoped permissions, serves selected tools to each agent
+  through virtual MCP servers, and records every agent tool call in an audit
+  log.
+
+
+  ## Features
+
+
+  - Brokers per-user OAuth access to 600+ apps
+
+  - Scoped permissions
+
+  - Serves selected tools to each agent through virtual MCP servers
+
+  - Records every agent tool call in an audit log
+
+  - SIEM streaming on Enterprise
+
+
+  ## Pricing
+
+
+  Commercial with a free tier. Website: https://www.scalekit.com/
+brand: Scalekit
+brand_logo_url: https://www.scalekit.com/favicon.svg
+images: []
+updated_at: 2026-11-28 02:44

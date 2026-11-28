@@ -1,0 +1,36 @@
+name: Glaze
+description: A tool from the University of Chicago that protects artists' styles
+  from being mimicked by AI image generation models by adding perturbations to
+  artwork.
+source_url: https://glaze.cs.uchicago.edu
+category: Security Testing
+tags:
+  - University of Chicago
+  - Open Source
+  - Style Protection
+  - AI Art
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Glaze is a tool from the University of Chicago that protects artists' styles
+  from AI image generation models.
+
+
+  ## Features
+
+
+  - Style protection
+
+  - Artwork perturbation
+
+  - AI mimicry prevention
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: University of Chicago
+updated_at: 2026-11-28 02:44

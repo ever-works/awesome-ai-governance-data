@@ -1,0 +1,26 @@
+name: "roclab: ROC-Optimizing Binary Classifiers"
+description: An R package for ROC-optimizing binary classifiers, providing tools
+  to optimize classification thresholds based on receiver operating
+  characteristic analysis.
+source_url: https://cran.r-project.org/web/packages/roclab/index.html
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - ROC Analysis
+featured: false
+markdown: |-
+  ## Overview
+
+  roclab is an R package for ROC-optimizing binary classifiers.
+
+  ## Features
+
+  - ROC optimization
+  - Binary classification
+  - Threshold optimization
+
+  ## Pricing
+
+  Free and open-source via CRAN.
+updated_at: 2026-11-28 02:44

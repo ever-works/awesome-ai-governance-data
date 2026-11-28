@@ -1,0 +1,31 @@
+name: Speakeasy AI Control Plane
+description: Enterprise AI control plane for governing access, policy, and
+  auditability across agents, MCP servers, and Skills.
+source_url: https://www.speakeasy.com/product/ai-control-plane
+category: AI Governance Platforms
+tags:
+  - enterprise
+  - hosted
+  - api
+  - control-plane
+featured: false
+markdown: |-
+  ## Overview
+
+  Speakeasy AI Control Plane is an enterprise AI control plane.
+
+  ## Features
+
+  - Governing access across agents, MCP servers, and Skills
+  - Policy enforcement
+  - Auditability
+
+  ## Deployment
+
+  Hosted (cloud)
+
+  ## Pricing
+
+  Enterprise; not specified
+brand: Speakeasy
+updated_at: 2026-11-28 02:44

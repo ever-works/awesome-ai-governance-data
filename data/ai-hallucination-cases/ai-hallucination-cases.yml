@@ -1,0 +1,34 @@
+name: AI Hallucination Cases
+description: AI Hallucination Cases is a database that tracks legal decisions in
+  cases where generative AI produced hallucinated content, such as fake
+  citations and arguments.
+source_url: https://www.damiencharlotin.com/hallucinations/
+category: AI Governance Platforms
+tags:
+  - Database
+  - Legal
+  - Hallucination
+markdown: >-
+  ## Overview
+
+
+  AI Hallucination Cases is a database that tracks legal decisions in cases
+  where generative AI produced hallucinated content, such as fake citations and
+  arguments.
+
+
+  ## Features
+
+
+  - Legal decision tracking for AI hallucinations
+
+  - Documentation of fake citations and arguments
+
+  - Case database for generative AI risks
+
+
+  ## Pricing
+
+
+  Free access.
+updated_at: 2026-11-28 02:44

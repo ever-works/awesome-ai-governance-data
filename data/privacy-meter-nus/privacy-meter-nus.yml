@@ -1,0 +1,36 @@
+name: Privacy Meter
+description: A Python tool from the National University of Singapore for
+  measuring privacy leakage in machine learning models, providing privacy risk
+  assessment capabilities.
+source_url: https://github.com/privacytrustlab/ml_privacy_meter
+category: Privacy
+tags:
+  - Python
+  - Open Source
+  - Privacy Assessment
+  - National University of Singapore
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Privacy Meter is a Python tool from NUS for measuring privacy leakage in
+  machine learning models.
+
+
+  ## Features
+
+
+  - Privacy leakage measurement
+
+  - Privacy risk assessment
+
+  - Model privacy evaluation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: National University of Singapore
+updated_at: 2026-11-28 02:44

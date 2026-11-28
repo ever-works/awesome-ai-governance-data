@@ -1,0 +1,36 @@
+name: "FakeDataR: Privacy-Preserving Synthetic Data for 'LLM' Workflows"
+description: An R package for generating privacy-preserving synthetic data for
+  LLM workflows, enabling safe data sharing and analysis.
+source_url: https://cran.r-project.org/web/packages/FakeDataR/index.html
+category: Privacy
+tags:
+  - R
+  - Open Source
+  - Synthetic Data
+  - LLM
+featured: false
+markdown: >-
+  ## Overview
+
+
+  FakeDataR is an R package for privacy-preserving synthetic data generation for
+  LLM workflows.
+
+
+  ## Features
+
+
+  - Synthetic data generation
+
+  - Privacy preservation
+
+  - LLM workflows
+
+  - Safe data sharing
+
+
+  ## Pricing
+
+
+  Free and open-source via CRAN.
+updated_at: 2026-11-28 02:44

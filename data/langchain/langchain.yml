@@ -1,0 +1,38 @@
+name: LangChain
+description: Composable framework with callbacks, tracing, and moderation chains
+  for LLM applications.
+source_url: https://github.com/langchain-ai/langchain
+category: AI Governance Platforms
+tags:
+  - open-source
+  - composable-framework
+  - tracing
+  - moderation-chains
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LangChain is a composable framework for building LLM applications with
+  callbacks, tracing, and moderation chains.
+
+
+  ## Features
+
+
+  - Composable framework architecture
+
+  - Callbacks
+
+  - Tracing
+
+  - Moderation chains
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/langchain-ai/langchain
+brand: LangChain
+images: []
+updated_at: 2026-11-28 02:44

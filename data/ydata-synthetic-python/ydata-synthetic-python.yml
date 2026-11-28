@@ -1,0 +1,27 @@
+name: YData Synthetic
+description: A Python library for synthetic data generation, providing tools for
+  creating synthetic datasets for machine learning.
+source_url: https://github.com/ydataai/ydata-synthetic
+category: AI Inventories & Registries
+tags:
+  - Python
+  - Open Source
+  - Synthetic Data
+  - YData
+featured: false
+markdown: |-
+  ## Overview
+
+  YData Synthetic is a Python library for synthetic data generation.
+
+  ## Features
+
+  - Synthetic data generation
+  - Synthetic dataset creation
+  - Machine learning data
+
+  ## Pricing
+
+  Free and open-source.
+brand: ydataai
+updated_at: 2026-11-28 02:44

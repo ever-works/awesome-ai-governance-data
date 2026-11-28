@@ -1,0 +1,38 @@
+name: Carbon Tracker
+description: A Python tool for monitoring and reporting carbon emissions from
+  machine learning model training, helping developers track the environmental
+  impact of ML workloads.
+source_url: https://github.com/lfwa/carbontracker
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Carbon Tracking
+  - ML Training
+  - Sustainability
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Carbon Tracker is a Python tool for monitoring carbon emissions from machine
+  learning model training.
+
+
+  ## Features
+
+
+  - Carbon emission monitoring
+
+  - ML training impact tracking
+
+  - Environmental reporting
+
+  - Developer tools
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

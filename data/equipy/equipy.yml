@@ -1,0 +1,28 @@
+name: EquiPy
+description: A Python fairness toolkit, part of the Fairness subsection in the
+  Responsible AI tools directory.
+source_url: https://github.com/equilibration/equipy
+category: Bias & Fairness Testing
+tags:
+  - python
+  - fairness
+  - open-source
+featured: false
+markdown: |-
+  ## Overview
+
+  EquiPy is a Python fairness toolkit included in the Fairness subsection.
+
+  ## Language
+
+  Python
+
+  ## License
+
+  Open source
+
+  ## Repository
+
+  https://github.com/equilibration/equipy
+brand: equilibration
+updated_at: 2026-11-28 02:44

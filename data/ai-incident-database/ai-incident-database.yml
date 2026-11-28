@@ -1,0 +1,33 @@
+name: AI Incident Database
+description: A database that tracks real-world AI incidents and harms, providing
+  a centralized repository for AI safety research and risk analysis.
+source_url: https://incidentdatabase.ai
+category: AI Governance Platforms
+tags:
+  - Open Source
+  - Database
+  - AI Risk
+markdown: >-
+  ## Overview
+
+
+  The AI Incident Database is a centralized repository that tracks real-world AI
+  incidents and harms, providing data for AI safety research and risk analysis.
+
+
+  ## Features
+
+
+  - Tracking of real-world AI incidents
+
+  - Centralized incident repository
+
+  - Support for AI safety research
+
+
+  ## Pricing
+
+
+  Free and open access.
+brand: Partnership on AI
+updated_at: 2026-11-28 02:44

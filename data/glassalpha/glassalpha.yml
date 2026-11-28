@@ -1,0 +1,28 @@
+name: glassalpha
+description: A Python-based audit tool, part of the Audit subsection in the
+  Responsible AI tools directory.
+source_url: https://github.com/asibic/glassalpha
+category: Audit
+tags:
+  - python
+  - audit
+  - open-source
+featured: false
+markdown: |-
+  ## Overview
+
+  glassalpha is a Python-based audit tool included in the Audit subsection.
+
+  ## Language
+
+  Python
+
+  ## License
+
+  Open source
+
+  ## Repository
+
+  https://github.com/asibic/glassalpha
+brand: glassalpha
+updated_at: 2026-11-28 02:44

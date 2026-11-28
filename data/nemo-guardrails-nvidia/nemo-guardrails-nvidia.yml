@@ -1,0 +1,39 @@
+name: NeMo Guardrails
+description: A Python toolkit from NVIDIA for adding programmable guardrails to
+  LLM-based conversational systems, providing safety and security controls for
+  AI applications.
+source_url: https://github.com/NVIDIA/NeMo-Guardrails
+category: AI Governance Platforms
+tags:
+  - Python
+  - Open Source
+  - LLM Guardrails
+  - NVIDIA
+  - Conversational AI
+featured: false
+markdown: >-
+  ## Overview
+
+
+  NeMo Guardrails is a Python toolkit from NVIDIA for adding programmable
+  guardrails to LLM-based conversational systems.
+
+
+  ## Features
+
+
+  - Programmable guardrails
+
+  - Conversational AI safety
+
+  - LLM security controls
+
+  - AI application governance
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: NVIDIA
+updated_at: 2026-11-28 02:44

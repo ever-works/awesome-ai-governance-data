@@ -1,0 +1,34 @@
+name: ImageNet Replacement for Self-Supervised Pretraining
+description: An ImageNet replacement dataset for self-supervised pretraining
+  without human annotation, maintained by Oxford University's Visual Geometry
+  Group.
+source_url: https://www.robots.ox.ac.uk/~vgg/research/pass/
+category: AI Inventories & Registries
+tags:
+  - Dataset
+  - Self-Supervised
+  - Computer Vision
+markdown: >-
+  ## Overview
+
+
+  An ImageNet replacement dataset for self-supervised pretraining without human
+  annotation, maintained by Oxford University's Visual Geometry Group.
+
+
+  ## Features
+
+
+  - Self-supervised pretraining dataset
+
+  - ImageNet alternative
+
+  - No human annotation required
+
+
+  ## Pricing
+
+
+  Free access.
+brand: University of Oxford
+updated_at: 2026-11-28 02:44

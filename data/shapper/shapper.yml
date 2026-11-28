@@ -1,0 +1,30 @@
+name: shapper
+description: An R package for SHAP values, part of the
+  Interpretability/Explicability subsection.
+source_url: https://cran.r-project.org/web/packages/shapper/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - shap
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  shapper is an R package for SHAP values. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: shapper
+updated_at: 2026-11-28 02:44

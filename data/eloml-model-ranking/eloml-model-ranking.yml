@@ -1,0 +1,36 @@
+name: EloML
+description: An R package for model ranking and comparison using Elo rating
+  systems, adapted for evaluating machine learning models.
+source_url: https://github.com/ModelOriented/EloML
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - Model Ranking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  EloML is an R package for model ranking and comparison using Elo rating
+  systems adapted for machine learning model evaluation.
+
+
+  ## Features
+
+
+  - Model ranking
+
+  - Elo rating system
+
+  - Model comparison
+
+  - Machine learning evaluation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: ModelOriented
+updated_at: 2026-11-28 02:44

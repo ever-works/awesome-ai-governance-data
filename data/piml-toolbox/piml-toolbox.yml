@@ -1,0 +1,36 @@
+name: PiML Toolbox
+description: A Python toolbox for interpretable machine learning, part of the
+  Interpretable Models subsection in the Responsible AI tools directory.
+source_url: https://github.com/SelfExplainML/PiML-Toolbox
+category: Interpretable Models
+tags:
+  - python
+  - interpretable-ml
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PiML Toolbox is a Python toolbox for interpretable machine learning. Part of
+  the Interpretable Models subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/SelfExplainML/PiML-Toolbox
+brand: SelfExplainML
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,36 @@
+name: yardstick
+description: An R package from the tidymodels ecosystem for computing
+  performance metrics for classification and regression models.
+source_url: https://github.com/tidymodels/yardstick
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - tidymodels
+featured: false
+markdown: >-
+  ## Overview
+
+
+  yardstick is an R package from the tidymodels ecosystem for computing
+  performance metrics.
+
+
+  ## Features
+
+
+  - Performance metrics
+
+  - Classification evaluation
+
+  - Regression evaluation
+
+  - tidymodels integration
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: tidymodels
+updated_at: 2026-11-28 02:44

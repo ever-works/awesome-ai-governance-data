@@ -1,0 +1,28 @@
+name: Factool
+description: A Python tool for factuality evaluation in AI models, used for
+  detecting hallucinations and verifying factual correctness in LLM outputs.
+source_url: https://github.com/GAIR-NLP/factool
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Factuality Evaluation
+  - Hallucination Detection
+featured: false
+markdown: |-
+  ## Overview
+
+  Factool is a Python tool for factuality evaluation in AI models.
+
+  ## Features
+
+  - Factuality evaluation
+  - Hallucination detection
+  - Factual correctness verification
+  - LLM output assessment
+
+  ## Pricing
+
+  Free and open-source.
+brand: GAIR-NLP
+updated_at: 2026-11-28 02:44

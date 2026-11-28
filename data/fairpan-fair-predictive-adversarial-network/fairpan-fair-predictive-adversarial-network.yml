@@ -1,0 +1,37 @@
+name: FairPAN - Fair Predictive Adversarial Network
+description: An R package for fair predictive adversarial networks, part of the
+  Fairness subsection in the Responsible AI tools directory.
+source_url: https://modeloriented.github.io/FairPAN/
+category: Bias & Fairness Testing
+tags:
+  - r
+  - fairness
+  - adversarial-network
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  FairPAN - Fair Predictive Adversarial Network is an R package for fairness in
+  predictive modeling. Part of the Fairness subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Fairness
+
+
+  ## Website
+
+
+  https://modeloriented.github.io/FairPAN/
+brand: modeloriented
+updated_at: 2026-11-28 02:44

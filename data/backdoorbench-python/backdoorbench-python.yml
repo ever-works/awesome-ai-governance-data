@@ -1,0 +1,37 @@
+name: BackdoorBench
+description: A Python benchmark for evaluating backdoor attacks and defenses in
+  machine learning models, providing standardized tests for model security.
+source_url: https://github.com/SCLBD/BackdoorBench
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - Backdoor Attacks
+  - Model Security
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BackdoorBench is a Python benchmark for evaluating backdoor attacks and
+  defenses in ML models.
+
+
+  ## Features
+
+
+  - Backdoor attack evaluation
+
+  - Defense benchmarking
+
+  - Model security testing
+
+  - Standardized tests
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: SCLBD
+updated_at: 2026-11-28 02:44

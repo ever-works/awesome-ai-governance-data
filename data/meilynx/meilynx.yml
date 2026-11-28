@@ -1,0 +1,37 @@
+name: Meilynx
+description: Inline proxy for LLM and agent traffic that applies governance
+  rules to each request, permits or blocks specific tools and MCP calls per
+  policy at the boundary, and records each decision in a tamper-evident,
+  hash-chained audit trail. The verifier that checks a Meilynx audit chain is
+  open source and runs offline.
+source_url: https://www.meilynx.com/platform
+category: AI Governance Platforms
+tags:
+  - proxy
+  - governance
+  - audit-trail
+  - mcp
+featured: false
+markdown: |-
+  ## Overview
+
+  Meilynx is an inline proxy for LLM and agent traffic with governance rules.
+
+  ## Features
+
+  - Inline proxy for LLM and agent traffic
+  - Governance rules per request
+  - Permits or blocks tools and MCP calls per policy
+  - Tamper-evident, hash-chained audit trail
+  - Open-source verifier (meilynx-verify, Apache-2.0)
+  - Offline verification
+
+  ## Deployment
+
+  Hosted (inline proxy)
+
+  ## License
+
+  Proprietary platform; open-source verifier (Apache-2.0)
+brand: Meilynx
+updated_at: 2026-11-28 02:44

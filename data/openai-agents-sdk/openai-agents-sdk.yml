@@ -1,0 +1,36 @@
+name: OpenAI Agents SDK
+description: Official OpenAI SDK with built-in guardrails, input/output
+  validation, and handoff controls.
+source_url: https://github.com/openai/openai-agents-python
+category: AI Governance Platforms
+tags:
+  - open-source
+  - agent-sdk
+  - guardrails
+  - input-output-validation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  OpenAI Agents SDK is OpenAI's official SDK for building agent applications
+  with built-in guardrails, input/output validation, and handoff controls.
+
+
+  ## Features
+
+
+  - Built-in guardrails
+
+  - Input/output validation
+
+  - Handoff controls
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/openai/openai-agents-python
+brand: OpenAI
+images: []
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,35 @@
+name: Artificial Analysis Omniscience Index
+description: An AI model evaluation index by Artificial Analysis.
+source_url: https://artificialanalysis.ai/evaluations/omniscience
+category: Model Risk & Monitoring
+tags:
+  - ai-evaluation
+  - omniscience-index
+  - model-ranking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Artificial Analysis Omniscience Index is an AI model evaluation index. Part of
+  the LLM Evaluations and Benchmarks section.
+
+
+  ## Creator
+
+
+  Artificial Analysis
+
+
+  ## Category
+
+
+  LLM Evaluations and Benchmarks
+
+
+  ## Website
+
+
+  https://artificialanalysis.ai/evaluations/omniscience
+brand: Artificial Analysis
+updated_at: 2026-11-28 02:44

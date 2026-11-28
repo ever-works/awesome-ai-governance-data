@@ -1,0 +1,37 @@
+name: Foolbox
+description: A Python library for adversarial attacks on machine learning
+  models, providing tools for testing model robustness and vulnerability.
+source_url: https://github.com/bethgelab/foolbox
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - Adversarial Attacks
+  - Model Robustness
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Foolbox is a Python library for adversarial attacks on machine learning
+  models.
+
+
+  ## Features
+
+
+  - Adversarial attacks
+
+  - Model robustness testing
+
+  - Vulnerability assessment
+
+  - ML model security
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: bethgelab
+updated_at: 2026-11-28 02:44

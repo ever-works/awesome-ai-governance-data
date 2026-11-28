@@ -1,0 +1,37 @@
+name: fmm-fairness-eval
+description: A Python CLI tool for fairness evaluation, part of the Fairness
+  subsection in the Responsible AI tools directory.
+source_url: https://github.com/Ces107/fmm-fairness-eval-cli
+category: Bias & Fairness Testing
+tags:
+  - python
+  - fairness-evaluation
+  - cli
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  fmm-fairness-eval is a Python CLI tool for fairness evaluation. Part of the
+  Fairness subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/Ces107/fmm-fairness-eval-cli
+brand: Ces107
+updated_at: 2026-11-28 02:44

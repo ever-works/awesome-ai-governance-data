@@ -1,0 +1,52 @@
+name: Fairness Indicators
+description: A Python library for fairness evaluation of machine learning
+  models, created by Google.
+source_url: https://github.com/tensorflow/fairness-indicators
+category: Bias & Fairness Testing
+tags:
+  - open-source
+  - python
+  - tensorflow
+  - fairness
+  - google
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fairness Indicators is a Python library for fairness evaluation of machine
+  learning models. Part of the Fairness subsection.
+
+
+  ## Features
+
+
+  - Fairness evaluation
+
+  - TensorFlow integration
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  Google
+
+
+  ## Repository
+
+
+  https://github.com/tensorflow/fairness-indicators
+brand: Google
+updated_at: 2026-11-28 02:44

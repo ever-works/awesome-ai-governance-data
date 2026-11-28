@@ -1,0 +1,39 @@
+name: Universal Commerce Protocol (UCP)
+description: Open protocol for interoperable agentic commerce, including
+  checkout operations and response-carried request constraints that can narrow
+  what a client is permitted to submit.
+source_url: https://github.com/Universal-Commerce-Protocol/ucp
+category: Frameworks & Standards
+tags:
+  - Open Source
+  - Agent To Agent Commerce
+featured: false
+markdown: >-
+  ## Overview
+
+
+  The Universal Commerce Protocol (UCP) is an open protocol for interoperable
+  agentic commerce. It supports checkout operations and response-carried request
+  constraints that can narrow what a client is permitted to submit.
+
+
+  ## Category
+
+
+  Frameworks & Standards
+
+
+  ## Pricing
+
+
+  Open source, free to use.
+
+
+  ## Source
+
+
+  Repository: https://github.com/Universal-Commerce-Protocol/ucp
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

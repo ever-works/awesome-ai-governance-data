@@ -1,0 +1,47 @@
+name: agent-trace
+description: MIT TypeScript verifier for Python-generated, hash-chained agent
+  journals. Checks sequence, chain linkage, and record hashes, reporting the
+  first failing record's sequence number. Developed in the ProofByte monorepo.
+source_url: https://github.com/oleg-vdv/agent-trace
+category: Frameworks & Standards
+tags:
+  - open-source
+  - agent-journals
+  - hash-chained
+  - MIT
+  - typescript
+featured: false
+markdown: >-
+  ## Overview
+
+
+  agent-trace is an MIT-licensed TypeScript verifier for Python-generated,
+  hash-chained agent journals.
+
+
+  ## Features
+
+
+  - TypeScript verifier
+
+  - Python-generated hash-chained agent journals
+
+  - Sequence checking
+
+  - Chain linkage verification
+
+  - Record hash verification
+
+  - Reports first failing record's sequence number
+
+  - Developed in the ProofByte monorepo
+
+
+  ## Pricing
+
+
+  Open source under the MIT license. Repository:
+  https://github.com/oleg-vdv/agent-trace
+brand: oleg-vdv
+images: []
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,31 @@
+name: e2tree
+description: An R package for interpretable models, part of the
+  Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://cran.r-project.org/web/packages/e2tree/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - interpretable-models
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  e2tree is an R package for interpretable models. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: e2tree
+updated_at: 2026-11-28 02:44

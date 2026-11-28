@@ -1,0 +1,47 @@
+name: Sunglasses
+description: Open-source local scanner that checks text and files for prompt
+  injection, credential leaks and data exfiltration. Runs as a CLI, a Python API
+  or an MCP server.
+source_url: https://github.com/sunglasses-dev/sunglasses
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - scanner
+  - prompt-injection
+  - mcp-server
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Sunglasses is an open-source local scanner for prompt injection, credential
+  leaks, and data exfiltration.
+
+
+  ## Features
+
+
+  - Checks text and files for prompt injection
+
+  - Credential leak detection
+
+  - Data exfiltration detection
+
+  - CLI, Python API, or MCP server
+
+  - Local scanner
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  Open-source
+brand: Sunglasses
+updated_at: 2026-11-28 02:44

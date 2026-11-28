@@ -1,0 +1,60 @@
+name: TRACE (Trust Runtime Attestation and Compliance Evidence)
+description: Open specification (a Series of LF Projects, with an AAIF Sandbox
+  proposal open) and Python SDK for signed receipts of what an agent run did.
+  Each run produces a signed record of the model, the runtime, the policy
+  version and the tool calls, which anyone can check offline without contacting
+  the operator; proving which hardware it ran on needs a separately verified
+  attestation. Built on IETF RATS (RFC 9334), EAT (RFC 9711), SCITT, SLSA, and
+  SPIFFE. Spec v0.2.
+source_url: https://github.com/agentrust-io/trace-spec
+category: Frameworks & Standards
+tags:
+  - open-source
+  - specification
+  - python
+  - attestation
+  - compliance
+  - ietf-rats
+featured: false
+markdown: >-
+  ## Overview
+
+
+  TRACE is an open specification and Python SDK for signed receipts of agent
+  runs.
+
+
+  ## Features
+
+
+  - Signed receipts of agent runs
+
+  - Record of model, runtime, policy version, tool calls
+
+  - Offline verification without contacting operator
+
+  - Separately verified attestation for hardware proof
+
+  - Built on IETF RATS (RFC 9334), EAT (RFC 9711), SCITT, SLSA, SPIFFE
+
+  - Series of LF Projects
+
+  - AAIF Sandbox proposal
+
+  - Spec v0.2
+
+  - Python SDK
+
+
+  ## Deployment
+
+
+  Specification/SDK
+
+
+  ## License
+
+
+  Open specification
+brand: AgenTrust
+updated_at: 2026-11-28 02:44

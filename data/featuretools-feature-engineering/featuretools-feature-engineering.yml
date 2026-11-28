@@ -1,0 +1,36 @@
+name: Featuretools
+description: A Python library for automated feature engineering, enabling the
+  creation of features from relational and temporal data for machine learning
+  pipelines.
+source_url: https://www.featuretools.com
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Feature Engineering
+  - Automation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Featuretools is a Python library for automated feature engineering from
+  relational and temporal data.
+
+
+  ## Features
+
+
+  - Automated feature engineering
+
+  - Relational data support
+
+  - Temporal data support
+
+  - Machine learning pipeline integration
+
+
+  ## Pricing
+
+
+  Commercial product with pricing available on the official website.
+updated_at: 2026-11-28 02:44

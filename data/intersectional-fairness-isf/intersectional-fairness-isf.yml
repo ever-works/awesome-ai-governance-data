@@ -1,0 +1,36 @@
+name: Intersectional Fairness (ISF)
+description: A Python library for intersectional fairness analysis, part of the
+  Fairness subsection in the Responsible AI tools directory.
+source_url: https://github.com/intersectional-fairness/isf
+category: Bias & Fairness Testing
+tags:
+  - python
+  - intersectional-fairness
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Intersectional Fairness (ISF) is a Python library for intersectional fairness
+  analysis. Part of the Fairness subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/intersectional-fairness/isf
+brand: intersectional-fairness
+updated_at: 2026-11-28 02:44

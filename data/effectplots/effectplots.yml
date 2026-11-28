@@ -1,0 +1,37 @@
+name: effectplots
+description: An R package for effect plots in model interpretation, part of the
+  Interpretability/Explicability subsection.
+source_url: https://github.com/mayer79/effectplots
+category: Interpretability/Explicability
+tags:
+  - r
+  - effect-plots
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  effectplots is an R package for effect plots. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/mayer79/effectplots
+brand: mayer79
+updated_at: 2026-11-28 02:44

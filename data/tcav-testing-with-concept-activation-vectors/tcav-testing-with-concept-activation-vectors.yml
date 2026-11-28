@@ -1,0 +1,31 @@
+name: TCAV (Testing with Concept Activation Vectors)
+description: A Python package for testing with Concept Activation Vectors, part
+  of the Interpretability/Explicability subsection.
+source_url: https://pypi.org/project/tcav/
+category: Interpretability/Explicability
+tags:
+  - python
+  - concept-activation-vectors
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  TCAV (Testing with Concept Activation Vectors) is a Python package for
+  interpretability. Part of the Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Package
+
+
+  PyPI: https://pypi.org/project/tcav/
+brand: tcav
+updated_at: 2026-11-28 02:44

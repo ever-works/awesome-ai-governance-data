@@ -1,0 +1,35 @@
+name: AutoDan
+description: A Python tool for automated red teaming and adversarial attacks on
+  AI models, used for testing model robustness and safety.
+source_url: https://autodans.github.io/AutoDAN/
+category: Red Teaming
+tags:
+  - Python
+  - Open Source
+  - Adversarial Attacks
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AutoDan is a Python tool for automated red teaming and adversarial attacks on
+  AI models.
+
+
+  ## Features
+
+
+  - Automated red teaming
+
+  - Adversarial attacks
+
+  - Model robustness testing
+
+  - Safety evaluation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

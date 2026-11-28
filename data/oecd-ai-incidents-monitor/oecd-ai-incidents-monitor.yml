@@ -1,0 +1,35 @@
+name: OECD AI Incidents Monitor
+description: The OECD AI Incidents Monitor tracks AI incidents globally,
+  providing data and analysis on AI-related harms and risks to support policy
+  and governance decisions.
+source_url: https://oecd.ai/en/incidents
+category: AI Governance Platforms
+tags:
+  - Database
+  - AI Risk
+  - Policy
+markdown: >-
+  ## Overview
+
+
+  The OECD AI Incidents Monitor tracks AI incidents globally, providing data and
+  analysis on AI-related harms and risks to support policy and governance
+  decisions.
+
+
+  ## Features
+
+
+  - Global AI incident tracking
+
+  - Data and analysis on AI harms
+
+  - Support for policy and governance decisions
+
+
+  ## Pricing
+
+
+  Free access.
+brand: OECD
+updated_at: 2026-11-28 02:44

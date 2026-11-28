@@ -1,0 +1,39 @@
+name: ETSI TR 104 128
+description: ETSI Technical Report on Securing Artificial Intelligence - Guide
+  to Cyber Security for AI Models and Systems, published by the European
+  Telecommunications Standards Institute.
+source_url: https://www.etsi.org/deliver/etsi_tr/104100_104199/104128/01.01.01_60/tr_104128v010101p.pdf
+category: Frameworks & Standards
+tags:
+  - etsi-standard
+  - ai-cyber-security
+  - guide
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ETSI TR 104 128 V1.1.1 (2025-05) is a Technical Report on Securing Artificial
+  Intelligence - Guide to Cyber Security for AI Models and Systems, published by
+  ETSI.
+
+
+  ## Status
+
+
+  Published
+
+
+  ## Scope
+
+
+  Securing Artificial Intelligence (SAI); Guide to Cyber Security for AI Models
+  and Systems.
+
+
+  ## Availability
+
+
+  Available as PDF from the ETSI deliverables portal.
+brand: ETSI
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,24 @@
+name: Open Ethics Label
+description: A disclosure tool for AI systems, part of the Disclosure subsection
+  in the Responsible AI tools directory.
+source_url: https://openethics.ai/label/
+category: Frameworks & Standards
+tags:
+  - disclosure
+  - ethics-label
+  - ai-transparency
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Open Ethics Label is a disclosure tool for AI systems, included in the
+  Disclosure subsection.
+
+
+  ## Category
+
+
+  Disclosure
+brand: Open Ethics
+updated_at: 2026-11-28 02:44

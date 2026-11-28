@@ -1,0 +1,35 @@
+name: AI Energy Score
+description: A Hugging Face initiative for measuring and comparing the energy
+  efficiency of AI models, providing transparency in AI environmental impact.
+source_url: https://huggingface.co/AIEnergyScore
+category: Model Risk & Monitoring
+tags:
+  - Energy Efficiency
+  - AI Models
+  - Hugging Face
+  - Sustainability
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AI Energy Score is a Hugging Face initiative for measuring and comparing AI
+  model energy efficiency.
+
+
+  ## Features
+
+
+  - Energy efficiency measurement
+
+  - Model comparison
+
+  - Environmental transparency
+
+
+  ## Pricing
+
+
+  Pricing information not available.
+brand: Hugging Face
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,45 @@
+name: claude-bulkhead
+description: "Pre-tool hooks for Claude Code, Codex, Gemini CLI, Copilot CLI,
+  Cursor and other coding agents that match the shell command text against a
+  fixed set of known destructive patterns and deny them with a safer form. Not a
+  sandbox: it does not see deletes inside scripts the agent runs."
+source_url: https://github.com/dooly6276/claude-bulkhead
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - claude-code
+  - security-hooks
+featured: false
+markdown: >-
+  ## Overview
+
+
+  claude-bulkhead provides pre-tool hooks for coding agents to block destructive
+  shell commands.
+
+
+  ## Features
+
+
+  - Pre-tool hooks for Claude Code, Codex, Gemini CLI, Copilot CLI, Cursor
+
+  - Matches shell command text against destructive patterns
+
+  - Denies destructive commands with safer form
+
+  - Not a sandbox (does not see deletes inside scripts)
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  Not specified
+brand: claude-bulkhead
+updated_at: 2026-11-28 02:44

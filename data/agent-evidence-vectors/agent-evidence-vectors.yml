@@ -1,0 +1,41 @@
+name: agent-evidence-vectors
+description: Apache-2.0 conformance corpora and reference verifiers for proposed
+  agent-execution evidence predicates, SCITT/COSE carriage, and related
+  evidence-binding profiles.
+source_url: https://github.com/probityai/agent-evidence-vectors
+category: Frameworks & Standards
+tags:
+  - open-source
+  - conformance-corpus
+  - reference-verifiers
+  - Apache-2.0
+  - evidence-binding
+featured: false
+markdown: >-
+  ## Overview
+
+
+  agent-evidence-vectors is an Apache-2.0 project providing conformance corpora
+  and reference verifiers for proposed agent-execution evidence predicates.
+
+
+  ## Features
+
+
+  - Conformance corpora for agent-execution evidence predicates
+
+  - Reference verifiers
+
+  - SCITT/COSE carriage support
+
+  - Evidence-binding profiles
+
+
+  ## Pricing
+
+
+  Open source under the Apache-2.0 license. Repository:
+  https://github.com/probityai/agent-evidence-vectors
+brand: probityai
+images: []
+updated_at: 2026-11-28 02:44

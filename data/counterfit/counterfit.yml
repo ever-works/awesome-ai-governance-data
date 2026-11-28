@@ -1,0 +1,33 @@
+name: Counterfit
+description: Azure's tool for assessing ML model security through adversarial attacks.
+source_url: https://github.com/Azure/counterfit
+category: Security Testing
+tags:
+  - open-source
+  - ml-security
+  - adversarial-attacks
+  - azure
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Counterfit is Azure's tool for assessing ML model security through adversarial
+  attacks.
+
+
+  ## Features
+
+
+  - ML model security assessment
+
+  - Adversarial attacks
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/Azure/counterfit
+brand: Azure
+images: []
+updated_at: 2026-11-28 02:44

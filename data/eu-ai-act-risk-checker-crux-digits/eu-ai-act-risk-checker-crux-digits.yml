@@ -1,0 +1,43 @@
+name: EU AI Act Risk Checker (Crux Digits)
+description: EU AI Act Risk Checker is an open-source browser-based risk-tier
+  triage tool with per-article citations, updated for the 2026 Digital Omnibus,
+  supporting EU AI Act compliance assessment.
+source_url: https://github.com/tomdxb0004/eu-ai-act-risk-checker
+category: EU AI Act Compliance
+tags:
+  - Open Source
+  - Self-Hosted
+  - Browser-based
+featured: false
+markdown: >-
+  ## Overview
+
+
+  EU AI Act Risk Checker (Crux Digits) is an open-source browser-based risk-tier
+  triage tool with per-article citations, updated for the 2026 Digital Omnibus.
+
+
+  ## Features
+
+
+  - Browser-based risk-tier triage
+
+  - Per-article citations
+
+  - Updated for 2026 Digital Omnibus
+
+  - EU AI Act compliance assessment
+
+
+  ## Pricing
+
+
+  Free and open-source.
+
+
+  ## Repository
+
+
+  https://github.com/tomdxb0004/eu-ai-act-risk-checker
+brand: Crux Digits
+updated_at: 2026-11-28 02:44

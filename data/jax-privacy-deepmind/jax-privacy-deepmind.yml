@@ -1,0 +1,39 @@
+name: JAX-Privacy
+description: A DeepMind Python library for differentially private machine
+  learning with JAX, providing tools for training models with privacy
+  guarantees.
+source_url: https://github.com/google-deepmind/jax_privacy
+category: Privacy
+tags:
+  - Python
+  - Open Source
+  - Differential Privacy
+  - DeepMind
+  - JAX
+featured: false
+markdown: >-
+  ## Overview
+
+
+  JAX-Privacy is a DeepMind Python library for differentially private machine
+  learning with JAX.
+
+
+  ## Features
+
+
+  - Differentially private ML
+
+  - JAX integration
+
+  - Privacy guarantees
+
+  - Model training
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: DeepMind
+updated_at: 2026-11-28 02:44

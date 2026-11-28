@@ -1,0 +1,44 @@
+name: Aequitas' Bias & Fairness Audit Toolkit
+description: A Python toolkit for bias and fairness auditing of machine learning models.
+source_url: http://aequitas.dssg.io/
+category: Bias & Fairness Testing
+tags:
+  - python
+  - bias-audit
+  - fairness
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Aequitas' Bias & Fairness Audit Toolkit is a Python toolkit for bias and
+  fairness auditing of machine learning models.
+
+
+  ## Features
+
+
+  - Bias auditing
+
+  - Fairness assessment
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Category
+
+
+  Fairness
+
+
+  ## Website
+
+
+  http://aequitas.dssg.io/
+brand: Aequitas
+updated_at: 2026-11-28 02:44

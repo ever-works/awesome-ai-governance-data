@@ -1,0 +1,36 @@
+name: BackPACK
+description: A Python library for computing additional quantities from neural
+  network gradients, such as individual gradients and second-order information,
+  for privacy-preserving machine learning.
+source_url: https://toiaydcdyywlhzvlob.github.io/backpack
+category: Privacy
+tags:
+  - Python
+  - Open Source
+  - Privacy-Preserving ML
+featured: false
+markdown: >-
+  ## Overview
+
+
+  BackPACK is a Python library for computing additional quantities from neural
+  network gradients.
+
+
+  ## Features
+
+
+  - Individual gradients computation
+
+  - Second-order information
+
+  - Privacy-preserving machine learning
+
+  - Neural network analysis
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

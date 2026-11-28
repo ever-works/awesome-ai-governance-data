@@ -1,0 +1,35 @@
+name: Cedar
+description: Amazon's policy language for fine-grained, type-safe access
+  control. Used as the policy engine in the Agent Governance Toolkit. Fast,
+  formally verified, and human-readable.
+source_url: https://github.com/cedar-policy/cedar
+category: Frameworks & Standards
+tags:
+  - open-source
+  - self-hosted
+  - policy-language
+  - access-control
+  - amazon
+featured: false
+markdown: |-
+  ## Overview
+
+  Cedar is Amazon's policy language for fine-grained, type-safe access control.
+
+  ## Features
+
+  - Fine-grained, type-safe access control
+  - Formally verified
+  - Human-readable
+  - Used as policy engine in Agent Governance Toolkit
+  - Amazon
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Not specified
+brand: Amazon
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,27 @@
+name: Curator
+description: A Python tool for synthetic data generation and curation, used for
+  creating training datasets for AI models.
+source_url: https://github.com/bespokelabsai/curator
+category: AI Inventories & Registries
+tags:
+  - Python
+  - Open Source
+  - Synthetic Data
+  - Data Curation
+featured: false
+markdown: |-
+  ## Overview
+
+  Curator is a Python tool for synthetic data generation and curation.
+
+  ## Features
+
+  - Synthetic data generation
+  - Data curation
+  - Training dataset creation
+
+  ## Pricing
+
+  Free and open-source.
+brand: bespokelabsai
+updated_at: 2026-11-28 02:44

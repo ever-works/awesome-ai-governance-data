@@ -1,0 +1,30 @@
+name: modelimportance
+description: An R package for model importance analysis, part of the
+  Interpretability/Explicability subsection.
+source_url: https://cran.r-project.org/web/packages/modelimportance/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - model-importance
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  modelimportance is an R package for model importance analysis. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: modelimportance
+updated_at: 2026-11-28 02:44

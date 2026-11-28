@@ -1,0 +1,40 @@
+name: Arize / Phoenix
+description: Open-source AI observability with LLM tracing, evaluation,
+  retrieval analysis, and experiment tracking.
+source_url: https://github.com/Arize-ai/phoenix
+category: Model Risk & Monitoring
+tags:
+  - open-source
+  - ai-observability
+  - llm-tracing
+  - evaluation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Arize / Phoenix is an open-source AI observability platform that provides LLM
+  tracing, evaluation, retrieval analysis, and experiment tracking.
+
+
+  ## Features
+
+
+  - Open-source AI observability
+
+  - LLM tracing
+
+  - Evaluation
+
+  - Retrieval analysis
+
+  - Experiment tracking
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/Arize-ai/phoenix
+brand: Arize
+images: []
+updated_at: 2026-11-28 02:44

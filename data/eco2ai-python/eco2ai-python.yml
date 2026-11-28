@@ -1,0 +1,37 @@
+name: Eco2AI
+description: A Python tool for tracking carbon emissions from AI and ML
+  workloads, providing environmental impact measurements for model training.
+source_url: https://github.com/sb-ai-lab/Eco2AI
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Carbon Tracking
+  - AI Workloads
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Eco2AI is a Python tool for tracking carbon emissions from AI and ML
+  workloads.
+
+
+  ## Features
+
+
+  - Carbon emission tracking
+
+  - AI workload monitoring
+
+  - Environmental impact measurement
+
+  - Model training analysis
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: sb-ai-lab
+updated_at: 2026-11-28 02:44

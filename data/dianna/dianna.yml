@@ -1,0 +1,37 @@
+name: Dianna
+description: A Python tool for interpretability, part of the
+  Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://github.com/dianna-ai/dianna
+category: Interpretability/Explicability
+tags:
+  - python
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Dianna is a Python tool for interpretability. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/dianna-ai/dianna
+brand: dianna-ai
+updated_at: 2026-11-28 02:44

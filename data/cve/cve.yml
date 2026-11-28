@@ -1,0 +1,34 @@
+name: CVE
+description: CVE (Common Vulnerabilities and Exposures) is a list of publicly
+  disclosed cybersecurity vulnerabilities, including those affecting AI and ML
+  systems.
+source_url: https://www.cve.org
+category: Security Testing
+tags:
+  - Database
+  - Vulnerabilities
+  - Cybersecurity
+markdown: >-
+  ## Overview
+
+
+  CVE (Common Vulnerabilities and Exposures) is a list of publicly disclosed
+  cybersecurity vulnerabilities, including those affecting AI and ML systems.
+
+
+  ## Features
+
+
+  - Publicly disclosed vulnerability catalog
+
+  - Cybersecurity vulnerability tracking
+
+  - AI and ML system vulnerability coverage
+
+
+  ## Pricing
+
+
+  Free access.
+brand: MITRE
+updated_at: 2026-11-28 02:44

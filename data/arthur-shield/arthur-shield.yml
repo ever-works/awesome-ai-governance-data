@@ -1,0 +1,33 @@
+name: Arthur Shield
+description: Firewall for LLMs that detects hallucinations, toxicity, PII
+  leakage, and prompt injection in real time.
+source_url: https://www.arthur.ai/product/shield
+category: AI Governance Platforms
+tags:
+  - hosted
+  - api
+  - llm-firewall
+  - real-time
+featured: false
+markdown: |-
+  ## Overview
+
+  Arthur Shield is a firewall for LLMs.
+
+  ## Features
+
+  - Detects hallucinations
+  - Detects toxicity
+  - Detects PII leakage
+  - Detects prompt injection
+  - Real-time detection
+
+  ## Deployment
+
+  Hosted (cloud)
+
+  ## Pricing
+
+  Paid (part of Arthur AI platform)
+brand: Arthur AI
+updated_at: 2026-11-28 02:44

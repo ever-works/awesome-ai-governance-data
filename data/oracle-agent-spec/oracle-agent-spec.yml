@@ -1,0 +1,44 @@
+name: Oracle Agent Spec
+description: Enterprise agent interoperability specification with governance and
+  management capabilities.
+source_url: https://github.com/oracle/agent-spec
+category: Frameworks & Standards
+tags:
+  - Open Source
+  - Apache 2.0
+  - Agent Interoperability
+featured: false
+markdown: >-
+  ## Overview
+
+
+  The Oracle Agent Spec is an enterprise agent interoperability specification
+  with governance and management capabilities.
+
+
+  ## Category
+
+
+  Frameworks & Standards
+
+
+  ## Pricing
+
+
+  Open source, free to use.
+
+
+  ## License
+
+
+  Apache-2.0.
+
+
+  ## Source
+
+
+  Repository: https://github.com/oracle/agent-spec
+brand: Oracle
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

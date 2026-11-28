@@ -1,0 +1,32 @@
+name: "lime: Local Interpretable Model-Agnostic Explanations"
+description: An R package for Local Interpretable Model-Agnostic Explanations,
+  part of the Interpretability/Explicability subsection.
+source_url: https://cran.r-project.org/web/packages/lime/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - lime
+  - model-agnostic
+  - explanations
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  lime: Local Interpretable Model-Agnostic Explanations is an R package. Part of
+  the Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: lime
+updated_at: 2026-11-28 02:44

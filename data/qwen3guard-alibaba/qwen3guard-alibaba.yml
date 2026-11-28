@@ -1,0 +1,29 @@
+name: Qwen3Guard
+description: A Python tool from Alibaba for adding guardrails to Qwen models,
+  providing safety controls for LLM applications.
+source_url: https://github.com/QwenLM/Qwen3Guard
+category: AI Governance Platforms
+tags:
+  - Python
+  - Open Source
+  - LLM Guardrails
+  - Alibaba
+  - Qwen
+featured: false
+markdown: |-
+  ## Overview
+
+  Qwen3Guard is a Python tool from Alibaba for adding guardrails to Qwen models.
+
+  ## Features
+
+  - LLM guardrails
+  - Safety controls
+  - Qwen model protection
+  - AI application governance
+
+  ## Pricing
+
+  Free and open-source.
+brand: Alibaba
+updated_at: 2026-11-28 02:44

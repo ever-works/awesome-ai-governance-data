@@ -1,0 +1,39 @@
+name: ETSI GR SAI 009
+description: ETSI Group Report on Securing Artificial Intelligence - Artificial
+  Intelligence Computing Platform Security Framework, published by the European
+  Telecommunications Standards Institute.
+source_url: https://www.etsi.org/deliver/etsi_gr/SAI/001_099/009/01.01.01_60/gr_SAI009v010101p.pdf
+category: Frameworks & Standards
+tags:
+  - etsi-standard
+  - ai-security
+  - computing-platform-security
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ETSI GR SAI 009 V1.1.1 (2023-02) is a Group Report on Securing Artificial
+  Intelligence - Artificial Intelligence Computing Platform Security Framework,
+  published by ETSI.
+
+
+  ## Status
+
+
+  Published
+
+
+  ## Scope
+
+
+  Securing Artificial Intelligence (SAI); Artificial Intelligence Computing
+  Platform Security Framework.
+
+
+  ## Availability
+
+
+  Available as PDF from the ETSI deliverables portal.
+brand: ETSI
+updated_at: 2026-11-28 02:44

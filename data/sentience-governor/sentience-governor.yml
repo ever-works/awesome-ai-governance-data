@@ -1,0 +1,48 @@
+name: Sentience Governor
+description: "Open-source, local-first runtime governance for AI agents:
+  evaluates observed agent actions against declared scope and policy, with the
+  declared objective as context, flags deviations, and records local evidence.
+  Blocking and course correction are available separately as Sentience Runtime
+  Enforcement, a commercial offering."
+source_url: https://github.com/crescerelabs/sentience-governor
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - local-first
+  - runtime-governance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Sentience Governor is open-source, local-first runtime governance for AI
+  agents.
+
+
+  ## Features
+
+
+  - Evaluates observed agent actions against declared scope and policy
+
+  - Declared objective as context
+
+  - Flags deviations
+
+  - Records local evidence
+
+  - Blocking and course correction available separately (commercial)
+
+
+  ## Deployment
+
+
+  Local-first (self-hosted)
+
+
+  ## License
+
+
+  Open-source
+brand: Crescere Labs
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,42 @@
+name: clav
+description: An R package providing utilities for conducting cluster (profile)
+  analysis with an emphasis on validating the stability of profiles both within
+  a given data set and across data sets. Created by Jason Bryer and currently
+  active.
+source_url: https://jbryer.github.io/clav/
+category: Bias & Fairness Testing
+tags:
+  - r
+  - cluster-analysis
+  - validation
+featured: false
+markdown: >-
+  ## Overview
+
+
+  clav is an R package for cluster analysis with emphasis on validating the
+  stability of profiles within and across data sets.
+
+
+  ## Features
+
+
+  - Cluster (profile) analysis utilities
+
+  - Profile stability validation
+
+  - Within-dataset and across-dataset validation
+
+
+  ## Language
+
+
+  R
+
+
+  ## Status
+
+
+  Active
+brand: Jason Bryer
+updated_at: 2026-11-28 02:44

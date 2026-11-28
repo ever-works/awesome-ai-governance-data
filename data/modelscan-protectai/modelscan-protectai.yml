@@ -1,0 +1,39 @@
+name: Modelscan
+description: A Python tool from Protect AI for scanning ML models for security
+  vulnerabilities, providing capabilities for detecting malicious code in model
+  files.
+source_url: https://github.com/protectai/modelscan
+category: Security Testing
+tags:
+  - Python
+  - Open Source
+  - Model Scanning
+  - Protect AI
+  - ML Security
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Modelscan is a Python tool from Protect AI for scanning ML models for security
+  vulnerabilities.
+
+
+  ## Features
+
+
+  - ML model scanning
+
+  - Security vulnerability detection
+
+  - Malicious code detection
+
+  - Model file analysis
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: Protect AI
+updated_at: 2026-11-28 02:44

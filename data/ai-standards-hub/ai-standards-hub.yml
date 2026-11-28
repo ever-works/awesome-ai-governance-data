@@ -1,0 +1,24 @@
+name: AI Standards Hub
+description: A platform providing a Standards Database for searching the latest
+  AI standards, operated by the AI Standards Hub. It allows users to find
+  AI-related standards across various domains.
+source_url: https://aistandardshub.org/
+category: Frameworks & Standards
+tags:
+  - standards-database
+  - ai-standards
+  - search-platform
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AI Standards Hub provides a Standards Database for searching the latest AI
+  standards. Users can search for AI-related standards across various domains.
+
+
+  ## Availability
+
+
+  Available at aistandardshub.org.
+updated_at: 2026-11-28 02:44

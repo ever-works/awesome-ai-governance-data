@@ -1,0 +1,49 @@
+name: FAT Forensics
+description: A Python library for fairness, accountability, and transparency in
+  machine learning, part of the Interpretability/Explicability subsection.
+source_url: https://fat-forensics.org/
+category: Interpretability/Explicability
+tags:
+  - python
+  - fairness
+  - accountability
+  - transparency
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  FAT Forensics is a Python library for fairness, accountability, and
+  transparency in machine learning. Part of the Interpretability/Explicability
+  subsection.
+
+
+  ## Features
+
+
+  - Fairness analysis
+
+  - Accountability
+
+  - Transparency
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+
+
+  ## Website
+
+
+  https://fat-forensics.org/
+brand: FAT Forensics
+updated_at: 2026-11-28 02:44

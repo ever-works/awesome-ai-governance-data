@@ -1,0 +1,37 @@
+name: auditor
+description: An R package for model-oriented diagnostics and performance
+  assessment of machine learning models, providing tools for model exploration,
+  validation, and comparison.
+source_url: https://github.com/ModelOriented/auditor
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - Model Risk
+featured: false
+markdown: >-
+  ## Overview
+
+
+  auditor is an R package for model-oriented diagnostics and performance
+  assessment of machine learning models.
+
+
+  ## Features
+
+
+  - Model-oriented diagnostics
+
+  - Performance assessment
+
+  - Model exploration and validation
+
+  - Model comparison
+
+
+  ## Pricing
+
+
+  Free and open-source under an open-source license.
+brand: ModelOriented
+updated_at: 2026-11-28 02:44

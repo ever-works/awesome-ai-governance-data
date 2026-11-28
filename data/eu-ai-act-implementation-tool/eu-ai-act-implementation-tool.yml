@@ -1,0 +1,43 @@
+name: AI Act Implementation Tool (Algorithm Audit)
+description: AI Act Implementation Tool is an open-source tool for risk
+  classification of algorithmic systems using simplified questionnaires,
+  supporting EU AI Act compliance assessment.
+source_url: https://github.com/NGO-Algorithm-Audit/AI-Act-Implementation-Tool
+category: EU AI Act Compliance
+tags:
+  - Open Source
+  - Self-Hosted
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AI Act Implementation Tool (Algorithm Audit) is an open-source tool that
+  performs risk classification of algorithmic systems using simplified
+  questionnaires for EU AI Act compliance.
+
+
+  ## Features
+
+
+  - Risk classification of algorithmic systems
+
+  - Simplified questionnaires
+
+  - EU AI Act compliance assessment
+
+  - Open-source
+
+
+  ## Pricing
+
+
+  Free and open-source.
+
+
+  ## Repository
+
+
+  https://github.com/NGO-Algorithm-Audit/AI-Act-Implementation-Tool
+brand: Algorithm Audit
+updated_at: 2026-11-28 02:44

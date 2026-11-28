@@ -1,0 +1,52 @@
+name: XAI - An eXplainability toolbox for machine learning
+description: A Python explainability toolbox for machine learning, created by
+  The Institute for Ethical Machine Learning.
+source_url: https://github.com/EthicalML/xai
+category: Interpretability/Explicability
+tags:
+  - open-source
+  - python
+  - xai
+  - explainability
+  - ethicalml
+featured: false
+markdown: >-
+  ## Overview
+
+
+  XAI is a Python explainability toolbox for machine learning. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Features
+
+
+  - Explainability
+
+  - Machine learning interpretability
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  The Institute for Ethical Machine Learning
+
+
+  ## Repository
+
+
+  https://github.com/EthicalML/xai
+brand: The Institute for Ethical Machine Learning
+updated_at: 2026-11-28 02:44

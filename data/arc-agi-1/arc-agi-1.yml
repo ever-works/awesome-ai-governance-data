@@ -1,0 +1,37 @@
+name: ARC AGI 1
+description: A Python benchmark for AGI evaluation, part of the LLM Evaluations
+  and Benchmarks section.
+source_url: https://arcprize.org/arc-agi/1
+category: Model Risk & Monitoring
+tags:
+  - python
+  - agi
+  - benchmark
+  - arc-prize
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ARC AGI 1 is a Python benchmark for AGI evaluation. Part of the LLM
+  Evaluations and Benchmarks section.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Category
+
+
+  LLM Evaluations and Benchmarks
+
+
+  ## Website
+
+
+  https://arcprize.org/arc-agi/1
+brand: ARC Prize
+updated_at: 2026-11-28 02:44

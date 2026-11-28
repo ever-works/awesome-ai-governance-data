@@ -1,0 +1,33 @@
+name: ai-evaluation
+description: Open-source LLM evaluation framework with 50+ metrics,
+  LLM-as-Judge, and guardrail scanners (jailbreak, PII, injection).
+source_url: https://github.com/future-agi/ai-evaluation
+category: Model Risk & Monitoring
+tags:
+  - open-source
+  - self-hosted
+  - llm-evaluation
+  - guardrails
+  - metrics
+featured: false
+markdown: |-
+  ## Overview
+
+  ai-evaluation is an open-source LLM evaluation framework.
+
+  ## Features
+
+  - 50+ metrics
+  - LLM-as-Judge
+  - Guardrail scanners: jailbreak, PII, injection
+  - Open-source
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Open-source
+brand: Future AGI
+updated_at: 2026-11-28 02:44

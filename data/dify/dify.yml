@@ -1,0 +1,38 @@
+name: Dify
+description: LLM app development platform with content moderation, rate
+  limiting, and annotation logging.
+source_url: https://github.com/langgenius/dify
+category: AI Governance Platforms
+tags:
+  - open-source
+  - llm-app-platform
+  - content-moderation
+  - rate-limiting
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Dify is an LLM application development platform that includes content
+  moderation, rate limiting, and annotation logging capabilities.
+
+
+  ## Features
+
+
+  - LLM app development platform
+
+  - Content moderation
+
+  - Rate limiting
+
+  - Annotation logging
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/langgenius/dify
+brand: LangGenius
+images: []
+updated_at: 2026-11-28 02:44

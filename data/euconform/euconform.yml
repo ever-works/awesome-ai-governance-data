@@ -1,0 +1,36 @@
+name: EuConform
+description: A Python tool for EU AI Act compliance, part of the EU AI Act
+  Compliance subsection in the Responsible AI tools directory.
+source_url: https://euconform.eu
+category: EU AI Act Compliance
+tags:
+  - python
+  - eu-ai-act
+  - compliance
+featured: false
+markdown: >-
+  ## Overview
+
+
+  EuConform is a Python tool for EU AI Act compliance, included in the EU AI Act
+  Compliance subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Category
+
+
+  EU AI Act Compliance
+
+
+  ## Website
+
+
+  https://euconform.eu
+brand: EuConform
+updated_at: 2026-11-28 02:44

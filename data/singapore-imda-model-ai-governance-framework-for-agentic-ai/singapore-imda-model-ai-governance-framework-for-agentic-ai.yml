@@ -1,0 +1,33 @@
+name: Singapore IMDA Model AI Governance Framework for Agentic AI
+description: Singapore IMDA framework defining eight components of an agentic
+  system (Model, Instructions, Memory, Planning & Reasoning, Tools, Protocols,
+  Controls, Logging/Monitoring) and four governance dimensions (bounding risks,
+  human accountability, technical controls, end-user responsibility). v1.5
+  published 20 May 2026.
+source_url: https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf
+category: Frameworks & Standards
+tags:
+  - Framework
+  - IMDA
+  - Agentic AI Governance
+featured: false
+markdown: |-
+  ## Overview
+
+  The Singapore IMDA Model AI Governance Framework for Agentic AI defines eight components of an agentic system: Model, Instructions, Memory, Planning & Reasoning, Tools, Protocols, Controls, and Logging/Monitoring. It also defines four governance dimensions: bounding risks, human accountability, technical controls, and end-user responsibility. v1.5 published 20 May 2026.
+
+  ## Category
+
+  Frameworks & Standards
+
+  ## Pricing
+
+  Free framework document.
+
+  ## Source
+
+  Website: https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf
+brand: IMDA Singapore
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

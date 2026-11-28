@@ -1,0 +1,40 @@
+name: SAE J3321
+description: SAE International standard for Verification & Validation of AI/ML
+  based Components & Systems in Ground Vehicles, currently a work in progress.
+source_url: https://www.sae.org/standards/j3321-verification-validation-ai-ml-based-components-systems-ground-vehicles
+category: Frameworks & Standards
+tags:
+  - sae-standard
+  - verification-validation
+  - ai-ml-components
+  - ground-vehicles
+  - work-in-progress
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SAE J3321 is a work in progress standard for Verification & Validation of
+  AI/ML based Components & Systems in Ground Vehicles, developed by SAE
+  International.
+
+
+  ## Status
+
+
+  Work in Progress (WIP)
+
+
+  ## Scope
+
+
+  Verification & Validation of AI/ML based Components & Systems in Ground
+  Vehicles.
+
+
+  ## Availability
+
+
+  Available through the SAE International standards portal.
+brand: SAE International
+updated_at: 2026-11-28 02:44

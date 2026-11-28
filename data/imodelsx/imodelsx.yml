@@ -1,0 +1,36 @@
+name: imodelsX
+description: A Python library for interpretable models, part of the
+  Interpretable Models subsection in the Responsible AI tools directory.
+source_url: https://github.com/csinva/imodelsX
+category: Interpretable Models
+tags:
+  - python
+  - interpretable-models
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  imodelsX is a Python library for interpretable models. Part of the
+  Interpretable Models subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/csinva/imodelsX
+brand: csinva
+updated_at: 2026-11-28 02:44

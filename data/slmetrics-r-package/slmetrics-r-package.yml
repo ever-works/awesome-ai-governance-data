@@ -1,0 +1,31 @@
+name: SLmetrics
+description: An R package for supervised learning metrics, providing evaluation
+  tools for machine learning models.
+source_url: https://github.com/serkor1/SLmetrics/
+category: Model Risk & Monitoring
+tags:
+  - R
+  - Open Source
+  - Supervised Learning
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SLmetrics is an R package for supervised learning metrics and machine learning
+  model evaluation.
+
+
+  ## Features
+
+
+  - Supervised learning metrics
+
+  - Model evaluation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

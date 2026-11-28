@@ -1,0 +1,39 @@
+name: CodeCarbon
+description: A Python package from ML CO2 for tracking and reducing carbon
+  emissions from computing, providing energy and carbon impact estimates for
+  code execution.
+source_url: https://github.com/mlco2/codecarbon
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Carbon Tracking
+  - ML CO2
+  - Energy Tracking
+featured: false
+markdown: >-
+  ## Overview
+
+
+  CodeCarbon is a Python package from ML CO2 for tracking and reducing carbon
+  emissions from computing.
+
+
+  ## Features
+
+
+  - Carbon emission tracking
+
+  - Energy impact estimation
+
+  - Code execution monitoring
+
+  - Carbon reduction
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: ML CO2
+updated_at: 2026-11-28 02:44

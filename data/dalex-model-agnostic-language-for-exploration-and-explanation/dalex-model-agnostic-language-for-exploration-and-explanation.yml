@@ -1,0 +1,39 @@
+name: "DALEX: moDel Agnostic Language for Exploration and eXplanation"
+description: A Python and R package for model-agnostic exploration and
+  explanation, part of the Interpretability/Explicability subsection.
+source_url: https://dalex.drwhy.ai
+category: Interpretability/Explicability
+tags:
+  - python
+  - r
+  - model-agnostic
+  - explanation
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DALEX: moDel Agnostic Language for Exploration and eXplanation is a Python and
+  R package for model-agnostic exploration and explanation. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Languages
+
+
+  Python, R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+
+
+  ## Website
+
+
+  https://dalex.drwhy.ai
+brand: DALEX
+updated_at: 2026-11-28 02:44

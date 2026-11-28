@@ -1,0 +1,45 @@
+name: Regula
+description: Regula is an open-source CLI for EU AI Act risk scanning,
+  conformity evidence packs, and CrowS-Pairs bias evaluation, supporting
+  compliance and bias assessment workflows.
+source_url: https://github.com/kuzivaai/getregula
+category: EU AI Act Compliance
+tags:
+  - Open Source
+  - Self-Hosted
+  - CLI
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Regula is an open-source CLI tool for EU AI Act risk scanning, conformity
+  evidence pack generation, and CrowS-Pairs bias evaluation.
+
+
+  ## Features
+
+
+  - EU AI Act risk scanning
+
+  - Conformity evidence packs
+
+  - CrowS-Pairs bias evaluation
+
+  - Command-line interface
+
+  - Compliance automation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+
+
+  ## Repository
+
+
+  https://github.com/kuzivaai/getregula
+brand: kuzivaai
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,49 @@
+name: Auditant
+description: Hosted audit trail for AI agents. The Python and TypeScript SDKs
+  (Apache-2.0, source on GitHub) emit the hash, rather than the payload, of each
+  model and tool call, linked, so that an edit or deletion can be discovered.
+  Synchronous policy check and offline verifier (does not need to touch
+  Auditant). It's commercial, free for 1 agent.
+source_url: https://auditant.co
+category: AI Governance Platforms
+tags:
+  - commercial
+  - audit-trail
+  - apache-2.0
+  - offline-verifier
+  - free-tier
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Auditant is a hosted audit trail for AI agents that provides Python and
+  TypeScript SDKs for recording model and tool calls.
+
+
+  ## Features
+
+
+  - Hosted audit trail for AI agents
+
+  - Python and TypeScript SDKs (Apache-2.0)
+
+  - Emits hash (not payload) of each model and tool call, linked
+
+  - Edit or deletion detection
+
+  - Synchronous policy check
+
+  - Offline verifier (does not need to touch Auditant)
+
+  - Commercial, free for 1 agent
+
+
+  ## Pricing
+
+
+  Commercial with a free tier for 1 agent. SDKs under Apache-2.0 license.
+brand: Auditant
+brand_logo_url: https://auditant.co/favicon.svg
+images: []
+updated_at: 2026-11-28 02:44

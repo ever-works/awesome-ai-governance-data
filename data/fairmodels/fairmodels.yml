@@ -1,0 +1,42 @@
+name: Fairmodels
+description: An R package for fairness in machine learning models, created by
+  University of California.
+source_url: https://fairmodels.drwhy.ai
+category: Bias & Fairness Testing
+tags:
+  - r
+  - fairness
+  - university-of-california
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Fairmodels is an R package for fairness in machine learning models. Part of
+  the Fairness subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Creator
+
+
+  University of California
+
+
+  ## Category
+
+
+  Fairness
+
+
+  ## Website
+
+
+  https://fairmodels.drwhy.ai
+brand: University of California
+updated_at: 2026-11-28 02:44

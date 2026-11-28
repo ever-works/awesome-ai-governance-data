@@ -1,0 +1,33 @@
+name: model-diagnostics
+description: A Python library for model diagnostics, providing tools to evaluate
+  and debug machine learning models.
+source_url: https://github.com/lorentzenchr/model-diagnostics
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Model Diagnostics
+featured: false
+markdown: >-
+  ## Overview
+
+
+  model-diagnostics is a Python library for evaluating and debugging machine
+  learning models.
+
+
+  ## Features
+
+
+  - Model diagnostics
+
+  - Model evaluation
+
+  - Debugging tools
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

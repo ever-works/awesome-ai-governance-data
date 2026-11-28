@@ -1,0 +1,36 @@
+name: Yellowbrick
+description: A Python library for visual analysis and diagnostic visualizations
+  of machine learning models, scikit-learn integration for model evaluation.
+source_url: https://www.scikit-yb.org/en/latest/
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Visualization
+  - scikit-learn
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Yellowbrick is a Python library for visual analysis and diagnostic
+  visualizations of machine learning models.
+
+
+  ## Features
+
+
+  - Visual analysis
+
+  - Diagnostic visualizations
+
+  - scikit-learn integration
+
+  - Model evaluation
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

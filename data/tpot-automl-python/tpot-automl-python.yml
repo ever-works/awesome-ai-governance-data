@@ -1,0 +1,36 @@
+name: TPOT
+description: A Python AutoML tool that optimizes machine learning pipelines
+  using genetic programming, automating model selection and hyperparameter
+  tuning.
+source_url: http://epistasislab.github.io/tpot/
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - AutoML
+featured: false
+markdown: >-
+  ## Overview
+
+
+  TPOT is a Python AutoML tool that optimizes machine learning pipelines using
+  genetic programming.
+
+
+  ## Features
+
+
+  - Pipeline optimization
+
+  - Genetic programming
+
+  - Model selection
+
+  - Hyperparameter tuning
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,36 @@
+name: vip
+description: An R package for variable importance plots, part of the
+  Interpretability/Explicability subsection.
+source_url: https://github.com/koalaverse/vip
+category: Interpretability/Explicability
+tags:
+  - r
+  - variable-importance
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  vip is an R package for variable importance plots. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/koalaverse/vip
+brand: koalaverse
+updated_at: 2026-11-28 02:44

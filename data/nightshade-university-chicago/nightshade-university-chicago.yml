@@ -1,0 +1,38 @@
+name: Nightshade
+description: A tool from the University of Chicago that poisons AI image
+  generation models by adding invisible perturbations to artwork, making it
+  unusable for training without consent.
+source_url: https://nightshade.cs.uchicago.edu
+category: Security Testing
+tags:
+  - University of Chicago
+  - Open Source
+  - Model Poisoning
+  - AI Art Protection
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Nightshade is a tool from the University of Chicago that poisons AI image
+  generation models.
+
+
+  ## Features
+
+
+  - Model poisoning
+
+  - Invisible perturbations
+
+  - Artwork protection
+
+  - Training data corruption
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: University of Chicago
+updated_at: 2026-11-28 02:44

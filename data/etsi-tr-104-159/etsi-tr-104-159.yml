@@ -1,0 +1,39 @@
+name: ETSI TR 104 159
+description: ETSI Technical Report on Securing Artificial Intelligence -
+  Understanding and Preventing Harm from Generative AI, published by the
+  European Telecommunications Standards Institute.
+source_url: https://www.etsi.org/deliver/etsi_tr/104100_104199/104159/01.01.01_60/tr_104159v010101p.pdf
+category: Frameworks & Standards
+tags:
+  - etsi-standard
+  - generative-ai
+  - harm-prevention
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ETSI TR 104 159 V1.1.1 (2026-01) is a Technical Report on Securing Artificial
+  Intelligence - Understanding and Preventing Harm from Generative AI, published
+  by ETSI.
+
+
+  ## Status
+
+
+  Published
+
+
+  ## Scope
+
+
+  Securing Artificial Intelligence (SAI); Understanding and Preventing Harm from
+  Generative AI.
+
+
+  ## Availability
+
+
+  Available as PDF from the ETSI deliverables portal.
+brand: ETSI
+updated_at: 2026-11-28 02:44

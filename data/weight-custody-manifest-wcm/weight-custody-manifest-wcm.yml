@@ -1,0 +1,55 @@
+name: Weight Custody Manifest (WCM)
+description: Open, pre-1.0 specification and Python SDK that hands out the key
+  to decrypt a model's weights only to a workload whose CPU (and, when required,
+  GPU) attestation matches a signed manifest, with short-lived approval and a
+  record of each release. The reference SDK verifies AMD SEV-SNP, Intel TDX, and
+  NVIDIA H100 CC evidence captured on real hardware. Apache-2.0; pip install
+  weight-custody-manifest; docs at wcm.agentrust-io.com.
+source_url: https://github.com/agentrust-io/weight-custody-manifest
+category: Frameworks & Standards
+tags:
+  - open-source
+  - apache-2.0
+  - python
+  - attestation
+  - model-weights
+  - pre-1.0
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Weight Custody Manifest (WCM) is an open specification and Python SDK for
+  model weight decryption key custody.
+
+
+  ## Features
+
+
+  - Decryption key released only to workload with matching CPU/GPU attestation
+
+  - Short-lived approval
+
+  - Record of each release
+
+  - Verifies AMD SEV-SNP, Intel TDX, NVIDIA H100 CC evidence
+
+  - Apache-2.0 licensed
+
+  - pip install weight-custody-manifest
+
+  - Pre-1.0
+
+
+  ## Deployment
+
+
+  Specification/SDK
+
+
+  ## License
+
+
+  Apache-2.0
+brand: AgenTrust
+updated_at: 2026-11-28 02:44

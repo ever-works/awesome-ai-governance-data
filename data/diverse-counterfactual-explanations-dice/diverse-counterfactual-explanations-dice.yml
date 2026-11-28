@@ -1,0 +1,55 @@
+name: Diverse Counterfactual Explanations (DiCE)
+description: A Python library for generating diverse counterfactual explanations
+  for machine learning models, created by Microsoft.
+source_url: https://github.com/interpretml/DiCE
+category: Interpretability/Explicability
+tags:
+  - open-source
+  - python
+  - counterfactual
+  - explanations
+  - microsoft
+featured: false
+markdown: >-
+  ## Overview
+
+
+  DiCE (Diverse Counterfactual Explanations) is a Python library for generating
+  diverse counterfactual explanations for machine learning models. Part of the
+  Interpretability/Explicability subsection.
+
+
+  ## Features
+
+
+  - Counterfactual explanations
+
+  - Diverse explanation generation
+
+  - Model interpretability
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  Microsoft
+
+
+  ## Repository
+
+
+  https://github.com/interpretml/DiCE
+brand: Microsoft
+updated_at: 2026-11-28 02:44

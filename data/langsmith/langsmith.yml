@@ -1,0 +1,40 @@
+name: LangSmith
+description: LangChain's platform for debugging, testing, evaluating, and
+  monitoring LLM applications.
+source_url: https://smith.langchain.com/
+category: Model Risk & Monitoring
+tags:
+  - commercial
+  - debugging
+  - testing
+  - evaluation
+  - monitoring
+featured: false
+markdown: >-
+  ## Overview
+
+
+  LangSmith is LangChain's platform for debugging, testing, evaluating, and
+  monitoring LLM applications.
+
+
+  ## Features
+
+
+  - Debugging LLM applications
+
+  - Testing
+
+  - Evaluating
+
+  - Monitoring
+
+
+  ## Pricing
+
+
+  Commercial. Website: https://smith.langchain.com/
+brand: LangChain
+brand_logo_url: https://smith.langchain.com/favicon.svg
+images: []
+updated_at: 2026-11-28 02:44

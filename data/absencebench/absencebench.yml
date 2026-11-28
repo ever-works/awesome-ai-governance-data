@@ -1,0 +1,37 @@
+name: AbsenceBench
+description: A Python benchmark for LLM evaluation, part of the LLM Evaluations
+  and Benchmarks section.
+source_url: https://github.com/harvey-fin/absence-bench
+category: Model Risk & Monitoring
+tags:
+  - python
+  - llm-benchmark
+  - evaluation
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  AbsenceBench is a Python benchmark for LLM evaluation. Part of the LLM
+  Evaluations and Benchmarks section.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/harvey-fin/absence-bench
+brand: harvey-fin
+updated_at: 2026-11-28 02:44

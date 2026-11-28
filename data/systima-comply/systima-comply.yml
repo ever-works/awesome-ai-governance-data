@@ -1,0 +1,33 @@
+name: Systima Comply
+description: A TypeScript-based audit and compliance tool for AI systems,
+  created by Systima.
+source_url: https://github.com/systima-ai/comply
+category: Audit
+tags:
+  - typescript
+  - compliance
+  - audit
+  - open-source
+featured: false
+markdown: |-
+  ## Overview
+
+  Systima Comply is a TypeScript-based audit and compliance tool for AI systems.
+
+  ## Features
+
+  - AI audit and compliance
+
+  ## Language
+
+  TypeScript
+
+  ## License
+
+  Open source
+
+  ## Repository
+
+  https://github.com/systima-ai/comply
+brand: Systima
+updated_at: 2026-11-28 02:44

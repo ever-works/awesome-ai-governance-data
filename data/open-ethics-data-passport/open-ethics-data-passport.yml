@@ -1,0 +1,33 @@
+name: Open Ethics Data Passport
+description: Open Ethics Data Passport is a tool for documenting AI training
+  data provenance and transparency, part of the Open Ethics framework.
+source_url: https://openethics.ai/oedp/
+category: AI Inventories & Registries
+tags:
+  - Open Source
+  - Data Provenance
+  - Transparency
+markdown: >-
+  ## Overview
+
+
+  Open Ethics Data Passport is a tool for documenting AI training data
+  provenance and transparency, part of the Open Ethics framework.
+
+
+  ## Features
+
+
+  - AI training data provenance documentation
+
+  - Data transparency tracking
+
+  - Open Ethics framework integration
+
+
+  ## Pricing
+
+
+  Open source.
+brand: Open Ethics
+updated_at: 2026-11-28 02:44

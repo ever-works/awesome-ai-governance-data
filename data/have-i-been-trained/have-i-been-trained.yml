@@ -1,0 +1,33 @@
+name: Have I Been Trained?
+description: A consumer tool for checking if images or artwork have been used in
+  AI model training datasets.
+source_url: https://haveibeentrained.com
+category: AI Inventories & Registries
+tags:
+  - Consumer
+  - AI Training
+  - Copyright Protection
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Have I Been Trained? is a consumer tool for checking if images or artwork have
+  been used in AI model training datasets.
+
+
+  ## Features
+
+
+  - AI training data lookup
+
+  - Image copyright checking
+
+  - Artwork protection
+
+
+  ## Pricing
+
+
+  Free.
+updated_at: 2026-11-28 02:44

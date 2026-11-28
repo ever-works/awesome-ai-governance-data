@@ -1,0 +1,42 @@
+name: Neuronpedia
+description: A shared platform and effort for mechanistic interpretability
+  research, enabling exploration and study of neural network internals and
+  representations.
+source_url: https://www.neuronpedia.org
+category: Frameworks & Standards
+tags:
+  - open-source
+  - interpretability
+  - research-platform
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Neuronpedia is a shared platform for mechanistic interpretability research,
+  providing tools to explore and study the internal workings of neural networks.
+
+
+  ## Key Features
+
+
+  - Mechanistic interpretability research platform
+
+  - Neural network internals exploration
+
+  - Shared effort for AI transparency research
+
+
+  ## Pricing
+
+
+  Open-source project under MIT license.
+
+
+  ## Source
+
+
+  Referenced in Awesome Responsible AI README under
+  Explainability/Interpretability section.
+brand: Neuronpedia
+updated_at: 2026-11-28 02:44

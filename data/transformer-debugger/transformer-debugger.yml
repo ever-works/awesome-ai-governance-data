@@ -1,0 +1,43 @@
+name: Transformer Debugger
+description: A Python tool for debugging transformer models, created by OpenAI.
+source_url: https://github.com/openai/transformer-debugger
+category: Interpretability/Explicability
+tags:
+  - open-source
+  - python
+  - openai
+  - transformers
+  - debugging
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Transformer Debugger is a Python tool for debugging transformer models. Part
+  of the Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Creator
+
+
+  OpenAI
+
+
+  ## Repository
+
+
+  https://github.com/openai/transformer-debugger
+brand: OpenAI
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,38 @@
+name: OpenTelemetry
+description: Vendor-neutral observability standard for traces, metrics, and
+  logs. Foundation for agent observability pipelines.
+source_url: https://opentelemetry.io/
+category: Frameworks & Standards
+tags:
+  - Open Source
+  - Observability
+  - OpenTelemetry
+featured: true
+markdown: >-
+  ## Overview
+
+
+  OpenTelemetry is a vendor-neutral observability standard for traces, metrics,
+  and logs. It serves as the foundation for agent observability pipelines.
+
+
+  ## Category
+
+
+  Frameworks & Standards
+
+
+  ## Pricing
+
+
+  Open source, free to use.
+
+
+  ## Source
+
+
+  Website: https://opentelemetry.io/
+brand: Cloud Native Computing Foundation
+brand_logo_url: null
+images: []
+updated_at: 2026-11-28 02:44

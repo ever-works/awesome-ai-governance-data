@@ -1,0 +1,51 @@
+name: SolasAI
+description: A library of curated disparity testing metrics for use in
+  real-world settings. Created by SolasAI and currently active.
+source_url: https://github.com/SolasAI/solas-ai-disparity
+category: Bias & Fairness Testing
+tags:
+  - python
+  - fairness
+  - disparity-testing
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SolasAI is a Python library of curated disparity testing metrics designed for
+  use in real-world settings.
+
+
+  ## Features
+
+
+  - Curated disparity testing metrics
+
+  - Real-world deployment focus
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Status
+
+
+  Active
+
+
+  ## Repository
+
+
+  https://github.com/SolasAI/solas-ai-disparity
+brand: SolasAI
+updated_at: 2026-11-28 02:44

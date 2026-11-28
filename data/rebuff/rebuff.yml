@@ -1,0 +1,34 @@
+name: Rebuff
+description: "Prompt injection detection using multi-layer defense: heuristics,
+  LLM analysis, and canary tokens."
+source_url: https://github.com/protectai/rebuff
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - protectai
+  - prompt-injection
+  - multi-layer-defense
+featured: false
+markdown: |-
+  ## Overview
+
+  Rebuff is a prompt injection detection tool using multi-layer defense.
+
+  ## Features
+
+  - Prompt injection detection
+  - Heuristics
+  - LLM analysis
+  - Canary tokens
+  - Multi-layer defense
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  Not specified
+brand: Protect AI
+updated_at: 2026-11-28 02:44

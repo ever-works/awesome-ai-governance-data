@@ -1,0 +1,32 @@
+name: "aorsf: Accelerated Oblique Random Survival Forests"
+description: An R package for accelerated oblique random survival forests, part
+  of the Interpretability/Explicability subsection in the Responsible AI tools
+  directory.
+source_url: https://cran.r-project.org/web/packages/aorsf/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - survival-forests
+  - interpretability
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  aorsf: Accelerated Oblique Random Survival Forests is an R package. Part of
+  the Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: aorsf
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,36 @@
+name: truelens
+description: A Python library for model evaluation and interpretability, created by Truera.
+source_url: https://pypi.org/project/trulens/
+category: Interpretability/Explicability
+tags:
+  - python
+  - interpretability
+  - truera
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  truelens is a Python library for model evaluation and interpretability. Part
+  of the Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## Package
+
+
+  PyPI: https://pypi.org/project/trulens/
+
+
+  ## Creator
+
+
+  Truera
+brand: Truera
+updated_at: 2026-11-28 02:44

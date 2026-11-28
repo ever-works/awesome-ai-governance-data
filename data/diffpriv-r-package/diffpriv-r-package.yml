@@ -1,0 +1,25 @@
+name: diffpriv
+description: An R package for differential privacy, providing tools for
+  privacy-preserving data analysis and statistical computations.
+source_url: https://github.com/brubinstein/diffpriv
+category: Privacy
+tags:
+  - R
+  - Open Source
+  - Differential Privacy
+featured: false
+markdown: |-
+  ## Overview
+
+  diffpriv is an R package for differential privacy.
+
+  ## Features
+
+  - Differential privacy
+  - Privacy-preserving data analysis
+  - Statistical computations
+
+  ## Pricing
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,43 @@
+name: Quilzo
+description: "Self-hosted control plane for AI agents whose agent runs, app
+  calls and erasures come as receipts: each record with an inclusion proof
+  against a log head signed with Ed25519 and ML-DSA, checkable offline against
+  published keys."
+source_url: https://github.com/quilzo/quilzo
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - control-plane
+  - ed25519
+  - ml-dsa
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Quilzo is a self-hosted control plane for AI agents whose agent runs, app
+  calls and erasures come as receipts.
+
+
+  ## Features
+
+
+  - Self-hosted control plane for AI agents
+
+  - Receipts for agent runs, app calls and erasures
+
+  - Inclusion proof against a log head
+
+  - Ed25519 and ML-DSA signing
+
+  - Offline verification against published keys
+
+
+  ## Pricing
+
+
+  Open source. Repository: https://github.com/quilzo/quilzo
+brand: quilzo
+images: []
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,25 @@
+name: GRANDpriv
+description: An R package for privacy-preserving statistical analysis, providing
+  differential privacy tools for R users.
+source_url: https://cran.r-project.org/web/packages/GRANDpriv/index.html
+category: Privacy
+tags:
+  - R
+  - Open Source
+  - Differential Privacy
+featured: false
+markdown: |-
+  ## Overview
+
+  GRANDpriv is an R package for privacy-preserving statistical analysis.
+
+  ## Features
+
+  - Differential privacy
+  - Statistical analysis
+  - Privacy preservation
+
+  ## Pricing
+
+  Free and open-source via CRAN.
+updated_at: 2026-11-28 02:44

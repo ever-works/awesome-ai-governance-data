@@ -1,0 +1,40 @@
+name: sofagent
+description: "Open-source harness for governing AI coding agents:
+  ontology-driven workflows plus 28 commit-time audit rules over git diffs
+  (secrets, out-of-scope edits, blind modifications, prompt injection),
+  HMAC-signed tamper-evident audit history, and MCP tools for governance
+  aggregation. MIT."
+source_url: https://github.com/KongFangXun/sofagent
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - mit
+  - audit-rules
+  - git-diffs
+featured: false
+markdown: |-
+  ## Overview
+
+  sofagent is an open-source harness for governing AI coding agents.
+
+  ## Features
+
+  - Ontology-driven workflows
+  - 28 commit-time audit rules over git diffs
+  - Secrets detection
+  - Out-of-scope edits detection
+  - Blind modifications detection
+  - Prompt injection detection
+  - HMAC-signed tamper-evident audit history
+  - MCP tools for governance aggregation
+
+  ## Deployment
+
+  Self-hosted
+
+  ## License
+
+  MIT
+brand: sofagent
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,42 @@
+name: Hyperion
+description: Framework for evaluating and improving robustness of LLM-based
+  agents against adversarial attacks.
+source_url: https://github.com/Salesforce/hyperion
+category: AI Governance Platforms
+tags:
+  - open-source
+  - self-hosted
+  - salesforce
+  - adversarial-attacks
+  - robustness
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hyperion is a framework for evaluating and improving robustness of LLM-based
+  agents against adversarial attacks.
+
+
+  ## Features
+
+
+  - Evaluates robustness of LLM-based agents
+
+  - Improves robustness against adversarial attacks
+
+  - Salesforce
+
+
+  ## Deployment
+
+
+  Self-hosted
+
+
+  ## License
+
+
+  Not specified
+brand: Salesforce
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,36 @@
+name: openXAI
+description: A Python framework for evaluating and comparing explainable AI
+  (XAI) methods, providing standardized benchmarks for model interpretability.
+source_url: https://open-xai.github.io
+category: Interpretability/Explicability
+tags:
+  - Python
+  - Open Source
+  - Explainable AI
+  - Interpretability
+featured: false
+markdown: >-
+  ## Overview
+
+
+  openXAI is a Python framework for evaluating and comparing explainable AI
+  methods.
+
+
+  ## Features
+
+
+  - XAI method evaluation
+
+  - Standardized benchmarks
+
+  - Model interpretability
+
+  - Comparative analysis
+
+
+  ## Pricing
+
+
+  Free and open-source.
+updated_at: 2026-11-28 02:44

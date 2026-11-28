@@ -1,0 +1,31 @@
+name: "interactions: Comprehensive, User-Friendly Toolkit for Probing Interactions"
+description: An R package for probing interactions in statistical models, part
+  of the Interpretability/Explicability subsection.
+source_url: https://cran.r-project.org/web/packages/interactions/index.html
+category: Interpretability/Explicability
+tags:
+  - r
+  - interactions
+  - statistical-models
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  interactions: Comprehensive, User-Friendly Toolkit for Probing Interactions is
+  an R package. Part of the Interpretability/Explicability subsection.
+
+
+  ## Language
+
+
+  R
+
+
+  ## Category
+
+
+  Interpretability/Explicability
+brand: interactions
+updated_at: 2026-11-28 02:44

@@ -1,0 +1,36 @@
+name: Butterfree
+description: A Python feature store for machine learning, part of the Feature
+  Stores subsection in the Responsible AI tools directory.
+source_url: https://github.com/quintoandar/butterfree
+category: AI Inventories & Registries
+tags:
+  - python
+  - feature-store
+  - open-source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Butterfree is a Python feature store for machine learning. Part of the Feature
+  Stores subsection.
+
+
+  ## Language
+
+
+  Python
+
+
+  ## License
+
+
+  Open source
+
+
+  ## Repository
+
+
+  https://github.com/quintoandar/butterfree
+brand: quintoandar
+updated_at: 2026-11-28 02:44

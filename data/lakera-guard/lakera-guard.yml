@@ -1,0 +1,34 @@
+name: Lakera Guard
+description: Real-time API for detecting prompt injections, data leakage, toxic
+  content, and other LLM security threats.
+source_url: https://www.lakera.ai/
+category: AI Governance Platforms
+tags:
+  - hosted
+  - api
+  - prompt-injection
+  - real-time
+  - llm-security
+featured: false
+markdown: |-
+  ## Overview
+
+  Lakera Guard is a real-time API for LLM security threat detection.
+
+  ## Features
+
+  - Detects prompt injections
+  - Detects data leakage
+  - Detects toxic content
+  - Real-time API
+  - LLM security threats
+
+  ## Deployment
+
+  Hosted (cloud)
+
+  ## Pricing
+
+  Paid (API-based)
+brand: Lakera
+updated_at: 2026-11-28 02:44

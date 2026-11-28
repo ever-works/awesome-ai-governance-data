@@ -1,0 +1,37 @@
+name: WeightWatcher
+description: A Python library for analyzing deep neural network weights without
+  training data, providing insights into model quality and generalization.
+source_url: https://github.com/CalculatedContent/WeightWatcher
+category: Model Risk & Monitoring
+tags:
+  - Python
+  - Open Source
+  - Neural Networks
+  - Model Analysis
+featured: false
+markdown: >-
+  ## Overview
+
+
+  WeightWatcher is a Python library for analyzing deep neural network weights
+  without training data.
+
+
+  ## Features
+
+
+  - Weight analysis
+
+  - Model quality insights
+
+  - Generalization assessment
+
+  - No training data required
+
+
+  ## Pricing
+
+
+  Free and open-source.
+brand: CalculatedContent
+updated_at: 2026-11-28 02:44
