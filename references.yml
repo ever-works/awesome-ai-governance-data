@@ -1,12 +1,69 @@
-- url: "https://raw.githubusercontent.com/agentrust-io/awesome-ai-governance/HEAD/README.md"
-  title: "GitHub list — agentrust-io/awesome-ai-governance (69★)"
-- url: "https://raw.githubusercontent.com/AthenaCore/AwesomeResponsibleAI/HEAD/README.md"
-  title: "GitHub list — AthenaCore/AwesomeResponsibleAI (158★)"
-- url: "https://raw.githubusercontent.com/GenAI-Gurus/awesome-eu-ai-act/HEAD/README.md"
-  title: "GitHub list — GenAI-Gurus/awesome-eu-ai-act (141★)"
-- url: "https://openalternative.co/categories/business-software/compliance-risk-management"
-  title: "OpenAlternative — Compliance & Risk Management"
-- url: "https://www.saashub.com/best-governance-risk-and-compliance-software"
-  title: "SaaSHub — Governance, Risk And Compliance"
-- url: "https://github.com/topics/ai-governance"
-  title: "GitHub topic — `ai-governance` (7,459 repos)"
+- url: https://github.com/topics/ai-governance
+  normalized_url: https://github.com/topics/ai-governance
+  first_seen_at: 2026-11-28T02:42:22.784Z
+  last_attempted_at: 2026-11-28T02:42:22.784Z
+  last_success_at: 2026-11-28T02:42:22.784Z
+  status: success
+  items_created: 2
+  pipeline: agent-pipeline
+- url: https://openalternative.co/categories/business-software/compliance-risk-management
+  normalized_url: https://openalternative.co/categories/business-software/compliance-risk-management
+  first_seen_at: 2026-11-28T02:38:41.640Z
+  last_attempted_at: 2026-11-28T02:38:41.640Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://openalternative.co/categories/business-software/compliance-risk-man\
+    agement"
+- url: https://raw.githubusercontent.com/agentrust-io/awesome-ai-governance/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/agentrust-io/awesome-ai-governance/HEAD/README.md
+  first_seen_at: 2026-11-28T02:05:05.844Z
+  last_attempted_at: 2026-11-28T02:05:05.844Z
+  last_success_at: 2026-11-28T02:05:05.844Z
+  status: success
+  items_created: 172
+  pipeline: agent-pipeline
+- url: https://raw.githubusercontent.com/AthenaCore/AwesomeResponsibleAI/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/AthenaCore/AwesomeResponsibleAI/HEAD/README.md
+  first_seen_at: 2026-11-28T02:25:24.572Z
+  last_attempted_at: 2026-11-28T02:25:24.572Z
+  last_success_at: 2026-11-28T02:25:24.572Z
+  status: success
+  items_created: 448
+  pipeline: agent-pipeline
+- url: https://raw.githubusercontent.com/GenAI-Gurus/awesome-eu-ai-act/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/GenAI-Gurus/awesome-eu-ai-act/HEAD/README.md
+  first_seen_at: 2026-11-28T02:35:33.440Z
+  last_attempted_at: 2026-11-28T02:35:33.440Z
+  last_success_at: 2026-11-28T02:35:33.440Z
+  status: success
+  items_created: 54
+  pipeline: agent-pipeline
+- url: https://www.credo.ai
+  normalized_url: https://www.credo.ai/
+  first_seen_at: 2026-11-28T02:42:43.450Z
+  last_attempted_at: 2026-11-28T02:42:43.450Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.credo.ai"
+- url: https://www.holisticai.com
+  normalized_url: https://www.holisticai.com/
+  first_seen_at: 2026-11-28T02:43:24.790Z
+  last_attempted_at: 2026-11-28T02:43:24.790Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.holisticai.com"
+- url: https://www.saashub.com/best-governance-risk-and-compliance-software
+  normalized_url: https://www.saashub.com/best-governance-risk-and-compliance-software
+  first_seen_at: 2026-11-28T02:40:37.451Z
+  last_attempted_at: 2026-11-28T02:40:37.451Z
+  last_success_at: 2026-11-28T02:40:37.451Z
+  status: success
+  items_created: 11
+  pipeline: agent-pipeline
