@@ -1,0 +1,12 @@
+name: "NeoMundi Evidence Verify"
+description: "Command-line tool that checks the integrity, signatures and timestamp proofs of saved NeoMundi AI measurement records, offline and without an account. It works only on NeoMundi exports and does not judge whether an AI answer is correct."
+source_url: "https://github.com/neomundi-io/neomundi-evidence-gateway"
+featured: false
+category: "Audit"
+tags:
+  - "open-source"
+  - "apache-2.0"
+  - "python"
+  - "offline-verifiable"
+markdown: "## Overview\n\nNeoMundi Evidence Verify checks saved NeoMundi evidence archives and attestations, so an auditor can confirm that a record is authentic and unaltered. It runs offline from the command line, without an account or API key.\n\n## Scope\n\nIt works only on evidence exported by NeoMundi. It checks the record, and does not establish whether an AI answer is correct or whether a system is compliant.\n\n## License\n\nThe verifier and the gateway in the same repository are Apache-2.0. The engine that produces the evidence is proprietary.\n\n## Links\n\n- Repository: <https://github.com/neomundi-io/neomundi-evidence-gateway>\n- Package: <https://pypi.org/project/neomundi-evidence-verify/>\n"
+updated_at: "2026-12-22 11:50"
